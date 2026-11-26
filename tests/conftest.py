@@ -14,6 +14,7 @@
 
 import io
 import json
+import plistlib
 import sqlite3
 import sys
 import tarfile
@@ -76,6 +77,13 @@ def backup_zip(tmp_path):
 
 
 @pytest.fixture
+def encrypted_backup_zip(tmp_path):
+    """A backup made with 'Encrypt local backup': IsEncrypted in Manifest.plist."""
+    files = dict(BACKUP_FILES, **{"Manifest.plist": plistlib.dumps({"IsEncrypted": True})})
+    return _zip(tmp_path / "encrypted.zip", {f"udid/{k}": v for k, v in files.items()})
+
+
+@pytest.fixture
 def backup_tar(tmp_path):
     """A backup tarred from inside its folder: Manifest.db at the root."""
     return _tar(tmp_path / "backup.tar.gz", {f"./{k}": v for k, v in BACKUP_FILES.items()}, "w:gz")
@@ -115,11 +123,24 @@ FAKE_ILEAPP = textwrap.dedent(
         return args[args.index(flag) + 1] if flag in args else None
     with open(os.environ["FAKE_ILEAPP_ARGS"], "w") as fh:
         json.dump(args, fh)
+    if os.environ.get("FAKE_ILEAPP_PROMPT"):
+        input("iTunes Backup password: ")
+    report = os.path.join(arg("-o"), arg("--custom_output_folder"))
+    # Like iLEAPP: the report folder exists before the input is read, and an input
+    # it can't read ends the run with exit code 0.
+    os.makedirs(os.path.join(report, "_HTML"))
+    if os.environ.get("FAKE_ILEAPP_WRONG_PASSWORD"):
+        print("Detected encrypted iTunes backup")
+        print("Could not unwrap a protection class key, likely due to an incorrect passcode. Exiting.")
+        sys.exit(0)
+    if os.environ.get("FAKE_ILEAPP_SEEKER_ERROR"):
+        print("Had an exception in Seeker - see details below. Terminating Program!")
+        print("zipfile.BadZipFile: File is not a zip file")
+        sys.exit(0)
     if os.environ.get("FAKE_ILEAPP_FAIL"):
         print("Error: could not read input")
         sys.exit(2)
-    report = os.path.join(arg("-o"), arg("--custom_output_folder"))
-    for folder in ("_HTML", "_TSV Exports", "_Timeline"):
+    for folder in ("_TSV Exports", "_Timeline"):
         os.makedirs(os.path.join(report, folder))
     open(os.path.join(report, "_HTML", "index.html"), "w").write("<html></html>")
     open(os.path.join(report, "_lava_artifacts.db"), "w").write("lava")

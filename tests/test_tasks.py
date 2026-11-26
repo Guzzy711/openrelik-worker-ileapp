@@ -75,6 +75,40 @@ def test_itunes_backup(backup_zip, fake_ileapp, tmp_path):
     assert "iTunes backup (-t itunes)" in result["task_report"]["content"]
 
 
+def test_encrypted_backup_needs_password(encrypted_backup_zip, fake_ileapp, tmp_path):
+    with pytest.raises(RuntimeError, match="encrypted.zip is an encrypted iTunes backup: enter"):
+        run(encrypted_backup_zip, tmp_path)
+    assert not fake_ileapp.exists()  # iLEAPP never ran
+
+
+def test_encrypted_backup_with_password(encrypted_backup_zip, fake_ileapp, tmp_path):
+    result, _ = run(encrypted_backup_zip, tmp_path, itunes_password="MyPassword123")
+    args = json.load(open(fake_ileapp))
+    assert args[args.index("--itunes_password") + 1] == "MyPassword123"
+    content = result["task_report"]["content"]
+    assert "|Encrypted backup|yes|" in content
+    assert "MyPassword123" not in json.dumps(result)
+
+
+def test_encrypted_backup_wrong_password(encrypted_backup_zip, fake_ileapp, tmp_path, monkeypatch):
+    monkeypatch.setenv("FAKE_ILEAPP_WRONG_PASSWORD", "1")
+    with pytest.raises(RuntimeError, match="encrypted.zip: wrong iTunes backup password"):
+        run(encrypted_backup_zip, tmp_path, itunes_password="wrong")
+
+
+def test_ileapp_input_error_with_exit_code_0(ffs_tar, fake_ileapp, tmp_path, monkeypatch):
+    monkeypatch.setenv("FAKE_ILEAPP_SEEKER_ERROR", "1")
+    with pytest.raises(RuntimeError, match="(?s)iLEAPP could not read ffs.tar:.*Terminating Program"):
+        run(ffs_tar, tmp_path)
+
+
+def test_ileapp_prompt_does_not_hang(ffs_tar, fake_ileapp, tmp_path, monkeypatch):
+    # A password prompt reads stdin; the task gives iLEAPP none, so it ends at once.
+    monkeypatch.setenv("FAKE_ILEAPP_PROMPT", "1")
+    with pytest.raises(RuntimeError, match="EOFError"):
+        run(ffs_tar, tmp_path)
+
+
 def test_ileapp_failure(ffs_tar, fake_ileapp, tmp_path, monkeypatch):
     monkeypatch.setenv("FAKE_ILEAPP_FAIL", "1")
     with pytest.raises(RuntimeError, match="exited with 2:\nError: could not read input"):

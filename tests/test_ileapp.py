@@ -14,6 +14,7 @@
 
 import json
 import os
+import plistlib
 
 import pytest
 
@@ -139,3 +140,13 @@ def test_catalog():
     # Every profile names known modules.
     for plugins in ileapp.PROFILES.values():
         assert set(plugins) <= set(ileapp.MODULES)
+
+
+def test_backup_encrypted(tmp_path):
+    folder = tmp_path / "backup"
+    folder.mkdir()
+    assert not ileapp.backup_encrypted(str(folder))
+    (folder / "Manifest.plist").write_bytes(plistlib.dumps({"IsEncrypted": False}))
+    assert not ileapp.backup_encrypted(str(folder))
+    (folder / "Manifest.plist").write_bytes(plistlib.dumps({"IsEncrypted": True}))
+    assert ileapp.backup_encrypted(str(folder))

@@ -15,7 +15,14 @@ and the Unified Log parser it uses.
 The *Input type* setting is `auto` by default: an archive with `Manifest.db` at its top
 (or one folder down, as when the backup folder itself was zipped) is an iTunes backup,
 anything else a full file system extraction. Set it to force one or the other.
-Encrypted backups take the *iTunes backup password*.
+
+### Encrypted iTunes backups
+
+A backup made with Finder's or iTunes' *Encrypt local backup* needs its password: zip the
+backup folder, upload the zip, and enter the password in *iTunes backup password*. The
+worker reads `IsEncrypted` from `Manifest.plist` and stops before running iLEAPP when the
+password is missing; a wrong password fails with "wrong iTunes backup password". The task
+report says whether the backup was encrypted; the password is not written to it.
 
 ## Task: iLEAPP: iOS artifacts
 

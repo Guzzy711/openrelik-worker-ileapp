@@ -114,7 +114,9 @@ TASK_METADATA = {
         {
             "name": "itunes_password",
             "label": "iTunes backup password",
-            "description": "Password of an encrypted iTunes backup.",
+            "description": (
+                "Required for an encrypted iTunes backup (Finder 'Encrypt local backup')."
+            ),
             "type": "text",
             "required": False,
         },
@@ -167,6 +169,8 @@ def run_ileapp(task, cmd: list[str], env: dict, log_path: str) -> deque:
         cmd,
         cwd=ileapp.ILEAPP_DIR,
         env=env,
+        # iLEAPP asks for a missing backup password on stdin; give it none so it can't hang.
+        stdin=subprocess.DEVNULL,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
         text=True,
@@ -273,12 +277,19 @@ def ileapp_task(
         self.send_event("task-progress", data={"file": name, "input": source.kind})
         work = Path(tempfile.mkdtemp(prefix="ileapp-", dir=output_path))
         started = time.monotonic()
+        encrypted = False
         try:
             if source.kind == ileapp.INPUT_ITUNES:
                 ileapp_input, ileapp_type = (
                     ileapp.extract_backup(input_file["path"], source, str(work / "backup")),
                     "itunes",
                 )
+                encrypted = ileapp.backup_encrypted(ileapp_input)
+                if encrypted and not itunes_password:
+                    raise RuntimeError(
+                        f"{name} is an encrypted iTunes backup: enter its password in"
+                        " 'iTunes backup password'."
+                    )
             else:
                 ileapp_input, ileapp_type = input_file["path"], source.archive
             profile_path = (
@@ -297,6 +308,11 @@ def ileapp_task(
             )
             tail = run_ileapp(self, cmd, env, str(work / "ileapp.log"))
             report_dir = out_dir / ileapp.REPORT_FOLDER
+            if any(ileapp.WRONG_PASSWORD in line for line in tail):
+                raise RuntimeError(f"{name}: wrong iTunes backup password.")
+            produced = (report_dir / "_TSV Exports").is_dir()
+            if not produced and any(m in line for line in tail for m in ileapp.INPUT_ERRORS):
+                raise RuntimeError(f"iLEAPP could not read {name}:\n" + "\n".join(tail))
             if not report_dir.is_dir():
                 raise RuntimeError("iLEAPP wrote no report:\n" + "\n".join(tail))
             run_time = time.monotonic() - started
@@ -336,6 +352,7 @@ def ileapp_task(
         for field, value in (
             ("Input", name),
             ("Input type", source.kind + (f" (-t {ileapp_type})")),
+            ("Encrypted backup", "yes" if encrypted else "no"),
             ("iLEAPP", ileapp.ILEAPP_VERSION),
             ("Artifacts selected", str(len(plugins)) if plugins else "all"),
             ("Timezone", tz),

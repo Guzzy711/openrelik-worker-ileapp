@@ -15,6 +15,7 @@
 
 import json
 import os
+import plistlib
 import tarfile
 import zipfile
 from dataclasses import dataclass
@@ -134,6 +135,27 @@ def extract_backup(path: str, source: Input, destination: str) -> str:
                 filter="data",
             )
     return os.path.join(destination, source.backup_folder or "")
+
+
+# Part of iLEAPP's message when the backup password is wrong.
+WRONG_PASSWORD = "incorrect passcode"
+# iLEAPP's messages when it can't read the input. It exits with 0 then, after it
+# made the report folder, so these lines (with no artifact output) are how a failed
+# run shows.
+INPUT_ERRORS = (
+    "Terminating Program",
+    "is not a valid iTunes backup",
+    "Exiting.",
+)
+
+
+def backup_encrypted(folder: str) -> bool:
+    """Whether a backup was made with 'Encrypt local backup' (Manifest.plist IsEncrypted)."""
+    try:
+        with open(os.path.join(folder, "Manifest.plist"), "rb") as handle:
+            return bool(plistlib.load(handle).get("IsEncrypted"))
+    except (OSError, plistlib.InvalidFileException):
+        return False
 
 
 def selected_plugins(artifacts: list[str] | None, profile: str | None) -> list[str] | None:
