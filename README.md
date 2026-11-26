@@ -45,6 +45,19 @@ Outputs:
   50 MB parts with `index` actions for `ileapp-<input>`.
 - A task report with the input type, run time, and the artifacts that returned data.
 
+## Task: iLEAPP: Extract artifact files
+
+Pulls out the files that selected iLEAPP artifacts read, such as `sms` (sms.db and its attachments), `callHistory`, `knowledgeC_AppUsage`, each as
+its own OpenRelik file with its original path, for other workers: a SQLite viewer,
+Plaso, YARA, hashing. SQLite `-wal` and `-shm` files come along.
+
+- **Artifacts** or **Profile**: what to extract; one of them is required.
+- Input: a full file system extraction (tar, tar.gz, zip) or an iTunes backup; an encrypted backup is decrypted with the *iTunes backup password*. Disk images are not supported here.
+- Data type `ileapp:file:<artifact>`; the task report counts the files per artifact.
+
+The files are found with iLEAPP's own file search, so they are the files the
+iLEAPP task would read.
+
 ## Deploy
 
 Add the worker to the OpenRelik `docker-compose.yml`:

@@ -15,6 +15,7 @@
 import base64
 import json
 import os
+import sys
 import zipfile
 
 import pytest
@@ -131,3 +132,71 @@ def test_input_filter_takes_both_cases():
     files = [{"path": f"/x/{n}", "display_name": n} for n in names]
     kept = get_input_files(None, files, filter=tasks.COMPATIBLE_INPUTS)
     assert [f["display_name"] for f in kept] == names[:4]
+
+
+def extract(input_path, tmp_path, **config):
+    out = tmp_path / "output"
+    out.mkdir(exist_ok=True)
+    tasks.extract.send_event = lambda *a, **k: None
+    result = tasks.extract.run(
+        input_files=[{"id": 1, "path": input_path, "display_name": os.path.basename(input_path)}],
+        output_path=str(out),
+        workflow_id="wf",
+        task_config=config,
+    )
+    return json.loads(base64.b64decode(result)), out
+
+
+@pytest.mark.parametrize("fixture", ["ffs_tar", "ffs_zip"])
+def test_extract_full_file_system(fixture, request, fake_ileapp, tmp_path):
+    path = request.getfixturevalue(fixture)
+    result, out = extract(path, tmp_path, artifacts=["sms", "callHistory"])
+    files = {f["original_path"]: f for f in result["output_files"]}
+    assert set(files) == {
+        "/private/var/mobile/Library/SMS/sms.db",
+        "/private/var/mobile/Library/CallHistoryDB/CallHistory.storedata",
+    }
+    sms = files["/private/var/mobile/Library/SMS/sms.db"]
+    assert sms["display_name"] == "sms.db"
+    assert sms["data_type"] == "ileapp:file:sms"
+    assert open(sms["path"], "rb").read() == b"sqlite"
+    assert "|sms|1|" in result["task_report"]["content"]
+    assert not [p for p in os.listdir(out) if p.startswith("ileapp-")]
+
+
+def test_extract_profile(ffs_tar, fake_ileapp, tmp_path, monkeypatch):
+    monkeypatch.setitem(ileapp.PROFILES, "Calls", ["callHistory"])
+    result, _ = extract(ffs_tar, tmp_path, profile="Calls")
+    assert [f["data_type"] for f in result["output_files"]] == ["ileapp:file:callhistory"]
+
+
+def test_extract_needs_a_selection(ffs_tar, fake_ileapp, tmp_path):
+    with pytest.raises(RuntimeError, match="Select artifacts or a profile"):
+        extract(ffs_tar, tmp_path)
+
+
+def test_extract_encrypted_backup(encrypted_backup_zip, fake_ileapp, tmp_path):
+    with pytest.raises(RuntimeError, match="encrypted iTunes backup: enter its password"):
+        extract(encrypted_backup_zip, tmp_path, artifacts=["sms"])
+    with pytest.raises(RuntimeError, match="encrypted.zip: wrong iTunes backup password"):
+        extract(encrypted_backup_zip, tmp_path, artifacts=["sms"], itunes_password="nope")
+    result, _ = extract(encrypted_backup_zip, tmp_path, artifacts=["sms"], itunes_password="right")
+    [sms] = result["output_files"]
+    assert sms["original_path"] == "/private/var/mobile/Library/SMS/sms.db"
+    assert open(sms["path"], "rb").read() == b"sms"
+    assert "right" not in json.dumps(result)
+
+
+def test_extract_rejects_disk_images(tmp_path, fake_ileapp):
+    image = tmp_path / "iphone.E01"
+    image.write_bytes(b"EVF")
+    with pytest.raises(RuntimeError, match="from a disk image is not supported"):
+        extract(str(image), tmp_path, artifacts=["sms"])
+
+
+def test_run_ileapp_redacts_secrets(tmp_path, fake_ileapp):
+    cmd = [sys.executable, "-c", "print('decrypted with passcode hunter2')"]
+    tail = tasks.run_ileapp(type("T", (), {"send_event": lambda *a, **k: None})(),
+                            cmd, dict(os.environ), str(tmp_path / "log"), ("hunter2",))
+    assert list(tail) == ["decrypted with passcode ********"]
+    assert "hunter2" not in (tmp_path / "log").read_text()

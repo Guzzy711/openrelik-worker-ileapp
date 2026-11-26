@@ -12,13 +12,14 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+import json
 import os
 import shutil
 import subprocess
 import tempfile
 import time
 import zipfile
-from collections import deque
+from collections import Counter, deque
 from pathlib import Path
 
 from openrelik_common import telemetry
@@ -37,6 +38,7 @@ COMPATIBLE_INPUTS = {
 }
 PROFILE_CHOICES = [ileapp.PROFILE_ALL] + sorted(ileapp.PROFILES)
 PROGRESS_SECONDS = 30
+ITUNES_PASSWORD_ENV = "LEAPP_ITUNES_PASSWORD"
 LOG_TAIL = 40
 # Left out of the report zip: the timeline is its own output, LAVA is not used.
 ZIP_SKIP = ("_Timeline", "_lava_artifacts.db", "_lava_data.lava")
@@ -161,8 +163,12 @@ def _rows(tsv: Path) -> int:
         return max(sum(1 for _ in handle) - 1, 0)
 
 
-def run_ileapp(task, cmd: list[str], env: dict, log_path: str) -> deque:
-    """Run iLEAPP, sending progress; returns the last lines of its output."""
+def run_ileapp(task, cmd: list[str], env: dict, log_path: str, secrets=()) -> deque:
+    """Run iLEAPP, sending progress; returns the last lines of its output.
+
+    iLEAPP logs the backup password when it decrypts; secrets are blanked out.
+    """
+    secrets = [secret for secret in secrets if secret]
     tail = deque(maxlen=LOG_TAIL)
     last_progress = time.monotonic()
     with open(log_path, "w", encoding="utf-8") as log, subprocess.Popen(
@@ -177,6 +183,8 @@ def run_ileapp(task, cmd: list[str], env: dict, log_path: str) -> deque:
         errors="replace",
     ) as process:
         for line in process.stdout:
+            for secret in secrets:
+                line = line.replace(secret, "********")
             log.write(line)
             if line.strip():
                 tail.append(line.rstrip())
@@ -223,6 +231,20 @@ def write_timeline(tl_db: Path, output_format: str, source: str, base: str, new_
     finally:
         writer.close()
     return outputs, writer.events, skipped
+
+
+def prepare_input(path: str, name: str, source, work: Path, itunes_password):
+    """(input path, -t type, encrypted) for iLEAPP; unpacks an iTunes backup into work."""
+    if source.kind != ileapp.INPUT_ITUNES:
+        return path, source.archive, False
+    folder = ileapp.extract_backup(path, source, str(work / "backup"))
+    encrypted = ileapp.backup_encrypted(folder)
+    if encrypted and not itunes_password:
+        raise RuntimeError(
+            f"{name} is an encrypted iTunes backup: enter its password in"
+            " 'iTunes backup password'."
+        )
+    return folder, "itunes", encrypted
 
 
 @celery.task(bind=True, name=TASK_NAME, metadata=TASK_METADATA)
@@ -277,21 +299,10 @@ def ileapp_task(
         self.send_event("task-progress", data={"file": name, "input": source.kind})
         work = Path(tempfile.mkdtemp(prefix="ileapp-", dir=output_path))
         started = time.monotonic()
-        encrypted = False
         try:
-            if source.kind == ileapp.INPUT_ITUNES:
-                ileapp_input, ileapp_type = (
-                    ileapp.extract_backup(input_file["path"], source, str(work / "backup")),
-                    "itunes",
-                )
-                encrypted = ileapp.backup_encrypted(ileapp_input)
-                if encrypted and not itunes_password:
-                    raise RuntimeError(
-                        f"{name} is an encrypted iTunes backup: enter its password in"
-                        " 'iTunes backup password'."
-                    )
-            else:
-                ileapp_input, ileapp_type = input_file["path"], source.archive
+            ileapp_input, ileapp_type, encrypted = prepare_input(
+                input_file["path"], name, source, work, itunes_password
+            )
             profile_path = (
                 ileapp.write_profile(plugins, str(work / "selected.ilprofile"))
                 if plugins
@@ -306,7 +317,9 @@ def ileapp_task(
                 ileapp_type, ileapp_input, str(out_dir), tz, profile_path,
                 itunes_password, bool(image_password),
             )
-            tail = run_ileapp(self, cmd, env, str(work / "ileapp.log"))
+            tail = run_ileapp(
+                self, cmd, env, str(work / "ileapp.log"), (itunes_password, image_password)
+            )
             report_dir = out_dir / ileapp.REPORT_FOLDER
             if any(ileapp.WRONG_PASSWORD in line for line in tail):
                 raise RuntimeError(f"{name}: wrong iTunes backup password.")
@@ -387,4 +400,151 @@ def ileapp_task(
         output_files=output_files,
         workflow_id=workflow_id,
         task_report=task_report.to_dict(),
+    )
+
+
+EXTRACT_TASK_NAME = "openrelik-worker-ileapp.tasks.extract"
+EXTRACT_TASK_METADATA = {
+    "display_name": "iLEAPP: Extract artifact files",
+    "description": (
+        "Extract the source files that selected iLEAPP artifacts read (sms.db,"
+        " KnowledgeC.db, ...) from an iOS full file system extraction or an iTunes"
+        " backup, decrypted, as separate files with their original paths."
+    ),
+    "task_config": [
+        next(c for c in TASK_METADATA["task_config"] if c["name"] == "input_type"),
+        {
+            "name": "artifacts",
+            "label": "Artifacts",
+            "description": "iLEAPP artifacts whose source files to extract, such as sms, callHistory.",
+            "type": "autocomplete",
+            "items": list(ileapp.MODULES),
+            "required": False,
+        },
+        {
+            "name": "profile",
+            "label": "Profile",
+            "description": "Or every artifact of an iLEAPP profile.",
+            "type": "select",
+            "items": sorted(ileapp.PROFILES),
+            "required": False,
+        },
+        next(c for c in TASK_METADATA["task_config"] if c["name"] == "itunes_password"),
+    ],
+}
+SEEK_SCRIPT = str(Path(__file__).with_name("leapp_seek.py"))
+
+
+def seek_files(task, ileapp_type, ileapp_input, patterns, work: Path, password) -> list[dict]:
+    """Copy out the files matching patterns with iLEAPP's own file seekers."""
+    request = work / "seek.json"
+    request.write_text(json.dumps({
+        "type": ileapp_type,
+        "input": ileapp_input,
+        "data_folder": str(work / "files"),
+        "patterns": patterns,
+        "result": str(work / "found.json"),
+    }))
+    env = dict(os.environ)
+    if password:
+        env[ITUNES_PASSWORD_ENV] = password
+    try:
+        run_ileapp(task, [ileapp.ILEAPP_PYTHON, SEEK_SCRIPT, str(request)], env,
+                   str(work / "seek.log"), (password,))
+    except RuntimeError as error:
+        if "Incorrect password" in str(error):
+            raise RuntimeError("wrong iTunes backup password") from error
+        raise
+    return json.loads((work / "found.json").read_text())
+
+
+@celery.task(bind=True, name=EXTRACT_TASK_NAME, metadata=EXTRACT_TASK_METADATA)
+def extract(
+    self,
+    pipe_result: str = None,
+    input_files: list = None,
+    output_path: str = None,
+    workflow_id: str = None,
+    task_config: dict = None,
+) -> str:
+    """Extract the source files of selected iLEAPP artifacts."""
+    task_config = task_config or {}
+    input_files = get_input_files(pipe_result, input_files or [], filter=COMPATIBLE_INPUTS)
+    telemetry.add_attribute_to_current_span("input_files", input_files)
+    if not input_files:
+        raise RuntimeError("No iOS extraction or iTunes backup in the input files.")
+    plugins = ileapp.selected_plugins(
+        _split(task_config.get("artifacts")), task_config.get("profile")
+    )
+    if not plugins:
+        raise RuntimeError("Select artifacts or a profile to extract.")
+    input_type = task_config.get("input_type") or ileapp.INPUT_AUTO
+    itunes_password = task_config.get("itunes_password") or None
+    # Each pattern belongs to the first selected artifact that has it.
+    pattern_artifact = {}
+    for plugin in plugins:
+        for pattern in ileapp.MODULES[plugin]["paths"]:
+            pattern_artifact.setdefault(pattern, plugin)
+
+    output_files = []
+    sections = []
+    for input_file in input_files:
+        name = input_file.get("display_name") or os.path.basename(input_file["path"])
+        source = ileapp.detect_input(input_file["path"], name, input_type)
+        if source.archive == "raw":
+            raise RuntimeError(
+                f"{name}: extracting files from a disk image is not supported; use a tar"
+                " or zip extraction, or run 'iLEAPP: iOS artifacts'."
+            )
+        self.send_event("task-progress", data={"file": name, "input": source.kind})
+        work = Path(tempfile.mkdtemp(prefix="ileapp-", dir=output_path))
+        per_artifact = Counter()
+        try:
+            ileapp_input, ileapp_type, _ = prepare_input(
+                input_file["path"], name, source, work, itunes_password
+            )
+            try:
+                found = seek_files(
+                    self, ileapp_type, ileapp_input, list(pattern_artifact), work,
+                    itunes_password,
+                )
+            except RuntimeError as error:
+                if str(error) == "wrong iTunes backup password":
+                    raise RuntimeError(f"{name}: wrong iTunes backup password.") from error
+                raise
+            data_folder = work / "files"
+            seen = set()
+            for item in found:
+                path = Path(item["path"])
+                if path in seen:
+                    continue
+                seen.add(path)
+                artifact = pattern_artifact[item["pattern"]]
+                per_artifact[artifact] += 1
+                output = create_output_file(
+                    output_path,
+                    display_name=path.name,
+                    original_path="/" + path.relative_to(data_folder).as_posix(),
+                    data_type=f"ileapp:file:{timeline.slug(artifact)}",
+                    source_file_id=input_file.get("id"),
+                )
+                shutil.move(path, output.path)
+                output_files.append(output.to_dict())
+        finally:
+            shutil.rmtree(work, ignore_errors=True)
+        sections.append((name, source.kind, per_artifact))
+
+    report = Report(f"iLEAPP file extraction ({len(output_files)} files)")
+    report.summary = f"Extracted {len(output_files)} files for {len(plugins)} artifacts."
+    for name, kind, per_artifact in sections:
+        section = report.add_section()
+        section.add_header(f"{name} ({kind})")
+        table = MarkdownTable(["Artifact", "Files"])
+        for plugin in plugins:
+            table.add_row([plugin, str(per_artifact.get(plugin, 0))])
+        section.add_table(table)
+    return create_task_result(
+        output_files=output_files,
+        workflow_id=workflow_id,
+        task_report=report.to_dict(),
     )

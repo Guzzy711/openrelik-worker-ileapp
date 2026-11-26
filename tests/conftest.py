@@ -156,12 +156,73 @@ FAKE_ILEAPP = textwrap.dedent(
 )
 
 
+FAKE_SEARCH_FILES = textwrap.dedent(
+    """
+    import fnmatch, os, plistlib, shutil, tarfile, zipfile
+
+    class _Seeker:
+        def search(self, pattern):
+            found = []
+            for name in self.names():
+                clean = name.lstrip("./")
+                if fnmatch.fnmatch("/" + clean, pattern):
+                    dest = os.path.join(self.data, clean)
+                    os.makedirs(os.path.dirname(dest), exist_ok=True)
+                    self.copy(name, dest)
+                    found.append(dest)
+            return found
+
+    class FileSeekerTar(_Seeker):
+        def __init__(self, path, data):
+            self.archive, self.data = tarfile.open(path, "r:*"), data
+        def names(self):
+            return [m.name for m in self.archive.getmembers() if m.isfile()]
+        def copy(self, name, dest):
+            with self.archive.extractfile(name) as src, open(dest, "wb") as dst:
+                shutil.copyfileobj(src, dst)
+
+    class FileSeekerZip(_Seeker):
+        def __init__(self, path, data):
+            self.archive, self.data = zipfile.ZipFile(path), data
+        def names(self):
+            return [n for n in self.archive.namelist() if not n.endswith("/")]
+        def copy(self, name, dest):
+            with self.archive.open(name) as src, open(dest, "wb") as dst:
+                shutil.copyfileobj(src, dst)
+
+    def get_itunes_backup_type(folder):
+        return "Manifest.db" if os.path.exists(os.path.join(folder, "Manifest.db")) else None
+
+    def check_itunes_backup_status(folder, backup_type):
+        with open(os.path.join(folder, "Manifest.plist"), "rb") as fh:
+            return True, bool(plistlib.load(fh).get("IsEncrypted")), ""
+
+    def decrypt_itunes_backup(folder, password):
+        if password != "right":
+            return None, "Incorrect password" if password else "No password provided"
+        print(f"Manifest.db was successfully decrypted with passcode {password}")
+        return ["key"], "Decryption successful"
+
+    class FileSeekerItunes(_Seeker):
+        # Backup files are hashed; this fake keeps one: 3d/... is sms.db.
+        def __init__(self, folder, data, backup_type, keys):
+            self.folder, self.data = folder, data
+        def names(self):
+            return ["private/var/mobile/Library/SMS/sms.db"]
+        def copy(self, name, dest):
+            shutil.copyfile(os.path.join(self.folder, "3d", "3d0d7e5fb2ce288813306e4d4636395e047a3d28"), dest)
+    """
+)
+
+
 @pytest.fixture
 def fake_ileapp(tmp_path, monkeypatch):
     """A stand-in ileapp.py that writes a small report; returns its argv file."""
     folder = tmp_path / "ileapp"
     folder.mkdir()
     (folder / "ileapp.py").write_text(FAKE_ILEAPP)
+    (folder / "scripts").mkdir()
+    (folder / "scripts" / "search_files.py").write_text(FAKE_SEARCH_FILES)
     args_file = tmp_path / "args.json"
     monkeypatch.setattr(ileapp, "ILEAPP_DIR", str(folder))
     monkeypatch.setattr(ileapp, "ILEAPP_PYTHON", sys.executable)

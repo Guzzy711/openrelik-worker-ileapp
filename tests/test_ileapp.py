@@ -136,7 +136,8 @@ def test_command():
 def test_catalog():
     assert ileapp.ILEAPP_VERSION
     assert len(ileapp.MODULES) > 1000
-    assert all(set(info) == {"name", "category"} for info in ileapp.MODULES.values())
+    assert all(set(info) == {"name", "category", "paths"} for info in ileapp.MODULES.values())
+    assert ileapp.MODULES["sms"]["paths"][0] == "*/Library/SMS/sms.db*"
     # Every profile names known modules.
     for plugins in ileapp.PROFILES.values():
         assert set(plugins) <= set(ileapp.MODULES)

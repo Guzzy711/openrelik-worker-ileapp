@@ -28,6 +28,15 @@ def _text(node):
     return node.value if isinstance(node, ast.Constant) and isinstance(node.value, str) else None
 
 
+def _paths(node) -> list[str]:
+    """The file globs of an artifact: a string or a tuple/list of strings."""
+    if _text(node):
+        return [_text(node)]
+    if isinstance(node, (ast.Tuple, ast.List)):
+        return [_text(item) for item in node.elts if _text(item)]
+    return []
+
+
 def artifacts_in(source: str) -> dict:
     """The artifacts an iLEAPP plugin file declares in __artifacts_v2__."""
     found = {}
@@ -42,10 +51,11 @@ def artifacts_in(source: str) -> dict:
             plugin = _text(key)
             if not plugin or not isinstance(value, ast.Dict):
                 continue
-            fields = {_text(k): _text(v) for k, v in zip(value.keys, value.values)}
+            fields = {_text(k): v for k, v in zip(value.keys, value.values)}
             found[plugin] = {
-                "name": fields.get("name") or plugin,
-                "category": fields.get("category") or "",
+                "name": _text(fields.get("name")) or plugin,
+                "category": _text(fields.get("category")) or "",
+                "paths": _paths(fields.get("paths")),
             }
     return found
 
