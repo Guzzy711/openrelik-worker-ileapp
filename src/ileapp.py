@@ -105,7 +105,13 @@ def detect_input(path: str, name: str, input_type: str = INPUT_AUTO) -> Input:
         return Input(INPUT_FFS, archive)
     if input_type == INPUT_FFS:
         return Input(INPUT_FFS, archive)
-    folder = backup_root(member_names(path, archive))
+    try:
+        folder = backup_root(member_names(path, archive))
+    except (EOFError, OSError, tarfile.TarError, zipfile.BadZipFile) as error:
+        raise RuntimeError(
+            f"{name}: the archive is truncated or damaged ({error}). Check that the"
+            " upload finished and the file is complete."
+        ) from error
     if folder is not None:
         return Input(INPUT_ITUNES, archive, folder)
     if input_type == INPUT_ITUNES:

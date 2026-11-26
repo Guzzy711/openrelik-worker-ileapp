@@ -80,6 +80,19 @@ def test_detect_forced_types(ffs_zip, backup_zip):
         ileapp.detect_input(ffs_zip, "ffs.txt")
 
 
+def test_detect_truncated_archive(ffs_tgz, tmp_path):
+    # An upload that stopped early: the gzip stream ends without its end marker.
+    data = open(ffs_tgz, "rb").read()
+    truncated = tmp_path / "cut.tar.gz"
+    truncated.write_bytes(data[: len(data) // 2])
+    with pytest.raises(RuntimeError, match="cut.tar.gz: the archive is truncated or damaged"):
+        ileapp.detect_input(str(truncated), truncated.name)
+    broken = tmp_path / "broken.zip"
+    broken.write_bytes(b"not a zip")
+    with pytest.raises(RuntimeError, match="broken.zip: the archive is truncated or damaged"):
+        ileapp.detect_input(str(broken), broken.name)
+
+
 @pytest.mark.parametrize("fixture", ["backup_zip", "backup_tar"])
 def test_extract_backup(fixture, request, tmp_path):
     path = request.getfixturevalue(fixture)
