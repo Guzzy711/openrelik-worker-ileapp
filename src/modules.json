@@ -1,0 +1,5761 @@
+{
+ "ileapp_version": "2026.4.7",
+ "modules": {
+  "AMDSQLiteDB_StorageCapacity": {
+   "category": "Device Information",
+   "name": "Device Storage Capacity"
+  },
+  "AMDSQLiteDB_UsageEvents": {
+   "category": "App Usage",
+   "name": "App Usage Events (AMDSQLiteDB)"
+  },
+  "AshHistory": {
+   "category": "Linux",
+   "name": "Ash Shell History"
+  },
+  "CacheSQLite_Locations": {
+   "category": "Locations",
+   "name": "Cache Locations"
+  },
+  "DiscordChatsA": {
+   "category": "Discord",
+   "name": "Discord Chats (KV Storage)"
+  },
+  "Oops": {
+   "category": "Oops",
+   "name": "Oops: Make New Friends"
+  },
+  "Ph001_1AssetBasicDataPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph001.1-Asset Basic Data-PhDaPsql"
+  },
+  "Ph001_2AssetBasicDataSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph001.2-Asset Basic Data-SyndPL"
+  },
+  "Ph001_3AssetBasicDataGenPlayPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph001.3-Asset Basic Data-GenPlayPsql"
+  },
+  "Ph002_1AssetBasicGenAlbumDataPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph002.1-Asset Basic Data & GenAlbum Data-PhDaPsql"
+  },
+  "Ph002_2AssetBasicConversationDataSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph002.2-Asset Basic Data & Convers Data-SyndPL"
+  },
+  "Ph002_3AssetBasicGenAlbumGenPlayPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph002.3-Asset Basic Data & GenAlbum Data-GenPlayPsql"
+  },
+  "Ph003_1TrashedRecentlyDeletedPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph003.1-Trashed Recently Deleted-PhDaPsql"
+  },
+  "Ph003_2RemovedfromCameraRollSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph003.2-Removed from Camera Roll-SyndPL"
+  },
+  "Ph003_3TrashedRecentlyDeletedGenPlayPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph003.3-Trashed Recently Deleted-GenPlayPsql"
+  },
+  "Ph004_1HiddenPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph004.1-Hidden-PhDaPsql"
+  },
+  "Ph004_3HiddenGenPlayPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph004.3-Hidden-GenPlayPsql"
+  },
+  "Ph005_1AssetshavevalidlocationsPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph005.1-Assets have valid locations-PhDaPsql"
+  },
+  "Ph005_2AssetshavevalidlocationsSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph005.2-Assets have valid locations-SyndPL"
+  },
+  "Ph005_3AssetshavevalidlocationsGenPlayPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph005.3-Assets have valid locations-GenPlayPsql"
+  },
+  "Ph006_1ViewandPlayDataPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph006.1-View and Play Data-PhDaPsql"
+  },
+  "Ph006_2ViewandPlayDataSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph006.2-View and Play Data-SyndPL"
+  },
+  "Ph006_3ViewandPlayDataGenPlayPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph006.3-View and Play Data-GenPlayPsql"
+  },
+  "Ph007_1FavoritePhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph007.1-Favorite-PhDaPsql"
+  },
+  "Ph007_3FavoriteGenPlayPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph007.3-Favorite-GenPlayPsql"
+  },
+  "Ph008_1HasAdjustmentPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph008.1-Has Adjustment-PhDaPsql"
+  },
+  "Ph008_3HasAdjustmentGenPlayPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph008.3-Has Adjustment-GenPlayPsql"
+  },
+  "Ph009_1BurstAvalanchePhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph009.1-Burst Avalanche-PhDaPsql"
+  },
+  "Ph009_3BurstAvalancheGenPlayPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph009.3-Burst Avalanche-GenPlayPsql"
+  },
+  "Ph011_1KwrdsCapsTitlesDescripsLikesBasicAsstDataPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph011.1-KwrdsCapsTitlesDescripsLikesBasicAsstData-PhDaPsql"
+  },
+  "Ph011_3KwrdsCapsTitlesDescripsLikesBasicAsstDataGenPlayPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph011.3-KwrdsCapsTitlesDescripsLikesBasicAsstData-GenPlayPsql"
+  },
+  "Ph015_1PeopleFacesNADPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph015.1-People & Faces NAD-PhDaPsql"
+  },
+  "Ph015_2PeopleFacesNADSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph015.2-People & Faces NAD-SyndPL"
+  },
+  "Ph016_1PeopleFacesAssetDataPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph016.1-People & Faces Asset Data-PhDaPsql"
+  },
+  "Ph016_2PeopleFacesAssetDataSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph016.2-People & Faces Asset Data-SyndPL"
+  },
+  "Ph017_1GenAIDetectedPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph017.1-Gen_AI_Detected-PhDaPsql"
+  },
+  "Ph017_2GenAIDetectedSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph017.2-Gen_AI_Detected-SyndPL"
+  },
+  "Ph017_3GenAIDetectedGenPlayPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph017.3-Gen_AI_Detected-GenPlayPsql"
+  },
+  "Ph020_1AlbumRecordswithNADPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph020.1-Album Records NAD-PhDaPsql"
+  },
+  "Ph020_2AlbumRecordswithNADSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph020.2-Album Records NAD-SyndPL"
+  },
+  "Ph020_3AlbumRecordswithNADGenPlayPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph020.3-Album Records NAD-GenPlayPsql"
+  },
+  "Ph021NonSharedAlbumRecordswithNADPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph021-Non-Shared Album Records NAD-PhDaPsql"
+  },
+  "Ph022AssetsinNonSharedAlbumsPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph022-Assets in Non-Shared Albums-PhDaPsql"
+  },
+  "Ph023SharedAlbumRecordsInviteswithNADPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph023-Shared Album Records & Invites NAD-PhDaPsql"
+  },
+  "Ph024AssetinSharedAlbumsInvitesPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph024-Assets in Shared Albums & Invites-PhDaPsql"
+  },
+  "Ph025_1SWYConversationRecordswithNADPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph025.1-SWY Conversation Records NAD-PhDaPsql"
+  },
+  "Ph025_2SWYConversationRecordswithNADSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph025.2-SWY Conversation Records NAD-SyndPL"
+  },
+  "Ph026_1SyndicationIDAssetsPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph026.1-Syndication ID Assets-PhDaPsql"
+  },
+  "Ph026_2SyndicationPLAssetsSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph026.2-Syndication PL Assets-SyndPL"
+  },
+  "Ph030iCloudSharedMethodswithNADPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph030-iCloud Shared Methods NAD-PhDaPsql"
+  },
+  "Ph031iCloudSPLwithParticipantswithNADPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph31-iCloud SPL with Participants NAD-PhDaPsql"
+  },
+  "Ph032iCloudSPLAssetswithContributorPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph032-iCloud SPL Assets with Contributor-PhDaPsql"
+  },
+  "Ph033iCldSPLAssetsfromothercontribPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph033-Shared Photo Library Asset Records-PhDaPsql"
+  },
+  "Ph034iCloudSharedLinkRecordswithNADPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph034-iCloud Shared Link Records with NAD-PhDaPsql"
+  },
+  "Ph035iCloudSharedLinkAssetsPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph035-iCloud Shared Link Assets-PhDaPsql"
+  },
+  "Ph050_1AssetIntResouPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph050.1-Asset_IntResou-PhDaPsql"
+  },
+  "Ph050_2AssetIntResouSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph050.2-Asset_IntResou-SyndPL"
+  },
+  "Ph050_3AssetIntResouGenPlayPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph050.3-Asset_IntResou-GenPlayPsql"
+  },
+  "Ph051PossibleOptimizedAssetsIntResouPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph051-Possible_Optimized_Assets_IntResou-PhDaPsql"
+  },
+  "Ph080ComAppleMobileSlideshowPlist": {
+   "category": "Photos.sqlite",
+   "name": "Ph080-Com-Apple-MobileSlideshow-Plist"
+  },
+  "Ph081ComAppleCameraPlist": {
+   "category": "Photos.sqlite",
+   "name": "Ph081-Com-Apple-Camera-Plist"
+  },
+  "Ph082ComAppleMediaAnalysisDPlist": {
+   "category": "Photos.sqlite",
+   "name": "Ph082-Com-Apple-MediaAnalysisD-Plist"
+  },
+  "Ph083ComApplePurpleBuddyPlist": {
+   "category": "Photos.sqlite",
+   "name": "Ph083-Com-Apple-PurpleBuddy-Plist"
+  },
+  "Ph084CameraSmartSharingMetadataPlist": {
+   "category": "Photos.sqlite",
+   "name": "Ph084-Camera-Smart-Sharing-Metadata-Plist"
+  },
+  "Ph085accountsdcloudServiceEnableLogPlist": {
+   "category": "Photos.sqlite",
+   "name": "Ph085-accountsd-cloud-Service-Enable-Log-Plist"
+  },
+  "Ph086assetsdcloudServiceEnableLogPlist": {
+   "category": "Photos.sqlite",
+   "name": "Ph086-assetsd-cloud-Service-Enable-Log-Plist"
+  },
+  "Ph087UFEDdevcievaluesplist": {
+   "category": "Photos.sqlite",
+   "name": "Ph087-UFED-device-values-Plist"
+  },
+  "Ph094_1iOS14RefforAssetAnalysisPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph094.1-iOS14_Ref_for_Asset_Analysis-PhDaPsql"
+  },
+  "Ph094_2iOS14RefforAssetAnalysisSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph094.2-iOS14_Ref_for_Asset_Analysis-SyndPL"
+  },
+  "Ph095_1iOS15RefforAssetAnalysisPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph095.1-iOS15_Ref_for_Asset_Analysis-PhDaPsql"
+  },
+  "Ph095_2iOS15RefforAssetAnalysisSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph095.2-iOS15_Ref_for_Asset_Analysis-SyndPL"
+  },
+  "Ph096_1iOS16RefforAssetAnalysisPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph096.1-iOS16_Ref_for_Asset_Analysis-PhDaPsql"
+  },
+  "Ph096_2iOS16RefforAssetAnalysisSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph096.2-iOS16_Ref_for_Asset_Analysis-SyndPL"
+  },
+  "Ph097_1iOS17RefforAssetAnalysisPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph097.1-iOS17_Ref_for_Asset_Analysis-PhDaPsql"
+  },
+  "Ph097_2iOS17RefforAssetAnalysisSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph097.2-iOS17_Ref_for_Asset_Analysis-SyndPL"
+  },
+  "Ph098_1iOS18RefforAssetAnalysisPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph098.1-iOS18_Ref_for_Asset_Analysis-PhDaPsql"
+  },
+  "Ph098_2iOS18RefforAssetAnalysisSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph098.2-iOS18_Ref_for_Asset_Analysis-SyndPL"
+  },
+  "Ph098_3iOS18RefforAssetAnalysisGenPlayPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph098.3-iOS18_Ref_for_Asset_Analysis-GenPlayPsql"
+  },
+  "Ph126_1iOS26RefforAssetAnalysisPhDaPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph126.1-iOS26_Ref_for_Asset_Analysis-PhDaPsql"
+  },
+  "Ph126_2iOS26RefforAssetAnalysisSyndPL": {
+   "category": "Photos.sqlite",
+   "name": "Ph126.2-iOS26_Ref_for_Asset_Analysis-SyndPL"
+  },
+  "Ph126_3iOS26RefforAssetAnalysisGenPlayPsql": {
+   "category": "Photos.sqlite",
+   "name": "Ph126.3-iOS26_Ref_for_Asset_Analysis-GenPlayPsql"
+  },
+  "SMS_Missing_ROWIDs": {
+   "category": "SMS & iMessage",
+   "name": "SMS - Missing ROWIDs"
+  },
+  "accountConfig": {
+   "category": "Accounts",
+   "name": "Account Configuration"
+  },
+  "accountData": {
+   "category": "Accounts",
+   "name": "Account Data"
+  },
+  "addressBook": {
+   "category": "Contacts",
+   "name": "Address Book"
+  },
+  "advertisingID": {
+   "category": "Identifiers",
+   "name": "Advertising Identifier"
+  },
+  "airbnb_messages": {
+   "category": "Airbnb",
+   "name": "Airbnb - Messages"
+  },
+  "airdropId": {
+   "category": "Identifiers",
+   "name": "Airdrop ID"
+  },
+  "alarms": {
+   "category": "Clock",
+   "name": "Alarms"
+  },
+  "allTrailsTrailDetails": {
+   "category": "Health & Fitness",
+   "name": "AllTrails - Trail Details"
+  },
+  "allTrailsUserInfo": {
+   "category": "Health & Fitness",
+   "name": "AllTrails - User Info"
+  },
+  "amazon_account": {
+   "category": "Amazon Shopping",
+   "name": "Amazon - Account and App State"
+  },
+  "amazon_delivery_location": {
+   "category": "Amazon Shopping",
+   "name": "Amazon - Delivery Location"
+  },
+  "amazon_image_cache": {
+   "category": "Amazon Shopping",
+   "name": "Amazon - Image Cache"
+  },
+  "amazon_metric_batches": {
+   "category": "Amazon Shopping",
+   "name": "Amazon - Metric Batch Context"
+  },
+  "amazon_metric_events": {
+   "category": "Amazon Shopping",
+   "name": "Amazon - Metric Events"
+  },
+  "amazon_network_cache": {
+   "category": "Amazon Shopping",
+   "name": "Amazon - Network Cache"
+  },
+  "amazon_orders": {
+   "category": "Amazon Shopping",
+   "name": "Amazon - Orders"
+  },
+  "amazon_products": {
+   "category": "Amazon Shopping",
+   "name": "Amazon - Product Lookups"
+  },
+  "amazon_profiles": {
+   "category": "Amazon Shopping",
+   "name": "Amazon - Profiles"
+  },
+  "anonymousChat_accounts": {
+   "category": "Anonymous Chat & Fun",
+   "name": "Anonymous Chat & Fun - Accounts"
+  },
+  "anonymousChat_appInfo": {
+   "category": "Anonymous Chat & Fun",
+   "name": "Anonymous Chat & Fun - Application Info"
+  },
+  "anonymousChat_blocked": {
+   "category": "Anonymous Chat & Fun",
+   "name": "Anonymous Chat & Fun - Blocked Users"
+  },
+  "anonymousChat_conversations": {
+   "category": "Anonymous Chat & Fun",
+   "name": "Anonymous Chat & Fun - Conversations"
+  },
+  "anonymousChat_media": {
+   "category": "Anonymous Chat & Fun",
+   "name": "Anonymous Chat & Fun - Media"
+  },
+  "anonymousChat_messages": {
+   "category": "Anonymous Chat & Fun",
+   "name": "Anonymous Chat & Fun - Messages"
+  },
+  "anydeskConnectionHistory": {
+   "category": "AnyDesk",
+   "name": "AnyDesk - Connection History"
+  },
+  "anydeskSettings": {
+   "category": "AnyDesk",
+   "name": "AnyDesk - Settings"
+  },
+  "anydeskTraceStartups": {
+   "category": "AnyDesk",
+   "name": "AnyDesk - Trace Log Startups"
+  },
+  "appCookies": {
+   "category": "Cookies",
+   "name": "Cookies - Binary Cookies"
+  },
+  "appGrouplisting": {
+   "category": "Installed Apps",
+   "name": "Bundle ID by AppGroup & PluginKit IDs"
+  },
+  "appStoreCachedRequests": {
+   "category": "App Store",
+   "name": "App Store - Cached Requests"
+  },
+  "appStoreSearches": {
+   "category": "App Store",
+   "name": "App Store - Searches"
+  },
+  "app_conduit": {
+   "category": "App Conduit",
+   "name": "App Conduit"
+  },
+  "appleAccountDeletedDeviceList": {
+   "category": "Accounts",
+   "name": "Apple Account - Deleted Device List"
+  },
+  "appleAccountDeviceList": {
+   "category": "Accounts",
+   "name": "Apple Account - Device List"
+  },
+  "appleIntelligenceReport": {
+   "category": "Apple Intelligence",
+   "name": "Apple Intelligence Report"
+  },
+  "appleLocationd": {
+   "category": "Identifiers",
+   "name": "Location Services"
+  },
+  "appleMapsApplication": {
+   "category": "Locations",
+   "name": "Apple Maps Last Activity Camera"
+  },
+  "appleMapsGroup": {
+   "category": "Locations",
+   "name": "Apple Maps Group"
+  },
+  "appleMapsSignificantLocations": {
+   "category": "Locations",
+   "name": "Apple Maps Significant Locations Visits (routined)"
+  },
+  "appleMapsSignificantLocationsVisits": {
+   "category": "Locations",
+   "name": "Apple Maps Significant Locations (routined)"
+  },
+  "appleMapsTrips": {
+   "category": "Locations",
+   "name": "Apple Maps Trips (routined)"
+  },
+  "appleMusicRecentSearchTerms": {
+   "category": "Apple Music",
+   "name": "Apple Music Recent Search Terms"
+  },
+  "appleMusicRecentlySearched": {
+   "category": "Apple Music",
+   "name": "Apple Music Recently Searched"
+  },
+  "appleRecents": {
+   "category": "User Activity",
+   "name": "Apple Recents"
+  },
+  "appleWalletTransactions": {
+   "category": "Apple Wallet",
+   "name": "Apple Wallet Transactions"
+  },
+  "appleWatchMailAccounts": {
+   "category": "Apple Watch",
+   "name": "Apple Watch Mail Accounts"
+  },
+  "appleWatchMailMailboxes": {
+   "category": "Apple Watch",
+   "name": "Apple Watch Mail Mailboxes"
+  },
+  "appleWatchMailSyncedMessages": {
+   "category": "Apple Watch",
+   "name": "Apple Watch Mail Synced Messages"
+  },
+  "appleWatchPhotoCollectionAssets": {
+   "category": "Apple Watch",
+   "name": "Apple Watch Photo Collection Assets"
+  },
+  "appleWatchPhotoCollections": {
+   "category": "Apple Watch",
+   "name": "Apple Watch Photo Collections"
+  },
+  "appleWatchRegistryDevices": {
+   "category": "Apple Watch",
+   "name": "Apple Watch Registry Devices"
+  },
+  "appleWatchRegistryHistory": {
+   "category": "Apple Watch",
+   "name": "Apple Watch Registry History"
+  },
+  "appleWatchWeatherCities": {
+   "category": "Apple Watch",
+   "name": "Apple Watch Weather Cities"
+  },
+  "appleWifiBSSList": {
+   "category": "WiFi Connections",
+   "name": "WiFi BSS List"
+  },
+  "appleWifiKnownNetworks": {
+   "category": "WiFi Connections",
+   "name": "WiFi Known Networks Info"
+  },
+  "appleWifiKnownNetworksTimes": {
+   "category": "WiFi Connections",
+   "name": "WiFi Known Networks Times"
+  },
+  "appleWifiScannedPrivate": {
+   "category": "WiFi Connections",
+   "name": "WiFi Scanned Networks (Private)"
+  },
+  "apple_atx_images": {
+   "category": "Images",
+   "name": "Apple ATX Images"
+  },
+  "apple_sms_preview_ktx_atx": {
+   "category": "SMS & iMessage",
+   "name": "Apple SMS Preview Cache"
+  },
+  "applewalletcards": {
+   "category": "Apple Wallet",
+   "name": "Apple Wallet Cards"
+  },
+  "applicationSnapshots": {
+   "category": "Installed Apps",
+   "name": "App Snapshots"
+  },
+  "atx_datastore": {
+   "category": "Location",
+   "name": "iOS ATXDatastore"
+  },
+  "augustAccount": {
+   "category": "August",
+   "name": "August - Account"
+  },
+  "augustBattery": {
+   "category": "August",
+   "name": "August - Lock Battery"
+  },
+  "augustHouses": {
+   "category": "August",
+   "name": "August - Houses"
+  },
+  "augustLinkedApps": {
+   "category": "August",
+   "name": "August - Linked Apps"
+  },
+  "augustLockUsers": {
+   "category": "August",
+   "name": "August - Lock Users"
+  },
+  "augustLocks": {
+   "category": "August",
+   "name": "August - Locks"
+  },
+  "augustOfflineKeys": {
+   "category": "August",
+   "name": "August - Lock Offline Keys"
+  },
+  "augustSubscriptions": {
+   "category": "August",
+   "name": "August - Subscriptions"
+  },
+  "backupSettings": {
+   "category": "Identifiers",
+   "name": "Backup Settings"
+  },
+  "batteryUISysdiagnoseApps": {
+   "category": "Battery",
+   "name": "Battery UI - Per-App Runtime"
+  },
+  "batteryUISysdiagnoseBuckets": {
+   "category": "Battery",
+   "name": "Battery UI - Time Buckets"
+  },
+  "batteryUISysdiagnoseSnapshots": {
+   "category": "Battery",
+   "name": "Battery UI - Snapshots and Upgrade Marker"
+  },
+  "battery_bdc": {
+   "category": "Battery",
+   "name": "Battery Data Collection (BDC)"
+  },
+  "battery_bdc_cpmsrc": {
+   "category": "Battery",
+   "name": "Battery Data Collection (BDC) - CPMSRC"
+  },
+  "battery_bdc_daily": {
+   "category": "Battery",
+   "name": "Battery Data Collection (BDC) - Daily"
+  },
+  "battery_bdc_obc": {
+   "category": "Battery",
+   "name": "Battery Data Collection (BDC) - OBC"
+  },
+  "battery_bdc_once": {
+   "category": "Battery",
+   "name": "Battery Data Collection (BDC) - Once"
+  },
+  "battery_bdc_smartcharging": {
+   "category": "Battery",
+   "name": "Battery Data Collection (BDC) - SmartCharging"
+  },
+  "battery_bdc_timestamps": {
+   "category": "Battery",
+   "name": "Battery Data Collection (BDC) - Timestamps"
+  },
+  "battery_bdc_weekly": {
+   "category": "Battery",
+   "name": "Battery Data Collection (BDC) - Weekly"
+  },
+  "bereal_accounts": {
+   "category": "BeReal",
+   "name": "BeReal Accounts"
+  },
+  "bereal_blocked_users": {
+   "category": "BeReal",
+   "name": "BeReal Blocked Users"
+  },
+  "bereal_chat_list": {
+   "category": "BeReal",
+   "name": "BeReal Chat List"
+  },
+  "bereal_comments": {
+   "category": "BeReal",
+   "name": "BeReal Comments"
+  },
+  "bereal_contacts": {
+   "category": "BeReal",
+   "name": "BeReal Contacts"
+  },
+  "bereal_friends": {
+   "category": "BeReal",
+   "name": "BeReal Friends"
+  },
+  "bereal_messages": {
+   "category": "BeReal",
+   "name": "BeReal Messages"
+  },
+  "bereal_persons": {
+   "category": "BeReal",
+   "name": "BeReal Persons"
+  },
+  "bereal_pinned_memories": {
+   "category": "BeReal",
+   "name": "BeReal Pinned Memories"
+  },
+  "bereal_posts": {
+   "category": "BeReal",
+   "name": "BeReal Posts"
+  },
+  "bereal_realmojis": {
+   "category": "BeReal",
+   "name": "BeReal RealMojis"
+  },
+  "biomeDbAppOpenings": {
+   "category": "Biome",
+   "name": "Biome DB - App Openings"
+  },
+  "biomeDbAppOpeningsHourly": {
+   "category": "Biome",
+   "name": "Biome DB - App Openings (Hourly)"
+  },
+  "biomeDbAudioRoute": {
+   "category": "Biome",
+   "name": "Biome DB - Audio Route (Daily)"
+  },
+  "biomeDbBacklightEvents": {
+   "category": "Biome",
+   "name": "Biome DB - Backlight Events"
+  },
+  "biomeDbButtonClicks": {
+   "category": "Biome",
+   "name": "Biome DB - Button Clicks (Daily)"
+  },
+  "biomeDbCablePlugEvents": {
+   "category": "Biome",
+   "name": "Biome DB - Cable Plug Events"
+  },
+  "biomeDbCarPlay": {
+   "category": "Biome",
+   "name": "Biome DB - CarPlay Activity (Daily)"
+  },
+  "biomeDbMinBattery": {
+   "category": "Biome",
+   "name": "Biome DB - Minimum Battery (Daily)"
+  },
+  "biomeIntelligenceEntities": {
+   "category": "Biome",
+   "name": "Biome DB - Intelligence Platform Entities"
+  },
+  "biomeKeyboardTokens": {
+   "category": "Biome",
+   "name": "Biome - Keyboard Learned Tokens"
+  },
+  "biomeLocationSemantic": {
+   "category": "Biome",
+   "name": "Biome - Location Semantic"
+  },
+  "biomeMessagesRead": {
+   "category": "Biome",
+   "name": "Biome - Messages Read"
+  },
+  "biomeProactiveMail": {
+   "category": "Biome",
+   "name": "Biome - Proactive Harvesting Mail"
+  },
+  "biomeProactiveMailBody": {
+   "category": "Biome",
+   "name": "Biome - Proactive Harvesting Mail Body"
+  },
+  "biomeProactiveMessages": {
+   "category": "Biome",
+   "name": "Biome - Proactive Harvesting Messages"
+  },
+  "biomeScreenTimeAppUsage": {
+   "category": "Biome",
+   "name": "Biome - ScreenTime App Usage"
+  },
+  "biomeSetsContacts": {
+   "category": "Biome",
+   "name": "Biome Sets - Contacts"
+  },
+  "biomeSetsFindMyDevices": {
+   "category": "Biome",
+   "name": "Biome Sets - Find My Devices"
+  },
+  "biomeSetsInstalledApps": {
+   "category": "Biome",
+   "name": "Biome Sets - Installed Apps"
+  },
+  "biomeSetsPhoneIndexedCalls": {
+   "category": "Biome",
+   "name": "Biome Sets - Phone Indexed Calls"
+  },
+  "biomeSetsShortcutEntities": {
+   "category": "Biome",
+   "name": "Biome Sets - App Shortcut Entities"
+  },
+  "biomeSetsShortcutPhrases": {
+   "category": "Biome",
+   "name": "Biome Sets - App Shortcut Phrases"
+  },
+  "biomeSetsSignificantLocations": {
+   "category": "Biome",
+   "name": "Biome Sets - Significant Locations"
+  },
+  "biome_sync": {
+   "category": "Biome",
+   "name": "Biome - Device Syncs"
+  },
+  "biome_sync_merged_events": {
+   "category": "Biome",
+   "name": "Biome - Sync Merged Events"
+  },
+  "biome_sync_messages": {
+   "category": "Biome",
+   "name": "Biome - Sync Messages"
+  },
+  "blockedContacts": {
+   "category": "Contacts",
+   "name": "Blocked contacts"
+  },
+  "bluetooth_devices": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - Bluetooth Devices"
+  },
+  "bluetooth_status": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - Bluetooth Status"
+  },
+  "booking_account": {
+   "category": "Booking.com",
+   "name": "Booking - Account"
+  },
+  "booking_booked": {
+   "category": "Booking.com",
+   "name": "Booking - Booked"
+  },
+  "booking_flights_searched": {
+   "category": "Booking.com",
+   "name": "Booking - Flights Searched"
+  },
+  "booking_notifications": {
+   "category": "Booking.com",
+   "name": "Booking - Notifications"
+  },
+  "booking_payment_methods": {
+   "category": "Booking.com",
+   "name": "Booking - Payment Methods"
+  },
+  "booking_recently_booked": {
+   "category": "Booking.com",
+   "name": "Booking - Recently Booked"
+  },
+  "booking_recently_searched": {
+   "category": "Booking.com",
+   "name": "Booking - Recently Searched"
+  },
+  "booking_stored_destinations": {
+   "category": "Booking.com",
+   "name": "Booking - Stored Destinations"
+  },
+  "booking_travellers": {
+   "category": "Booking.com",
+   "name": "Booking - Travel Companions"
+  },
+  "booking_viewed": {
+   "category": "Booking.com",
+   "name": "Booking - Viewed"
+  },
+  "booking_wish_lists": {
+   "category": "Booking.com",
+   "name": "Booking - Wish Lists"
+  },
+  "botimMessages": {
+   "category": "BOTIM",
+   "name": "BOTIM - Messages"
+  },
+  "botimUsers": {
+   "category": "BOTIM",
+   "name": "BOTIM - Users"
+  },
+  "box_account": {
+   "category": "Box",
+   "name": "Box - Account"
+  },
+  "box_all_files": {
+   "category": "Box",
+   "name": "Box - All Files"
+  },
+  "box_comments": {
+   "category": "Box",
+   "name": "Box - Comments and Annotations"
+  },
+  "box_previews": {
+   "category": "Box",
+   "name": "Box - Previews"
+  },
+  "box_recents": {
+   "category": "Box",
+   "name": "Box - Recents"
+  },
+  "brave_ios_blocked_resources": {
+   "category": "Brave",
+   "name": "Brave - Blocked Resources"
+  },
+  "brave_ios_bookmarks": {
+   "category": "Brave",
+   "name": "Brave - Bookmarks and Favorites"
+  },
+  "brave_ios_recent_searches": {
+   "category": "Brave",
+   "name": "Brave - Recent Searches"
+  },
+  "brave_ios_recently_closed": {
+   "category": "Brave",
+   "name": "Brave - Recently Closed Tabs"
+  },
+  "brave_ios_tabs": {
+   "category": "Brave",
+   "name": "Brave - Open Tabs"
+  },
+  "brave_ios_wallet_assets": {
+   "category": "Brave",
+   "name": "Brave - Wallet Assets"
+  },
+  "brctl_boot_history": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - iCloud Drive Version History (brctl)"
+  },
+  "brctl_containers": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - iCloud Drive Containers (brctl)"
+  },
+  "brctl_state": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - iCloud Drive Sync State (brctl)"
+  },
+  "bumbleAccount": {
+   "category": "Bumble",
+   "name": "Bumble - Account Details"
+  },
+  "bumbleMessages": {
+   "category": "Bumble",
+   "name": "Bumble - Messages"
+  },
+  "burnerCache_accounts": {
+   "category": "Burner Cache",
+   "name": "Burner Cache Accounts"
+  },
+  "burnerCache_contacts": {
+   "category": "Burner Cache",
+   "name": "Burner Cache Contacts"
+  },
+  "burnerCache_messages": {
+   "category": "Burner Cache",
+   "name": "Burner Cache Messages"
+  },
+  "burnerCache_numbers": {
+   "category": "Burner Cache",
+   "name": "Burner Cache Numbers"
+  },
+  "c2paProvenance": {
+   "category": "AI Provenance",
+   "name": "C2PA Content Provenance (AI Provenance)"
+  },
+  "cacheDeletePurgeHistory": {
+   "category": "System",
+   "name": "CacheDelete Purge History"
+  },
+  "cachev0": {
+   "category": "Image cacheV0",
+   "name": "Image cacheV0"
+  },
+  "calculatorHistory": {
+   "category": "Calculator",
+   "name": "Calculator - History"
+  },
+  "calculatorVault": {
+   "category": "Calculator#",
+   "name": "Calculator Vault Application"
+  },
+  "calendarBirthdays": {
+   "category": "Calendar",
+   "name": "Calendar Birthdays"
+  },
+  "calendarEvents": {
+   "category": "Calendar",
+   "name": "Calendar Events"
+  },
+  "calendarList": {
+   "category": "Calendar",
+   "name": "Calendar List"
+  },
+  "callHistory": {
+   "category": "Call History",
+   "name": "Call History"
+  },
+  "callHistoryGroupCall": {
+   "category": "Call History",
+   "name": "Call History - Group Call"
+  },
+  "callHistoryInteractionC": {
+   "category": "Call History",
+   "name": "interactionC Call History - Group Call"
+  },
+  "callHistoryTransactions": {
+   "category": "Call History",
+   "name": "Call History Transactions"
+  },
+  "carCD": {
+   "category": "Identifiers",
+   "name": "Last Car Connection and UDID"
+  },
+  "carkitConnectionEvents": {
+   "category": "CarPlay",
+   "name": "CarKit Connection Events"
+  },
+  "celWireless": {
+   "category": "Cellular",
+   "name": "Cellular Wireless"
+  },
+  "chatgptConversations": {
+   "category": "ChatGPT",
+   "name": "ChatGPT - Conversations"
+  },
+  "chatgptConversationsMetadata": {
+   "category": "ChatGPT",
+   "name": "ChatGPT - Conversations Metadata"
+  },
+  "chatgptDraftConversations": {
+   "category": "ChatGPT",
+   "name": "ChatGPT - Draft Conversations"
+  },
+  "chatgptMediaUploads": {
+   "category": "ChatGPT",
+   "name": "ChatGPT - Media Uploads"
+  },
+  "chatgptPreferences": {
+   "category": "ChatGPT",
+   "name": "ChatGPT - Preferences"
+  },
+  "chatgptVoicePrompts": {
+   "category": "ChatGPT",
+   "name": "ChatGPT - Voice Prompts"
+  },
+  "chromeAutofillEntries": {
+   "category": "Chromium",
+   "name": "Autofill Entries"
+  },
+  "chromeAutofillProfiles": {
+   "category": "Chromium",
+   "name": "Autofill Profiles"
+  },
+  "chromeBookmarks": {
+   "category": "Chromium",
+   "name": "Bookmarks"
+  },
+  "chromeCookies": {
+   "category": "Chromium",
+   "name": "Cookies"
+  },
+  "chromeDownloads": {
+   "category": "Chromium",
+   "name": "Downloads"
+  },
+  "chromeKeywordSearchTerms": {
+   "category": "Chromium",
+   "name": "Keyword Search Terms"
+  },
+  "chromeLoginData": {
+   "category": "Chromium",
+   "name": "Login Data"
+  },
+  "chromeMediaHistoryOrigins": {
+   "category": "Chromium",
+   "name": "Media History Origins"
+  },
+  "chromeMediaHistoryPlaybacks": {
+   "category": "Chromium",
+   "name": "Media History Playbacks"
+  },
+  "chromeMediaHistorySessions": {
+   "category": "Chromium",
+   "name": "Media History Sessions"
+  },
+  "chromeNetworkActionPredictor": {
+   "category": "Chromium",
+   "name": "Network Action Predictor"
+  },
+  "chromeOfflinePages": {
+   "category": "Chromium",
+   "name": "Offline Pages"
+  },
+  "chromeShortcuts": {
+   "category": "Chromium",
+   "name": "Omnibox Shortcuts"
+  },
+  "chromeTopSites": {
+   "category": "Chromium",
+   "name": "Top Sites"
+  },
+  "chromeWebHistory": {
+   "category": "Chromium",
+   "name": "Web History"
+  },
+  "chromeWebSearch": {
+   "category": "Chromium",
+   "name": "Web Searches"
+  },
+  "chromeWebVisits": {
+   "category": "Chromium",
+   "name": "Web Visits"
+  },
+  "chrome_ios_open_tab_entries": {
+   "category": "Chromium Sessions",
+   "name": "Chromium Open Tabs (iOS) - Navigation Entries"
+  },
+  "chrome_ios_open_tabs": {
+   "category": "Chromium Sessions",
+   "name": "Chromium Open Tabs (iOS) - Tabs"
+  },
+  "chrome_session_tab_state": {
+   "category": "Chromium Sessions",
+   "name": "Chromium Session Tabs - Tab State"
+  },
+  "chrome_session_tabs": {
+   "category": "Chromium Sessions",
+   "name": "Chromium Session Tabs - Navigation Entries"
+  },
+  "chrome_sync_device_info": {
+   "category": "Chrome Sync",
+   "name": "Chrome Sync - Device Info"
+  },
+  "chrome_sync_devices": {
+   "category": "Chrome Sync",
+   "name": "Chrome Sync - Session Devices"
+  },
+  "chrome_sync_sessions": {
+   "category": "Chrome Sync",
+   "name": "Chrome Sync - Synced Tabs"
+  },
+  "citizenAccount": {
+   "category": "Citizen",
+   "name": "Citizen - Cached User Profiles"
+  },
+  "citizenCachedRequests": {
+   "category": "Citizen",
+   "name": "Citizen - Cached API Requests"
+  },
+  "citizenColdLaunchLocations": {
+   "category": "Citizen",
+   "name": "Citizen - Cold Launch Locations"
+  },
+  "citizenIncidentHistory": {
+   "category": "Citizen",
+   "name": "Citizen - Viewed and Seen Incidents"
+  },
+  "citizenMapIncidents": {
+   "category": "Citizen",
+   "name": "Citizen - Cached Map Incidents"
+  },
+  "citizenNotificationImages": {
+   "category": "Citizen",
+   "name": "Citizen - Notification Images"
+  },
+  "cloud_configuration_details": {
+   "category": "Configuration Profiles",
+   "name": "Cloud Configuration Details"
+  },
+  "cloudkit_files": {
+   "category": "CloudKit",
+   "name": "iCloud Backup Files"
+  },
+  "cloudkit_participants": {
+   "category": "CloudKit",
+   "name": "CloudKit Share Participants"
+  },
+  "cloudkit_sharing": {
+   "category": "CloudKit",
+   "name": "CloudKit Shares"
+  },
+  "cloudkit_snapshots": {
+   "category": "CloudKit",
+   "name": "iCloud Backup Snapshots"
+  },
+  "clubhouseAccount": {
+   "category": "Clubhouse",
+   "name": "Clubhouse - Account Information"
+  },
+  "clubhouseContacts": {
+   "category": "Clubhouse",
+   "name": "Clubhouse - Suggested Invites"
+  },
+  "clubhouseConversations": {
+   "category": "Clubhouse",
+   "name": "Clubhouse - Conversations"
+  },
+  "clubhouseNotifications": {
+   "category": "Clubhouse",
+   "name": "Clubhouse - Received Notifications"
+  },
+  "cnnArticleRequests": {
+   "category": "CNN",
+   "name": "CNN - Article Requests"
+  },
+  "cnnSearches": {
+   "category": "CNN",
+   "name": "CNN - Searches"
+  },
+  "coinbase_account": {
+   "category": "Coinbase",
+   "name": "Coinbase - Account and Device"
+  },
+  "coinbase_wallet_account": {
+   "category": "Coinbase Wallet",
+   "name": "Coinbase Wallet - Account"
+  },
+  "coinbase_wallet_addresses": {
+   "category": "Coinbase Wallet",
+   "name": "Coinbase Wallet - Addresses"
+  },
+  "coinbase_wallet_assets": {
+   "category": "Coinbase Wallet",
+   "name": "Coinbase Wallet - Assets"
+  },
+  "coinbase_wallet_signed_transactions": {
+   "category": "Coinbase Wallet",
+   "name": "Coinbase Wallet - Signed Transactions"
+  },
+  "coinbase_wallet_transactions": {
+   "category": "Coinbase Wallet",
+   "name": "Coinbase Wallet - Transactions"
+  },
+  "coinbase_wallet_xpubs": {
+   "category": "Coinbase Wallet",
+   "name": "Coinbase Wallet - Extended Public Keys"
+  },
+  "coinbase_wallets": {
+   "category": "Coinbase",
+   "name": "Coinbase - Wallets and Balances"
+  },
+  "conDev": {
+   "category": "Connected Devices",
+   "name": "Connected Devices"
+  },
+  "configuration_profiles": {
+   "category": "Configuration Profiles",
+   "name": "Configuration Profiles"
+  },
+  "configuration_profiles_holding_tank": {
+   "category": "Configuration Profiles",
+   "name": "Configuration Profiles - Holding Tank"
+  },
+  "connected_device_info_consolidated_connected_device_history": {
+   "category": "Device Information",
+   "name": "Connected Device Information - Consolidated Connected Device History"
+  },
+  "connected_device_info_device_history": {
+   "category": "Device Information",
+   "name": "Connected Device Information - Connected Device and OS History"
+  },
+  "connected_device_information_current_device_info": {
+   "category": "Device Information",
+   "name": "Connected Device Information - Current Device Information"
+  },
+  "contactsDonations": {
+   "category": "Contacts",
+   "name": "Contacts Me Card Donations"
+  },
+  "containerManagerState": {
+   "category": "Sysdiagnose",
+   "name": "Container Manager State"
+  },
+  "containerManagerStateNoDirectory": {
+   "category": "Sysdiagnose",
+   "name": "Container Manager State - No Directory"
+  },
+  "containerManagerStateRegistrations": {
+   "category": "Sysdiagnose",
+   "name": "Container Manager State - Registrations"
+  },
+  "controlCenter": {
+   "category": "Control Center",
+   "name": "Control Center Configuration"
+  },
+  "coverme_ios_calls": {
+   "category": "CoverMe",
+   "name": "CoverMe - Call History"
+  },
+  "coverme_ios_login_days": {
+   "category": "CoverMe",
+   "name": "CoverMe - Login Days"
+  },
+  "coverme_ios_messages": {
+   "category": "CoverMe",
+   "name": "CoverMe - Messages"
+  },
+  "coverme_ios_numbers": {
+   "category": "CoverMe",
+   "name": "CoverMe - Numbers"
+  },
+  "craigslist_account_state": {
+   "category": "Craigslist",
+   "name": "Craigslist - Account and App State"
+  },
+  "craigslist_cached_postings": {
+   "category": "Craigslist",
+   "name": "Craigslist - Cached Posting Details"
+  },
+  "craigslist_cached_searches": {
+   "category": "Craigslist",
+   "name": "Craigslist - Cached Search Requests"
+  },
+  "craigslist_recent_searches": {
+   "category": "Craigslist",
+   "name": "Craigslist - Recent Searches"
+  },
+  "craigslist_saved_items": {
+   "category": "Craigslist",
+   "name": "Craigslist - Favorites, Hidden and Saved Searches"
+  },
+  "craigslist_startup_log": {
+   "category": "Craigslist",
+   "name": "Craigslist - Startup Log"
+  },
+  "craigslist_visited_postings": {
+   "category": "Craigslist",
+   "name": "Craigslist - Viewed Postings"
+  },
+  "crashlytics_logs": {
+   "category": "Crashlytics",
+   "name": "Crashlytics - Analytics Events"
+  },
+  "deviceActivator": {
+   "category": "Device Information",
+   "name": "iOS Device Activator Data"
+  },
+  "deviceDatam": {
+   "category": "Device Information",
+   "name": "Device Data"
+  },
+  "deviceName": {
+   "category": "Identifiers",
+   "name": "Device Name"
+  },
+  "dhcpHotspotClients": {
+   "category": "DHCP",
+   "name": "DHCP Hotspot Leases"
+  },
+  "dhcpLeases": {
+   "category": "DHCP",
+   "name": "DHCP Received List"
+  },
+  "diagnosticLogdEvents": {
+   "category": "System Activity",
+   "name": "Diagnostic Logd Time Zone and Shutdown Events"
+  },
+  "discordChats": {
+   "category": "Discord",
+   "name": "Discord - Chats"
+  },
+  "discordDevice": {
+   "category": "Discord",
+   "name": "Discord - Device and Sessions"
+  },
+  "discordDrafts": {
+   "category": "Discord",
+   "name": "Discord - Message Drafts"
+  },
+  "discordSelected": {
+   "category": "Discord",
+   "name": "Discord - Selected Guilds and Channels"
+  },
+  "discordServers": {
+   "category": "Discord",
+   "name": "Discord - Servers"
+  },
+  "discordSessions": {
+   "category": "Discord",
+   "name": "Discord - App Sessions"
+  },
+  "discord_cache": {
+   "category": "Discord",
+   "name": "Discord Cache"
+  },
+  "djiFlightRecordTxtRecords": {
+   "category": "DJI Drone",
+   "name": "DJI Drone - TXT Flight Records"
+  },
+  "djiFlightRecordTxtSummary": {
+   "category": "DJI Drone",
+   "name": "DJI Drone - TXT Flight Log Summary"
+  },
+  "dubox_cloud_files": {
+   "category": "Dubox",
+   "name": "Dubox - Cloud Files"
+  },
+  "dubox_contacts": {
+   "category": "Dubox",
+   "name": "Dubox - Contacts"
+  },
+  "dubox_conversations": {
+   "category": "Dubox",
+   "name": "Dubox - Conversations"
+  },
+  "dubox_messages": {
+   "category": "Dubox",
+   "name": "Dubox - Messages"
+  },
+  "dubox_photos": {
+   "category": "Dubox",
+   "name": "Dubox - Photos"
+  },
+  "duckduckgo_history": {
+   "category": "DuckDuckGo",
+   "name": "DuckDuckGo - Browsing History"
+  },
+  "duckduckgo_page_visits": {
+   "category": "DuckDuckGo",
+   "name": "DuckDuckGo - Page Visits"
+  },
+  "duetNotificationSuggestions": {
+   "category": "DuetExpertCenter",
+   "name": "DuetExpertCenter - Notification Suggestions"
+  },
+  "duetNotifications": {
+   "category": "DuetExpertCenter",
+   "name": "DuetExpertCenter - Notifications"
+  },
+  "duetlocations": {
+   "category": "Geolocation",
+   "name": "Duet Locations"
+  },
+  "dustAccount": {
+   "category": "Dust",
+   "name": "Dust - Account"
+  },
+  "dustContacts": {
+   "category": "Dust",
+   "name": "Dust - Contacts"
+  },
+  "dustMessages": {
+   "category": "Dust",
+   "name": "Dust - Messages"
+  },
+  "dustProfilePictureMetadata": {
+   "category": "Dust",
+   "name": "Dust - Profile Picture Metadata"
+  },
+  "easy4ipAlarms": {
+   "category": "Easy4ip",
+   "name": "Easy4ip - Camera Alarms"
+  },
+  "easy4ipCameras": {
+   "category": "Easy4ip",
+   "name": "Easy4ip - Cameras"
+  },
+  "emojiPreferenceKeys": {
+   "category": "User Activity",
+   "name": "Emoji Preferences"
+  },
+  "emojiRecents": {
+   "category": "User Activity",
+   "name": "Emoji Recents and Usage"
+  },
+  "faceTimeLinks": {
+   "category": "FaceTime",
+   "name": "FaceTime - Links"
+  },
+  "faceTimeMessages": {
+   "category": "FaceTime",
+   "name": "FaceTime Messages"
+  },
+  "facebookMessengerCalls": {
+   "category": "Facebook Messenger",
+   "name": "Facebook Messenger - Calls"
+  },
+  "facebookMessengerChats": {
+   "category": "Facebook Messenger",
+   "name": "Facebook Messenger - Chats"
+  },
+  "facebookMessengerContacts": {
+   "category": "Facebook Messenger",
+   "name": "Facebook Messenger - Contacts"
+  },
+  "facebookMessengerConversationGroups": {
+   "category": "Facebook Messenger",
+   "name": "Facebook Messenger - Conversation Groups"
+  },
+  "facebookMessengerSecretConversations": {
+   "category": "Facebook Messenger",
+   "name": "Facebook Messenger - Secret Conversations"
+  },
+  "facebook_messenger_client_chats": {
+   "category": "Facebook Messenger",
+   "name": "Facebook Messenger - Client Messages"
+  },
+  "familyHubAccount": {
+   "category": "Samsung Family Hub",
+   "name": "Samsung Family Hub - Account"
+  },
+  "fdrInfo": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - FDR Diagnostic Report"
+  },
+  "files_ios_updates": {
+   "category": "Files App",
+   "name": "Files App - OS Build History (boot_history)"
+  },
+  "findMy": {
+   "category": "Identifiers",
+   "name": "Find My iPhone Settings"
+  },
+  "findMyDevicesCache": {
+   "category": "Find My",
+   "name": "Find My Devices Cache"
+  },
+  "findMyFamilyMembersCache": {
+   "category": "Find My",
+   "name": "Find My Family Members Cache"
+  },
+  "findMyFriendsCache": {
+   "category": "Find My",
+   "name": "Find My Friends Cache"
+  },
+  "findMyFriendsLabelledLocations": {
+   "category": "Find My",
+   "name": "Find My Friends Labelled Locations"
+  },
+  "findMyItemsCrowdsourcedLocations": {
+   "category": "Find My",
+   "name": "Find My Items Crowdsourced Locations"
+  },
+  "findMyItemsInfo": {
+   "category": "Find My",
+   "name": "Find My Items Info"
+  },
+  "findMyItemsLocations": {
+   "category": "Find My",
+   "name": "Find My Items Locations"
+  },
+  "findMyItemsSafeLocations": {
+   "category": "Find My",
+   "name": "Find My Items Safe Locations"
+  },
+  "findMyOwnerCache": {
+   "category": "Find My",
+   "name": "Find My Owner Cache"
+  },
+  "findMySafeLocationsCache": {
+   "category": "Find My",
+   "name": "Find My Safe Locations Cache"
+  },
+  "findMySiriSyncDevices": {
+   "category": "Find My",
+   "name": "Find My Siri Sync Devices"
+  },
+  "firefox_ios_bookmarks": {
+   "category": "Firefox",
+   "name": "Firefox - Bookmarks"
+  },
+  "firefox_ios_history": {
+   "category": "Firefox",
+   "name": "Firefox - Web History"
+  },
+  "fitbit_ios_activities": {
+   "category": "Fitbit",
+   "name": "Fitbit - Exercise Sessions"
+  },
+  "fitbit_ios_daily_stats": {
+   "category": "Fitbit",
+   "name": "Fitbit - Daily Activity Stats"
+  },
+  "fitbit_ios_heart_rate": {
+   "category": "Fitbit",
+   "name": "Fitbit - Heart Rate"
+  },
+  "fitbit_ios_locations": {
+   "category": "Fitbit",
+   "name": "Fitbit - Location Points"
+  },
+  "fitnessWorkoutsAnalysis": {
+   "category": "Fitness",
+   "name": "Fitness Workouts Location Data Analysis"
+  },
+  "fitnessWorkoutsLocation": {
+   "category": "Fitness",
+   "name": "Fitness Workouts Location Data"
+  },
+  "fmfd_notbackedup_devices": {
+   "category": "Find My",
+   "name": "Find My FMFD Devices"
+  },
+  "focusAssertions": {
+   "category": "Focus",
+   "name": "Focus Assertions"
+  },
+  "focusModeConfigurations": {
+   "category": "Focus",
+   "name": "Focus Mode Configurations"
+  },
+  "foursquare_pilgrim_movement": {
+   "category": "Locations",
+   "name": "Foursquare Pilgrim - Movement Log"
+  },
+  "foursquare_pilgrim_regions": {
+   "category": "Locations",
+   "name": "Foursquare Pilgrim - Regions"
+  },
+  "foursquare_pilgrim_resolved_visits": {
+   "category": "Locations",
+   "name": "Foursquare Pilgrim - Resolved Visits"
+  },
+  "foursquare_pilgrim_system_visits": {
+   "category": "Locations",
+   "name": "Foursquare Pilgrim - PilgrimCLVisit Table"
+  },
+  "foursquare_pilgrim_trail": {
+   "category": "Locations",
+   "name": "Foursquare Pilgrim - Location Trail"
+  },
+  "foursquare_pilgrim_visits": {
+   "category": "Locations",
+   "name": "Foursquare Pilgrim - Location Visits"
+  },
+  "foursquare_swarm_account": {
+   "category": "Foursquare Swarm",
+   "name": "Foursquare Swarm - Account"
+  },
+  "foursquare_swarm_address_book": {
+   "category": "Foursquare Swarm",
+   "name": "Foursquare Swarm - Address Book"
+  },
+  "foursquare_swarm_checkins": {
+   "category": "Foursquare Swarm",
+   "name": "Foursquare Swarm - Check-ins"
+  },
+  "foursquare_swarm_comments": {
+   "category": "Foursquare Swarm",
+   "name": "Foursquare Swarm - Comments"
+  },
+  "foursquare_swarm_contacts": {
+   "category": "Foursquare Swarm",
+   "name": "Foursquare Swarm - User Records"
+  },
+  "foursquare_swarm_events": {
+   "category": "Foursquare Swarm",
+   "name": "Foursquare Swarm - Events"
+  },
+  "foursquare_swarm_feed": {
+   "category": "Foursquare Swarm",
+   "name": "Foursquare Swarm - Activity Feed & Bulletins"
+  },
+  "foursquare_swarm_friend_requests": {
+   "category": "Foursquare Swarm",
+   "name": "Foursquare Swarm - Friend Requests"
+  },
+  "foursquare_swarm_location_history": {
+   "category": "Foursquare Swarm",
+   "name": "Foursquare Swarm - Location History"
+  },
+  "foursquare_swarm_photos": {
+   "category": "Foursquare Swarm",
+   "name": "Foursquare Swarm - Photos"
+  },
+  "foursquare_swarm_plans": {
+   "category": "Foursquare Swarm",
+   "name": "Foursquare Swarm - Plans"
+  },
+  "foursquare_swarm_plog": {
+   "category": "Foursquare Swarm",
+   "name": "Foursquare Swarm - Logs"
+  },
+  "foursquare_swarm_saved_lists": {
+   "category": "Foursquare Swarm",
+   "name": "Foursquare Swarm - Saved Lists"
+  },
+  "foursquare_swarm_stickers": {
+   "category": "Foursquare Swarm",
+   "name": "Foursquare Swarm - Stickers"
+  },
+  "foursquare_swarm_tips": {
+   "category": "Foursquare Swarm",
+   "name": "Foursquare Swarm - Tips"
+  },
+  "foursquare_swarm_venues_history": {
+   "category": "Foursquare Swarm",
+   "name": "Foursquare Swarm - Venue Records"
+  },
+  "fsCachedData": {
+   "category": "Cache Data",
+   "name": "fsCachedData"
+  },
+  "garmin_ios_account": {
+   "category": "Health & Fitness",
+   "name": "Garmin Connect - Account"
+  },
+  "garmin_ios_activities": {
+   "category": "Health & Fitness",
+   "name": "Garmin Connect - Activities"
+  },
+  "garmin_ios_activity_tracks": {
+   "category": "Health & Fitness",
+   "name": "Garmin Connect - Activity Tracks"
+  },
+  "garmin_ios_cached_images": {
+   "category": "Health & Fitness",
+   "name": "Garmin Connect - Cached Images"
+  },
+  "garmin_ios_daily_heart_rate": {
+   "category": "Health & Fitness",
+   "name": "Garmin Connect - Daily Heart Rate"
+  },
+  "garmin_ios_daily_metrics": {
+   "category": "Health & Fitness",
+   "name": "Garmin Connect - Daily Metrics"
+  },
+  "garmin_ios_devices": {
+   "category": "Health & Fitness",
+   "name": "Garmin Connect - Devices"
+  },
+  "garmin_ios_heart_rate_samples": {
+   "category": "Health & Fitness",
+   "name": "Garmin Connect - Heart Rate Samples"
+  },
+  "garmin_ios_movement_samples": {
+   "category": "Health & Fitness",
+   "name": "Garmin Connect - Movement Samples"
+  },
+  "garmin_ios_sleep_events": {
+   "category": "Health & Fitness",
+   "name": "Garmin Connect - Sleep Events"
+  },
+  "geodMapTiles": {
+   "category": "Location",
+   "name": "GeoD Maptiles"
+  },
+  "geodapplications": {
+   "category": "Location",
+   "name": "Geolocation - Applications"
+  },
+  "geodpdplacecache": {
+   "category": "Location",
+   "name": "Geolocation - PD Place Cache"
+  },
+  "get_AWESearch": {
+   "category": "TikTok",
+   "name": "TikTok"
+  },
+  "get_DataUsage": {
+   "category": "Network Usage",
+   "name": "Data Usage"
+  },
+  "get_appItunesmeta": {
+   "category": "Installed Apps",
+   "name": "Apps - Itunes Metadata"
+  },
+  "get_appleMapsSearchHistory": {
+   "category": "Locations",
+   "name": "Get Apple Maps search history"
+  },
+  "get_applePodcastsEpisodes": {
+   "category": "Apple Podcasts",
+   "name": "Apple Podcasts Episodes"
+  },
+  "get_applePodcastsShows": {
+   "category": "Apple Podcasts",
+   "name": "Apple Podcasts Shows"
+  },
+  "get_appleWalletNanoPasses": {
+   "category": "Apple Wallet",
+   "name": "Apple Wallet - Nano Passes"
+  },
+  "get_appleWalletPKPasses": {
+   "category": "Apple Wallet",
+   "name": "Apple Wallet - PK Passes"
+  },
+  "get_audiTripdata": {
+   "category": "Audi Trips",
+   "name": "Audi Trip Data"
+  },
+  "get_biomeAIAssetAvailability": {
+   "category": "Biome",
+   "name": "Biome - Apple Intelligence Asset Availability"
+  },
+  "get_biomeAIModelCatalog": {
+   "category": "Biome",
+   "name": "Biome - Apple Intelligence Model Catalog"
+  },
+  "get_biomeAISafetyOverrides": {
+   "category": "Biome",
+   "name": "Biome - Apple Intelligence Safety Overrides"
+  },
+  "get_biomeAISoftwareUpdate": {
+   "category": "Biome",
+   "name": "Biome - Apple Intelligence Software Update"
+  },
+  "get_biomeAIUnifiedAsset": {
+   "category": "Biome",
+   "name": "Biome - Apple Intelligence Unified Asset"
+  },
+  "get_biomeAirpMode": {
+   "category": "Biome",
+   "name": "Biome - Airplane Mode DKEvent"
+  },
+  "get_biomeAirplaneModeWireless": {
+   "category": "Biome",
+   "name": "Biome - Airplane Mode"
+  },
+  "get_biomeAppActivity": {
+   "category": "Biome",
+   "name": "Biome - App Activity"
+  },
+  "get_biomeAppExtensionUsage": {
+   "category": "Biome",
+   "name": "Biome - App Extension Usage"
+  },
+  "get_biomeAppInstallation": {
+   "category": "Biome",
+   "name": "Biome - App Installation"
+  },
+  "get_biomeAppIntentsTranscript": {
+   "category": "Biome",
+   "name": "Biome - App Intents Transcript"
+  },
+  "get_biomeAppLocationActivity": {
+   "category": "Biome",
+   "name": "Biome - App Location Activity"
+  },
+  "get_biomeAppRelevantShortcuts": {
+   "category": "Biome",
+   "name": "Biome - App Relevant Shortcuts"
+  },
+  "get_biomeAppWebUsage": {
+   "category": "Biome",
+   "name": "Biome - App Web Usage"
+  },
+  "get_biomeAppinstall": {
+   "category": "Biome",
+   "name": "Biome - App Install"
+  },
+  "get_biomeAppleIntelligenceAvailability": {
+   "category": "Biome",
+   "name": "Biome - Apple Intelligence Availability"
+  },
+  "get_biomeAudioRoute": {
+   "category": "Biome",
+   "name": "Biome - Audio Route"
+  },
+  "get_biomeAutonamingMessageIds": {
+   "category": "Biome",
+   "name": "Biome - Autonaming Message IDs"
+  },
+  "get_biomeBacklight": {
+   "category": "Biome",
+   "name": "Biome - Backlight"
+  },
+  "get_biomeBatteryLevel": {
+   "category": "Biome",
+   "name": "Biome - Battery Level"
+  },
+  "get_biomeBatteryTemperature": {
+   "category": "Biome",
+   "name": "Biome - Battery Temperature"
+  },
+  "get_biomeBattperc": {
+   "category": "Biome",
+   "name": "Biome - Battery Percentage"
+  },
+  "get_biomeBluetooth": {
+   "category": "Biome",
+   "name": "Biome - Bluetooth"
+  },
+  "get_biomeBootSession": {
+   "category": "Biome",
+   "name": "Biome - Boot Session"
+  },
+  "get_biomeCameraAutoFocusROI": {
+   "category": "Biome",
+   "name": "Biome - Camera Auto Focus ROI"
+  },
+  "get_biomeCarPlayConnected": {
+   "category": "Biome",
+   "name": "Biome - CarPlay Connected"
+  },
+  "get_biomeCarplayisconnected": {
+   "category": "Biome",
+   "name": "Biome - Carplay"
+  },
+  "get_biomeCellularDataEnabled": {
+   "category": "Biome",
+   "name": "Biome - Cellular Data Enabled"
+  },
+  "get_biomeClockAlarm": {
+   "category": "Biome",
+   "name": "Biome - Clock Alarm"
+  },
+  "get_biomeDKAudioInputRoute": {
+   "category": "Biome",
+   "name": "Biome - Audio Input Route DKEvent"
+  },
+  "get_biomeDKAudioOutputRoute": {
+   "category": "Biome",
+   "name": "Biome - Audio Output Route DKEvent"
+  },
+  "get_biomeDKClockAlarm": {
+   "category": "Biome",
+   "name": "Biome - Clock Alarm DKEvent"
+  },
+  "get_biomeDKDeviceIsLockedImputed": {
+   "category": "Biome",
+   "name": "Biome - Screen Lock Imputed DKEvent"
+  },
+  "get_biomeDKDeviceLowPowerMode": {
+   "category": "Biome",
+   "name": "Biome - Low Power Mode DKEvent"
+  },
+  "get_biomeDKDisplayOrientation": {
+   "category": "Biome",
+   "name": "Biome - Display Orientation DKEvent"
+  },
+  "get_biomeDKInfocus": {
+   "category": "Biome",
+   "name": "Biome - In Focus DKEvent"
+  },
+  "get_biomeDKKeybag": {
+   "category": "Biome",
+   "name": "Biome - Keybag"
+  },
+  "get_biomeDKSettingsDoNotDisturb": {
+   "category": "Biome",
+   "name": "Biome - Do Not Disturb DKEvent"
+  },
+  "get_biomeDKSiriUi": {
+   "category": "Biome",
+   "name": "Biome - Siri UI DKEvent"
+  },
+  "get_biomeDevTimeZone": {
+   "category": "Biome",
+   "name": "Biome - Device TimeZone"
+  },
+  "get_biomeDevWifi": {
+   "category": "Biome",
+   "name": "Biome - WiFi Devices"
+  },
+  "get_biomeDeviceBluetoothNearbyDevice": {
+   "category": "Biome",
+   "name": "Biome - Bluetooth Nearby Device"
+  },
+  "get_biomeDeviceDefaultPairedNearby": {
+   "category": "Biome",
+   "name": "Biome - Default Paired Nearby"
+  },
+  "get_biomeDeviceMetadata": {
+   "category": "Biome",
+   "name": "Biome - Device Metadata"
+  },
+  "get_biomeDeviceNFCTag": {
+   "category": "Biome",
+   "name": "Biome - NFC Tag"
+  },
+  "get_biomeDevicePluggedIn": {
+   "category": "Biome",
+   "name": "Biome - Power Plugged In"
+  },
+  "get_biomeDevplugin": {
+   "category": "Biome",
+   "name": "Biome - Device Plugged In"
+  },
+  "get_biomeDiscoverabilitySignals": {
+   "category": "Biome",
+   "name": "Biome - Discoverability Signals"
+  },
+  "get_biomeEmergencyVoiceCall": {
+   "category": "Biome",
+   "name": "Biome - Emergency Voice Call"
+  },
+  "get_biomeEmojiEngagement": {
+   "category": "Biome",
+   "name": "Biome - Emoji Engagement"
+  },
+  "get_biomeEnergyMode": {
+   "category": "Biome",
+   "name": "Biome - Energy Mode"
+  },
+  "get_biomeFindMyLocationChange": {
+   "category": "Biome",
+   "name": "Biome - Find My Location Change"
+  },
+  "get_biomeFrontBoardDisplayElement": {
+   "category": "Biome",
+   "name": "Biome - FrontBoard Display Element"
+  },
+  "get_biomeHardware": {
+   "category": "Biome",
+   "name": "Biome - Hardware Reliability"
+  },
+  "get_biomeInfocus": {
+   "category": "Biome",
+   "name": "Biome - In Focus"
+  },
+  "get_biomeIntents": {
+   "category": "Biome",
+   "name": "Biome - Intents"
+  },
+  "get_biomeInterfaceOrientation": {
+   "category": "Biome",
+   "name": "Biome - Interface Orientation"
+  },
+  "get_biomeKeybagLocked": {
+   "category": "Biome",
+   "name": "Biome - Keybag Locked"
+  },
+  "get_biomeLocalAuthenticationEvaluations": {
+   "category": "Biome",
+   "name": "Biome - Local Authentication Evaluations"
+  },
+  "get_biomeLocationVisit": {
+   "category": "Biome",
+   "name": "Biome - Location Visit"
+  },
+  "get_biomeLocationactivity": {
+   "category": "Biome",
+   "name": "Biome - Location Activity"
+  },
+  "get_biomeLowPowerMode": {
+   "category": "Biome",
+   "name": "Biome - Low Power Mode"
+  },
+  "get_biomeMediaRoute": {
+   "category": "Biome",
+   "name": "Biome - Media Route"
+  },
+  "get_biomeMotionActivity": {
+   "category": "Biome",
+   "name": "Biome - Motion Activity"
+  },
+  "get_biomeNetworkingEdgeSelection": {
+   "category": "Biome",
+   "name": "Biome - Networking Edge Selection"
+  },
+  "get_biomeNotes": {
+   "category": "Biome",
+   "name": "Biome - Notes"
+  },
+  "get_biomeNotificationDelivery": {
+   "category": "Biome",
+   "name": "Biome - Notification Delivery"
+  },
+  "get_biomeNotificationUsage": {
+   "category": "Biome",
+   "name": "Biome - Notification Usage"
+  },
+  "get_biomeNotificationsPub": {
+   "category": "Biome",
+   "name": "Biome - Notifications"
+  },
+  "get_biomeNowplaying": {
+   "category": "Biome",
+   "name": "Biome - Now Playing"
+  },
+  "get_biomePhotosDelete": {
+   "category": "Biome",
+   "name": "Biome - Photos Delete"
+  },
+  "get_biomePhotosEngagement": {
+   "category": "Biome",
+   "name": "Biome - Photos Engagement"
+  },
+  "get_biomePhotosSearchInsights": {
+   "category": "Biome",
+   "name": "Biome - Photos Search Insights"
+  },
+  "get_biomePhotosShare": {
+   "category": "Biome",
+   "name": "Biome - Photos Share"
+  },
+  "get_biomeSafari": {
+   "category": "Biome",
+   "name": "Biome - Safari"
+  },
+  "get_biomeSafariNavigations": {
+   "category": "Biome",
+   "name": "Biome - Safari Navigations"
+  },
+  "get_biomeSafariWebPagePerformance": {
+   "category": "Biome",
+   "name": "Biome - Safari Web Page Performance"
+  },
+  "get_biomeScreenLocked": {
+   "category": "Biome",
+   "name": "Biome - Screen Locked"
+  },
+  "get_biomeScreenshots": {
+   "category": "Biome",
+   "name": "Biome - Screenshots"
+  },
+  "get_biomeShareSheetConversation": {
+   "category": "Biome",
+   "name": "Biome - Share Sheet Conversation"
+  },
+  "get_biomeShareSheetFeedback": {
+   "category": "Biome",
+   "name": "Biome - Share Sheet Feedback"
+  },
+  "get_biomeSilentMode": {
+   "category": "Biome",
+   "name": "Biome - Silent Mode"
+  },
+  "get_biomeSiriExecution": {
+   "category": "Biome",
+   "name": "Biome - Siri Execution"
+  },
+  "get_biomeSiriRemembersAssistantSuggestions": {
+   "category": "Biome",
+   "name": "Biome - Siri Remembers Assistant Suggestions"
+  },
+  "get_biomeSiriRemembersAudioHistory": {
+   "category": "Biome",
+   "name": "Biome - Siri Remembers Audio History"
+  },
+  "get_biomeSiriRemembersCallHistory": {
+   "category": "Biome",
+   "name": "Biome - Siri Remembers Call History"
+  },
+  "get_biomeSiriRemembersInteractionHistory": {
+   "category": "Biome",
+   "name": "Biome - Siri Remembers Interaction History"
+  },
+  "get_biomeSiriRemembersMessageHistory": {
+   "category": "Biome",
+   "name": "Biome - Siri Remembers Message History"
+  },
+  "get_biomeSiriUI": {
+   "category": "Biome",
+   "name": "Biome - Siri UI"
+  },
+  "get_biomeSystemSettingsSearchTerms": {
+   "category": "Biome",
+   "name": "Biome - System Settings Search Terms"
+  },
+  "get_biomeTextinputses": {
+   "category": "Biome",
+   "name": "Biome - Text Input Session"
+  },
+  "get_biomeUserFocusDriving": {
+   "category": "Biome",
+   "name": "Biome - Focus Driving"
+  },
+  "get_biomeUserFocusInferredMode": {
+   "category": "Biome",
+   "name": "Biome - Focus Inferred Mode"
+  },
+  "get_biomeUserFocusSleepMode": {
+   "category": "Biome",
+   "name": "Biome - Focus Sleep Mode"
+  },
+  "get_biomeUseractmeta": {
+   "category": "Biome",
+   "name": "Biome - User Activity Metadata"
+  },
+  "get_biomeWalletTransaction": {
+   "category": "Biome",
+   "name": "Biome - Wallet Transactions"
+  },
+  "get_biomeWidgetsViewed": {
+   "category": "Biome",
+   "name": "Biome - Widgets Viewed"
+  },
+  "get_biomeWifi": {
+   "category": "Biome",
+   "name": "Biome - WiFi DKEvent"
+  },
+  "get_bluetoothOtherLE": {
+   "category": "Bluetooth",
+   "name": "Bluetooth Other LE"
+  },
+  "get_bluetoothPairedLE": {
+   "category": "Bluetooth",
+   "name": "Bluetooth Paired LE"
+  },
+  "get_bluetoothPairedReg": {
+   "category": "Bluetooth",
+   "name": "Bluetooth Paired"
+  },
+  "get_burner_accounts": {
+   "category": "Burner",
+   "name": "Burner Accounts"
+  },
+  "get_burner_contacts": {
+   "category": "Burner",
+   "name": "Burner Contacts"
+  },
+  "get_burner_messages": {
+   "category": "Burner",
+   "name": "Burner Messages"
+  },
+  "get_burner_numbers": {
+   "category": "Burner",
+   "name": "Burner Numbers"
+  },
+  "get_cacheRoutesGmap": {
+   "category": "Locations",
+   "name": "Google Maps Cache Routes"
+  },
+  "get_cashApp": {
+   "category": "Banking",
+   "name": "Cash App"
+  },
+  "get_chromeCreditCards": {
+   "category": "Chromium",
+   "name": "Saved Credit Cards"
+  },
+  "get_chromePaymentsCustomerData": {
+   "category": "Chromium",
+   "name": "Payments Customer Data"
+  },
+  "get_cnaAutocompleteFeedback": {
+   "category": "Biome",
+   "name": "Biome - Contact Autocomplete Feedback (CNA)"
+  },
+  "get_coreAccessories": {
+   "category": "Core Accessories",
+   "name": "Core Accessories - AccessoryD"
+  },
+  "get_coreAccessoriesUserEvent": {
+   "category": "Core Accessories",
+   "name": "Core Accessories - UserEventAgent"
+  },
+  "get_discordAcct": {
+   "category": "Discord",
+   "name": "Discord - Account"
+  },
+  "get_dmss_channels": {
+   "category": "Dahua Technology (DMSS)",
+   "name": "Dahua Technology (DMSS) - Channels"
+  },
+  "get_dmss_created_media": {
+   "category": "Dahua Technology (DMSS)",
+   "name": "Dahua Technology (DMSS) - Media"
+  },
+  "get_dmss_info": {
+   "category": "Dahua Technology (DMSS)",
+   "name": "Dahua Technology (DMSS) - Info"
+  },
+  "get_dmss_notifications": {
+   "category": "Dahua Technology (DMSS)",
+   "name": "Dahua Technology (DMSS) - Notifications"
+  },
+  "get_dmss_pin": {
+   "category": "Dahua Technology (DMSS)",
+   "name": "Dahua Technology (DMSS) - PIN"
+  },
+  "get_dmss_registered_devices": {
+   "category": "Dahua Technology (DMSS)",
+   "name": "Dahua Technology (DMSS) - Devices"
+  },
+  "get_dmss_registered_sensors": {
+   "category": "Dahua Technology (DMSS)",
+   "name": "Dahua Technology (DMSS) - Sensors"
+  },
+  "get_draftmessage": {
+   "category": "Messages",
+   "name": "Draft Native Messages"
+  },
+  "get_healthmate_accounts": {
+   "category": "Withings Health Mate",
+   "name": "Health Mate - Accounts"
+  },
+  "get_healthmate_daily_summary": {
+   "category": "Withings Health Mate",
+   "name": "Health Mate - Daily Summary"
+  },
+  "get_healthmate_devices": {
+   "category": "Withings Health Mate",
+   "name": "Health Mate - Devices"
+  },
+  "get_healthmate_measurements": {
+   "category": "Withings Health Mate",
+   "name": "Health Mate - Measurements"
+  },
+  "get_healthmate_messages": {
+   "category": "Withings Health Mate",
+   "name": "Health Mate - Messages"
+  },
+  "get_healthmate_sleep_tracking": {
+   "category": "Withings Health Mate",
+   "name": "Health Mate - Sleep Tracking"
+  },
+  "get_healthmate_tracked_activities": {
+   "category": "Withings Health Mate",
+   "name": "Health Mate - Tracked Activities"
+  },
+  "get_installed_apps": {
+   "category": "Installed Apps",
+   "name": "Application State"
+  },
+  "get_kleinanzeigenlastquery": {
+   "category": "Kleinanzeigen.de",
+   "name": "Kleinanzeigen.de - Last Search"
+  },
+  "get_kleinanzeigenmessagecache": {
+   "category": "Kleinanzeigen.de",
+   "name": "Kleinanzeigen.de - Message Cache"
+  },
+  "get_kleinanzeigensearchhistory": {
+   "category": "Kleinanzeigen.de",
+   "name": "Kleinanzeigen.de - Search History"
+  },
+  "get_kleinanzeigenuser": {
+   "category": "Kleinanzeigen.de",
+   "name": "Kleinanzeigen.de - User Account"
+  },
+  "get_notificationsDuet": {
+   "category": "Notifications",
+   "name": "Notification Duet"
+  },
+  "get_rctAsyncStorageManifest": {
+   "category": "React Native",
+   "name": "React Native Async Storage Manifest"
+  },
+  "get_signalIOSContacts": {
+   "category": "Signal",
+   "name": "Signal - Contacts"
+  },
+  "get_signalIOSMessages": {
+   "category": "Signal",
+   "name": "Signal - Messages"
+  },
+  "get_signalIOSThreads": {
+   "category": "Signal",
+   "name": "Signal - Conversations"
+  },
+  "get_snapshot_creationDate": {
+   "category": "Device Usage",
+   "name": "Application Snapshot"
+  },
+  "get_snapshot_lastUsedDate": {
+   "category": "Device Usage",
+   "name": "Application Snapshot lastUsedDate"
+  },
+  "get_spotlightIndexCache": {
+   "category": "Spotlight",
+   "name": "Spotlight Index Cache V2"
+  },
+  "get_wifiNetworkStoreModel": {
+   "category": "Network",
+   "name": "WiFi Network Store - Networks"
+  },
+  "get_zangichats": {
+   "category": "Chats",
+   "name": "Zangi Chats"
+  },
+  "gettr_ios_app_state": {
+   "category": "GETTR",
+   "name": "GETTR - App State"
+  },
+  "gettr_ios_cached_images": {
+   "category": "GETTR",
+   "name": "GETTR - Cached Images"
+  },
+  "gettr_ios_conversation_members": {
+   "category": "GETTR",
+   "name": "GETTR - Conversation Members"
+  },
+  "gettr_ios_messages": {
+   "category": "GETTR",
+   "name": "GETTR - Messages"
+  },
+  "gettr_ios_notifications": {
+   "category": "GETTR",
+   "name": "GETTR - Notifications"
+  },
+  "gmailLabelDetails": {
+   "category": "Gmail",
+   "name": "Gmail - Label Details"
+  },
+  "gmailOfflineSearch": {
+   "category": "Gmail",
+   "name": "Gmail - Offline Search"
+  },
+  "googleCalendarAccountPreferences": {
+   "category": "Google Calendar",
+   "name": "Google Calendar - Account Preferences"
+  },
+  "googleCalendarAccounts": {
+   "category": "Google Calendar",
+   "name": "Google Calendar - Accounts"
+  },
+  "googleCalendarAppState": {
+   "category": "Google Calendar",
+   "name": "Google Calendar - Application State"
+  },
+  "googleCalendarAppointmentSchedules": {
+   "category": "Google Calendar",
+   "name": "Google Calendar - Appointment Schedules"
+  },
+  "googleCalendarCalendarAccess": {
+   "category": "Google Calendar",
+   "name": "Google Calendar - Calendar Access"
+  },
+  "googleCalendarCalendarSync": {
+   "category": "Google Calendar",
+   "name": "Google Calendar - Calendar Sync Settings"
+  },
+  "googleCalendarCalendars": {
+   "category": "Google Calendar",
+   "name": "Google Calendar - Calendars"
+  },
+  "googleCalendarContacts": {
+   "category": "Google Calendar",
+   "name": "Google Calendar - Cached Contacts"
+  },
+  "googleCalendarEventAttendees": {
+   "category": "Google Calendar",
+   "name": "Google Calendar - Event Attendees"
+  },
+  "googleCalendarEventLocations": {
+   "category": "Google Calendar",
+   "name": "Google Calendar - Event Locations"
+  },
+  "googleCalendarEvents": {
+   "category": "Google Calendar",
+   "name": "Google Calendar - Events"
+  },
+  "googleCalendarSettings": {
+   "category": "Google Calendar",
+   "name": "Google Calendar - Account Settings"
+  },
+  "googleCastDevices": {
+   "category": "Google Home",
+   "name": "Google Cast Framework - Devices"
+  },
+  "googleCastNetwork": {
+   "category": "Google Home",
+   "name": "Google Cast Framework - Networks"
+  },
+  "googleDocsAccounts": {
+   "category": "Google Docs",
+   "name": "Google Docs - Accounts"
+  },
+  "googleDocsAppState": {
+   "category": "Google Docs",
+   "name": "Google Docs - Application State"
+  },
+  "googleDocsCommentSync": {
+   "category": "Google Docs",
+   "name": "Google Docs - Comment Sync State"
+  },
+  "googleDocsContacts": {
+   "category": "Google Docs",
+   "name": "Google Docs - Contacts Cache"
+  },
+  "googleDocsDocumentMedia": {
+   "category": "Google Docs",
+   "name": "Google Docs - Document Media"
+  },
+  "googleDocsDocumentSync": {
+   "category": "Google Docs",
+   "name": "Google Docs - Document Sync State"
+  },
+  "googleDocsDocumentText": {
+   "category": "Google Docs",
+   "name": "Google Docs - Document Text"
+  },
+  "googleDocsDocuments": {
+   "category": "Google Docs",
+   "name": "Google Docs - Documents"
+  },
+  "googleDuoCallHistory": {
+   "category": "Google Duo",
+   "name": "Google Duo - Call History"
+  },
+  "googleDuoClips": {
+   "category": "Google Duo",
+   "name": "Google Duo - Clips"
+  },
+  "googleDuoContacts": {
+   "category": "Google Duo",
+   "name": "Google Duo - Contacts"
+  },
+  "googleHomeAutomations": {
+   "category": "Google Home",
+   "name": "Google Home - Automations"
+  },
+  "googleHomeDevices": {
+   "category": "Google Home",
+   "name": "Google Home - Devices"
+  },
+  "googleHomeRooms": {
+   "category": "Google Home",
+   "name": "Google Home - Rooms"
+  },
+  "googleHomeStructure": {
+   "category": "Google Home",
+   "name": "Google Home - Structure"
+  },
+  "googleMapsCachedObjects": {
+   "category": "Google Maps",
+   "name": "Google Maps - Cached Objects"
+  },
+  "googleMapsEditedSegments": {
+   "category": "Google Maps",
+   "name": "Google Maps - Edited Location Segments"
+  },
+  "googleMapsPlaceIndex": {
+   "category": "Google Maps",
+   "name": "Google Maps - Place Index Cells"
+  },
+  "googleMapsSemanticSegments": {
+   "category": "Google Maps",
+   "name": "Google Maps - Semantic Location Segments"
+  },
+  "googlePhotosAlbums": {
+   "category": "Google Photos",
+   "name": "Google Photos - Albums"
+  },
+  "googlePhotosAppState": {
+   "category": "Google Photos",
+   "name": "Google Photos - Application State"
+  },
+  "googlePhotosCachedVideoStreams": {
+   "category": "Google Photos",
+   "name": "Google Photos - Cached Video Streams"
+  },
+  "googlePhotosDownloadedMedia": {
+   "category": "Google Photos",
+   "name": "Google Photos - Downloaded Media Files"
+  },
+  "googlePhotosLibrary": {
+   "category": "Google Photos",
+   "name": "Google Photos - Library Items"
+  },
+  "googlePhotosPreCheckpointRows": {
+   "category": "Google Photos",
+   "name": "Google Photos - Rows in Earlier WAL States"
+  },
+  "googlePhotosRecentSearches": {
+   "category": "Google Photos",
+   "name": "Google Photos - Recent Searches"
+  },
+  "googlePhotosSearchCategories": {
+   "category": "Google Photos",
+   "name": "Google Photos - On-Device Search Clusters"
+  },
+  "googlePhotosSharedAlbums": {
+   "category": "Google Photos",
+   "name": "Google Photos - Shared Albums"
+  },
+  "googlePhotosSharedItems": {
+   "category": "Google Photos",
+   "name": "Google Photos - Shared Album Items"
+  },
+  "googleTranslateHistory": {
+   "category": "Translator",
+   "name": "Google Translate History"
+  },
+  "googleTranslateStarred": {
+   "category": "Translator",
+   "name": "Google Translate Favorite Translations"
+  },
+  "googleTranslateTts": {
+   "category": "Translator",
+   "name": "Google Translate Text-To-Speech"
+  },
+  "googleVoiceCalls": {
+   "category": "Google Voice",
+   "name": "Google Voice - Calls"
+  },
+  "googleVoiceContacts": {
+   "category": "Google Voice",
+   "name": "Google Voice - Contacts"
+  },
+  "googleVoiceMessages": {
+   "category": "Google Voice",
+   "name": "Google Voice - Messages"
+  },
+  "googleVoiceVoicemails": {
+   "category": "Google Voice",
+   "name": "Google Voice - Voicemails"
+  },
+  "google_app_pane_navigation": {
+   "category": "Google App",
+   "name": "Google App - Pane Navigation Entries"
+  },
+  "google_app_tab_panes": {
+   "category": "Google App",
+   "name": "Google App - Tab Panes"
+  },
+  "google_app_tabs": {
+   "category": "Google App",
+   "name": "Google App - Tabs"
+  },
+  "google_chat": {
+   "category": "Google Chats",
+   "name": "Google Chat"
+  },
+  "google_drive_accounts": {
+   "category": "Google Drive",
+   "name": "Google Drive - Accounts"
+  },
+  "google_drive_comments": {
+   "category": "Google Drive",
+   "name": "Google Drive - Comments"
+  },
+  "google_drive_items": {
+   "category": "Google Drive",
+   "name": "Google Drive - Items"
+  },
+  "google_drive_local_files": {
+   "category": "Google Drive",
+   "name": "Google Drive - Local Files"
+  },
+  "google_drive_thumbnails": {
+   "category": "Google Drive",
+   "name": "Google Drive - Thumbnails"
+  },
+  "google_measurement_store": {
+   "category": "Firebase Analytics",
+   "name": "Google Measurement - App Analytics Store"
+  },
+  "google_sheets_accounts": {
+   "category": "Google Sheets",
+   "name": "Google Sheets - Accounts and App State"
+  },
+  "google_sheets_document_view_state": {
+   "category": "Google Sheets",
+   "name": "Google Sheets - Document View State"
+  },
+  "google_sheets_documents": {
+   "category": "Google Sheets",
+   "name": "Google Sheets - Documents"
+  },
+  "google_sheets_synced_settings": {
+   "category": "Google Sheets",
+   "name": "Google Sheets - Stored Settings"
+  },
+  "google_sheets_tabs": {
+   "category": "Google Sheets",
+   "name": "Google Sheets - Sheet Tabs"
+  },
+  "google_sheets_templates": {
+   "category": "Google Sheets",
+   "name": "Google Sheets - Template Gallery"
+  },
+  "gps_tracks_ios_points": {
+   "category": "GPS Tracks",
+   "name": "GPS Tracks - Track Points"
+  },
+  "gps_tracks_ios_tracks": {
+   "category": "GPS Tracks",
+   "name": "GPS Tracks - Tracks"
+  },
+  "gps_tracks_ios_waypoints": {
+   "category": "GPS Tracks",
+   "name": "GPS Tracks - Waypoints"
+  },
+  "gpx_files": {
+   "category": "Locations",
+   "name": "GPX Files"
+  },
+  "gpx_track_points": {
+   "category": "Locations",
+   "name": "GPX Track Points"
+  },
+  "gpx_waypoints": {
+   "category": "Locations",
+   "name": "GPX Waypoints"
+  },
+  "grindr_account": {
+   "category": "Grindr",
+   "name": "Grindr - Account and Settings"
+  },
+  "grindr_conversations": {
+   "category": "Grindr",
+   "name": "Grindr - Conversations"
+  },
+  "grindr_messages": {
+   "category": "Grindr",
+   "name": "Grindr - Messages"
+  },
+  "grindr_profiles": {
+   "category": "Grindr",
+   "name": "Grindr - Cached Profiles"
+  },
+  "groupMeAccount": {
+   "category": "GroupMe",
+   "name": "GroupMe - Account Information"
+  },
+  "groupMeChats": {
+   "category": "GroupMe",
+   "name": "GroupMe - Chats"
+  },
+  "groupMeContacts": {
+   "category": "GroupMe",
+   "name": "GroupMe - Contacts"
+  },
+  "groupMeGroupMembers": {
+   "category": "GroupMe",
+   "name": "GroupMe - Group Members"
+  },
+  "groupMeMessages": {
+   "category": "GroupMe",
+   "name": "GroupMe - Messages"
+  },
+  "hashtagImagesMetadataCacheKeys": {
+   "category": "Hashtag Images",
+   "name": "Hashtag Images Metadata Cache Keys"
+  },
+  "hashtagImagesRecentQueries": {
+   "category": "Hashtag Images",
+   "name": "Hashtag Images Recent Queries"
+  },
+  "hashtagImagesRecentResults": {
+   "category": "Hashtag Images",
+   "name": "Hashtag Images Recent Results"
+  },
+  "health_achievements": {
+   "category": "Health",
+   "name": "Health - Achievements"
+  },
+  "health_all_watch_sleep_data": {
+   "category": "Health",
+   "name": "Health - Sleep - All Watch Sleep Data"
+  },
+  "health_distance_walking_running": {
+   "category": "Health",
+   "name": "Health - Walking + Running Distance"
+  },
+  "health_flights_climbed": {
+   "category": "Health",
+   "name": "Health - Flights Climbed"
+  },
+  "health_headphone_audio_levels": {
+   "category": "Health",
+   "name": "Health - Headphone Audio Levels"
+  },
+  "health_heart_rate": {
+   "category": "Health",
+   "name": "Health - Heart Rate"
+  },
+  "health_height": {
+   "category": "Health",
+   "name": "Health - Height Samples"
+  },
+  "health_provenances": {
+   "category": "Health",
+   "name": "Health - Provenances"
+  },
+  "health_resting_heart_rate": {
+   "category": "Health",
+   "name": "Health - Resting Heart Rate"
+  },
+  "health_source_devices": {
+   "category": "Health",
+   "name": "Health - Source Devices"
+  },
+  "health_steps": {
+   "category": "Health",
+   "name": "Health - Steps"
+  },
+  "health_watch_by_sleep_period": {
+   "category": "Health",
+   "name": "Health - Sleep - Watch By Sleep Period"
+  },
+  "health_watch_worn_data": {
+   "category": "Health",
+   "name": "Health - Device - Watch Worn Data"
+  },
+  "health_weight": {
+   "category": "Health",
+   "name": "Health - Weight Samples"
+  },
+  "health_workouts": {
+   "category": "Health",
+   "name": "Health - Workouts"
+  },
+  "health_wrist_temperature": {
+   "category": "Health",
+   "name": "Health - Wrist Temperature"
+  },
+  "hikvisionActivity": {
+   "category": "Hikvision",
+   "name": "Hikvision - CCTV Activity"
+  },
+  "hikvisionChannels": {
+   "category": "Hikvision",
+   "name": "Hikvision - CCTV Channels"
+  },
+  "hikvisionInfo": {
+   "category": "Hikvision",
+   "name": "Hikvision - CCTV Info"
+  },
+  "hikvisionMedia": {
+   "category": "Hikvision",
+   "name": "Hikvision - CCTV Media"
+  },
+  "hive_boxes": {
+   "category": "Hive",
+   "name": "Hive - Boxes and Superseded Frames"
+  },
+  "homeKitAccessories": {
+   "category": "HomeKit",
+   "name": "HomeKit Accessories and Devices"
+  },
+  "homeKitHomes": {
+   "category": "HomeKit",
+   "name": "HomeKit Homes"
+  },
+  "homeKitUsers": {
+   "category": "HomeKit",
+   "name": "HomeKit Users"
+  },
+  "home_depot_account": {
+   "category": "Home Depot",
+   "name": "Home Depot - Account"
+  },
+  "home_depot_last_location": {
+   "category": "Home Depot",
+   "name": "Home Depot - Last Known Location"
+  },
+  "home_depot_preferences": {
+   "category": "Home Depot",
+   "name": "Home Depot - Other Preferences"
+  },
+  "home_depot_product_image_cache": {
+   "category": "Home Depot",
+   "name": "Home Depot - Product Image Cache"
+  },
+  "home_depot_products_viewed": {
+   "category": "Home Depot",
+   "name": "Home Depot - Cached Products"
+  },
+  "home_depot_saved_searches": {
+   "category": "Home Depot",
+   "name": "Home Depot - Saved Searches"
+  },
+  "home_depot_search_history": {
+   "category": "Home Depot",
+   "name": "Home Depot - Search History"
+  },
+  "home_depot_search_url_cache": {
+   "category": "Home Depot",
+   "name": "Home Depot - Search URL Cache"
+  },
+  "home_depot_shopping_lists": {
+   "category": "Home Depot",
+   "name": "Home Depot - Shopping Lists"
+  },
+  "home_depot_store": {
+   "category": "Home Depot",
+   "name": "Home Depot - Local Store"
+  },
+  "housepartyAccount": {
+   "category": "Houseparty",
+   "name": "Houseparty - Account"
+  },
+  "housepartyContacts": {
+   "category": "Houseparty",
+   "name": "Houseparty - Contacts"
+  },
+  "housepartyMessages": {
+   "category": "Houseparty",
+   "name": "Houseparty - Direct Messages"
+  },
+  "housepartyPhoneContacts": {
+   "category": "Houseparty",
+   "name": "Houseparty - Phone Contacts"
+  },
+  "housepartyRooms": {
+   "category": "Houseparty",
+   "name": "Houseparty - Video Rooms"
+  },
+  "iCloudWifi": {
+   "category": "WiFi Connections",
+   "name": "iCloud Wifi Networks"
+  },
+  "iOSclaudeAccountInfo": {
+   "category": "Claude",
+   "name": "Claude Account Information"
+  },
+  "iOSclaudeConversations": {
+   "category": "Claude",
+   "name": "Claude Conversations"
+  },
+  "iOSclaudeMessages": {
+   "category": "Claude",
+   "name": "Claude Messages"
+  },
+  "iOSclaudeProjects": {
+   "category": "Claude",
+   "name": "Claude Projects"
+  },
+  "icloudPhotoMeta": {
+   "category": "iCloud",
+   "name": "iCloud Photos Metadata"
+  },
+  "icloudSharedAlbumData": {
+   "category": "iCloud Shared Albums",
+   "name": "iCloud Shared Albums - Album Data"
+  },
+  "icloudSharedEmails": {
+   "category": "iCloud Shared Albums",
+   "name": "iCloud Shared Albums - Emails"
+  },
+  "icloudSharedOwnerInfo": {
+   "category": "iCloud Shared Albums",
+   "name": "iCloud Shared Albums - Owner Info"
+  },
+  "icloudSharedPersonInfo": {
+   "category": "iCloud Shared Albums",
+   "name": "iCloud Shared Albums - Person Info"
+  },
+  "icloud_application_list": {
+   "category": "Files App",
+   "name": "Files App - iCloud Application List"
+  },
+  "icloud_drive_download_queue": {
+   "category": "Files App",
+   "name": "Files App - iCloud Drive download queue"
+  },
+  "icloud_drive_favourite_files": {
+   "category": "Files App",
+   "name": "Files App - Favourite files"
+  },
+  "icloud_drive_server_files": {
+   "category": "Files App",
+   "name": "Files App - iCloud Drive server files"
+  },
+  "icloud_drive_shared_files": {
+   "category": "Files App",
+   "name": "Files App - Shared files stored in iCloud Drive"
+  },
+  "icloud_drive_stored_files": {
+   "category": "Files App",
+   "name": "Files App - Files stored in iCloud Drive"
+  },
+  "icloud_drive_tagged_files": {
+   "category": "Files App",
+   "name": "Files App - Tagged files"
+  },
+  "icloud_drive_upload_queue": {
+   "category": "Files App",
+   "name": "Files App - iCloud Drive upload queue"
+  },
+  "icloud_sync_device_names": {
+   "category": "Files App",
+   "name": "Files App - iCloud Sync Device Names"
+  },
+  "icloudmeta": {
+   "category": "iCloud Returns",
+   "name": "iCloud - File Metadata"
+  },
+  "icons_screen": {
+   "category": "iOS Screens",
+   "name": "iOS Home Screen Layout"
+  },
+  "icons_screen_visual": {
+   "category": "iOS Screens",
+   "name": "iOS Home Screen Layout - Visual"
+  },
+  "idstatuscache": {
+   "category": "Identity Lookup Service",
+   "name": "Identity Lookup Service"
+  },
+  "iftttAccount": {
+   "category": "IFTTT",
+   "name": "IFTTT - Account"
+  },
+  "iftttApplets": {
+   "category": "IFTTT",
+   "name": "IFTTT - Applets"
+  },
+  "iftttDetectedApps": {
+   "category": "IFTTT",
+   "name": "IFTTT - App-detector Preference Entries"
+  },
+  "iftttServices": {
+   "category": "IFTTT",
+   "name": "IFTTT - Connected Services"
+  },
+  "imeiImsi": {
+   "category": "Identifiers",
+   "name": "IMEI - IMSI"
+  },
+  "imeiImsiPersonalWallet": {
+   "category": "Identifiers",
+   "name": "CommCenter - PersonalWallet Field"
+  },
+  "imoHDChatContacts": {
+   "category": "IMO HD Chat",
+   "name": "IMO HD Chat - Contacts"
+  },
+  "imoHDChatKeyValues": {
+   "category": "IMO HD Chat",
+   "name": "IMO HD Chat - Key Values"
+  },
+  "imoHDChatMessages": {
+   "category": "IMO HD Chat",
+   "name": "IMO HD Chat - Messages"
+  },
+  "instagram_calls": {
+   "category": "Instagram",
+   "name": "Instagram Threads Calls"
+  },
+  "instagram_threads": {
+   "category": "Instagram",
+   "name": "Instagram Threads"
+  },
+  "intelligencePlatformBehaviors": {
+   "category": "Knowledge Graph",
+   "name": "Intelligence Platform Knowledge Graph - Behaviors"
+  },
+  "intelligencePlatformEntities": {
+   "category": "Knowledge Graph",
+   "name": "Intelligence Platform Knowledge Graph - Entities"
+  },
+  "intelligencePlatformEvents": {
+   "category": "Knowledge Graph",
+   "name": "Intelligence Platform Knowledge Graph - Events"
+  },
+  "intelligencePlatformInteractions": {
+   "category": "Knowledge Graph",
+   "name": "Intelligence Platform Knowledge Graph - Interactions"
+  },
+  "interactionCAttachments": {
+   "category": "InteractionC",
+   "name": "InteractionC - Attachments"
+  },
+  "interactionCContacts": {
+   "category": "InteractionC",
+   "name": "InteractionC - Contacts"
+  },
+  "iosFileSystemEvents": {
+   "category": "File System",
+   "name": "FSEvents"
+  },
+  "iosFileSystemEventsAppContainers": {
+   "category": "File System",
+   "name": "FSEvents - App Containers"
+  },
+  "iosFileSystemEventsCommunications": {
+   "category": "File System",
+   "name": "FSEvents - Communications & Accounts"
+  },
+  "iosFileSystemEventsLocation": {
+   "category": "File System",
+   "name": "FSEvents - Location Services"
+  },
+  "iosFileSystemEventsPackageManagement": {
+   "category": "File System",
+   "name": "FSEvents - APT & dpkg"
+  },
+  "iosFileSystemEventsRemoved": {
+   "category": "File System",
+   "name": "FSEvents - Removed Paths"
+  },
+  "iosFileSystemEventsRestoreBackup": {
+   "category": "File System",
+   "name": "FSEvents - Restore & Backup"
+  },
+  "iosFileSystemEventsSecurity": {
+   "category": "File System",
+   "name": "FSEvents - Security"
+  },
+  "iosFileSystemEventsUpdates": {
+   "category": "File System",
+   "name": "FSEvents - Updates & Mobile Assets"
+  },
+  "iosFileSystemEventsWeb": {
+   "category": "File System",
+   "name": "FSEvents - Web"
+  },
+  "iosInstallHistory": {
+   "category": "Software Updates",
+   "name": "iOS Install History"
+  },
+  "ips_app_crashes": {
+   "category": "iOS Diagnostic Reports",
+   "name": "iOS Diagnostic Reports - App and Process Crashes"
+  },
+  "ips_app_usage": {
+   "category": "iOS Diagnostic Reports",
+   "name": "iOS Diagnostic Reports - App Usage Ranges"
+  },
+  "ips_reports": {
+   "category": "iOS Diagnostic Reports",
+   "name": "iOS Diagnostic Reports - Index"
+  },
+  "ips_resource_reports": {
+   "category": "iOS Diagnostic Reports",
+   "name": "iOS Diagnostic Reports - Resource Exceptions"
+  },
+  "ips_snapshot_events": {
+   "category": "iOS Diagnostic Reports",
+   "name": "iOS Diagnostic Reports - Jetsam Events and Stackshots"
+  },
+  "ips_snapshot_processes": {
+   "category": "iOS Diagnostic Reports",
+   "name": "iOS Diagnostic Reports - Processes in Jetsam Snapshots"
+  },
+  "jami_conversations": {
+   "category": "Jami",
+   "name": "Jami - Conversation History"
+  },
+  "jami_unlinked_files": {
+   "category": "Jami",
+   "name": "Jami - Conversation Files Not Named By A Commit"
+  },
+  "kakaoTalkChats": {
+   "category": "KakaoTalk",
+   "name": "KakaoTalk - Chats"
+  },
+  "kakaoTalkContacts": {
+   "category": "KakaoTalk",
+   "name": "KakaoTalk - Address Book Matches"
+  },
+  "kakaoTalkMedia": {
+   "category": "KakaoTalk",
+   "name": "KakaoTalk - Chat Media"
+  },
+  "kakaoTalkMessages": {
+   "category": "KakaoTalk",
+   "name": "KakaoTalk - Messages"
+  },
+  "kakaoTalkUsers": {
+   "category": "KakaoTalk",
+   "name": "KakaoTalk - Users"
+  },
+  "keepsafe_account_security": {
+   "category": "KeepSafe",
+   "name": "KeepSafe - Account & PIN Security"
+  },
+  "keepsafe_albums": {
+   "category": "KeepSafe",
+   "name": "KeepSafe - Albums"
+  },
+  "keepsafe_photovault_albums": {
+   "category": "KeepSafe",
+   "name": "KeepSafe - Photo Vault Albums"
+  },
+  "keepsafe_photovault_files": {
+   "category": "KeepSafe",
+   "name": "KeepSafe - Photo Vault Files"
+  },
+  "keepsafe_vault_items": {
+   "category": "KeepSafe",
+   "name": "KeepSafe - Vault Items"
+  },
+  "keyboardAppUsage": {
+   "category": "User Activity",
+   "name": "Keyboard Application Usage"
+  },
+  "keyboardAutocorrectionRejections": {
+   "category": "User Activity",
+   "name": "Keyboard Autocorrection Rejections"
+  },
+  "keyboardInlineCompletionRejections": {
+   "category": "User Activity",
+   "name": "Keyboard Inline Completion Rejections"
+  },
+  "keyboardInputContexts": {
+   "category": "User Activity",
+   "name": "Keyboard Input Contexts"
+  },
+  "keyboardLexicon": {
+   "category": "User Activity",
+   "name": "Keyboard Dynamic Lexicon"
+  },
+  "keyboardUsageStats": {
+   "category": "User Activity",
+   "name": "Keyboard Usage Stats"
+  },
+  "keyboardVulgarWordUsage": {
+   "category": "User Activity",
+   "name": "Keyboard Vulgar Word Usage"
+  },
+  "keychain_bluetooth_info": {
+   "category": "Keychain",
+   "name": "Bluetooth Information"
+  },
+  "keychain_bluetooth_paired": {
+   "category": "Keychain",
+   "name": "Paired Bluetooth Devices"
+  },
+  "keychain_mail_accounts": {
+   "category": "Keychain",
+   "name": "Mail Accounts"
+  },
+  "keychain_web_passwords": {
+   "category": "Keychain",
+   "name": "Keychain Web Passwords"
+  },
+  "keychain_wifi": {
+   "category": "Keychain",
+   "name": "Keychain Wifi Credentials"
+  },
+  "kijijiConversations": {
+   "category": "Kijiji Conversations",
+   "name": "Kijiji Conversations"
+  },
+  "kikBplistmeta": {
+   "category": "Kik",
+   "name": "Kik Attachments Bplist Metadata"
+  },
+  "kikGroupadmins": {
+   "category": "Kik",
+   "name": "Kik Group Administrators"
+  },
+  "kikLocaladmin": {
+   "category": "Kik",
+   "name": "Kik Named User Records"
+  },
+  "kikMessages": {
+   "category": "Kik",
+   "name": "Kik Messages"
+  },
+  "kikPendingUploads": {
+   "category": "Kik",
+   "name": "Kik Pending Uploads"
+  },
+  "kikUsers": {
+   "category": "Kik",
+   "name": "Kik Users"
+  },
+  "kikUsersgroups": {
+   "category": "Kik",
+   "name": "Kik Users in Groups"
+  },
+  "knowledgeC_AppActivity": {
+   "category": "KnowledgeC",
+   "name": "knowledgeC - App Activity"
+  },
+  "knowledgeC_AppUsage": {
+   "category": "App Usage",
+   "name": "knowledgeC - App Usage"
+  },
+  "knowledgeC_AppUsage_EndTime": {
+   "category": "App Usage",
+   "name": "knowledgeC - App Usage End"
+  },
+  "knowledgeC_AppWebUsage": {
+   "category": "KnowledgeC",
+   "name": "knowledgeC - App Web Usage"
+  },
+  "knowledgeC_BatteryPercentage": {
+   "category": "KnowledgeC",
+   "name": "knowledgeC - Battery Percentage"
+  },
+  "knowledgeC_DevicePluginStatus": {
+   "category": "KnowledgeC",
+   "name": "knowledgeC - Device Plugin Status"
+  },
+  "knowledgeC_DoNotDisturb": {
+   "category": "KnowledgeC",
+   "name": "knowledgeC - Do Not Disturb"
+  },
+  "knowledgeC_LocationActivity": {
+   "category": "KnowledgeC",
+   "name": "knowledgeC - Location Activity"
+  },
+  "knowledgeC_MediaPlaying": {
+   "category": "KnowledgeC",
+   "name": "knowledgeC - Media Playing"
+  },
+  "knowledgeC_NotificationUsage": {
+   "category": "KnowledgeC",
+   "name": "knowledgeC - Notification Usage"
+  },
+  "knowledgeC_appInFocus": {
+   "category": "KnowledgeC",
+   "name": "knowledgeC - Application In Focus"
+  },
+  "knowledgeC_isBacklit": {
+   "category": "Device Usage",
+   "name": "knowledgeC - Device Screen Status"
+  },
+  "knowledgeC_isLocked": {
+   "category": "Device Usage",
+   "name": "knowledgeC - Device Lock Status"
+  },
+  "lgThinqAccount": {
+   "category": "LG ThinQ",
+   "name": "LG ThinQ - Account Identifiers"
+  },
+  "lgThinqDevices": {
+   "category": "LG ThinQ",
+   "name": "LG ThinQ - Devices"
+  },
+  "lgThinqFavorites": {
+   "category": "LG ThinQ",
+   "name": "LG ThinQ - Favorites"
+  },
+  "lgThinqRooms": {
+   "category": "LG ThinQ",
+   "name": "LG ThinQ - Rooms"
+  },
+  "lgThinqServices": {
+   "category": "LG ThinQ",
+   "name": "LG ThinQ - Services"
+  },
+  "lidl_account": {
+   "category": "Lidl Plus",
+   "name": "Lidl Plus - Account"
+  },
+  "lidl_grocery_pickup_cart": {
+   "category": "Lidl Plus",
+   "name": "Lidl Plus - Grocery Pickup Cart"
+  },
+  "lidl_last_known_location": {
+   "category": "Lidl Plus",
+   "name": "Lidl Plus - Last Known Location"
+  },
+  "lidl_loyalty_card": {
+   "category": "Lidl Plus",
+   "name": "Lidl Plus - Loyalty Card"
+  },
+  "lidl_mypoints": {
+   "category": "Lidl Plus",
+   "name": "Lidl Plus - Loyalty Points Marketplace"
+  },
+  "lidl_offers": {
+   "category": "Lidl Plus",
+   "name": "Lidl Plus - Offers"
+  },
+  "lidl_payment_methods": {
+   "category": "Lidl Plus",
+   "name": "Lidl Plus - Payment Methods"
+  },
+  "lidl_product_details": {
+   "category": "Lidl Plus",
+   "name": "Lidl Plus - Product Details"
+  },
+  "lidl_promotion_details": {
+   "category": "Lidl Plus",
+   "name": "Lidl Plus - Promotion Details"
+  },
+  "lidl_receipt_items": {
+   "category": "Lidl Plus",
+   "name": "Lidl Plus - Receipt Items"
+  },
+  "lidl_searched_terms": {
+   "category": "Lidl Plus",
+   "name": "Lidl Plus - Searched Terms"
+  },
+  "lidl_selfscan_basket": {
+   "category": "Lidl Plus",
+   "name": "Lidl Plus - Self Scanning Basket"
+  },
+  "lidl_selfscan_journey": {
+   "category": "Lidl Plus",
+   "name": "Lidl Plus - Self Scanning Journey"
+  },
+  "lidl_selfscan_removed": {
+   "category": "Lidl Plus",
+   "name": "Lidl Plus - Removed Self Scanning Items"
+  },
+  "lidl_shopping_list": {
+   "category": "Lidl Plus",
+   "name": "Lidl Plus - Shopping List"
+  },
+  "lidl_store_searches": {
+   "category": "Lidl Plus",
+   "name": "Lidl Plus - Store Searches"
+  },
+  "lidl_tickets": {
+   "category": "Lidl Plus",
+   "name": "Lidl Plus - Ticket List"
+  },
+  "life360Account": {
+   "category": "Life360",
+   "name": "Life360 - Account and Device"
+  },
+  "life360ActivityModality": {
+   "category": "Life360",
+   "name": "Life360 - Activity Modality"
+  },
+  "life360CacheResponses": {
+   "category": "Life360",
+   "name": "Life360 - Cached API Responses"
+  },
+  "life360CachedAccount": {
+   "category": "Life360",
+   "name": "Life360 - Cached Account"
+  },
+  "life360CachedCircles": {
+   "category": "Life360",
+   "name": "Life360 - Cached Circles"
+  },
+  "life360CachedDeviceIssues": {
+   "category": "Life360",
+   "name": "Life360 - Cached Device Issues"
+  },
+  "life360CachedDevices": {
+   "category": "Life360",
+   "name": "Life360 - Cached Devices"
+  },
+  "life360CachedLocations": {
+   "category": "Life360",
+   "name": "Life360 - Cached Device Locations"
+  },
+  "life360ChatMessages": {
+   "category": "Life360",
+   "name": "Life360 - Chat Messages"
+  },
+  "life360CircleDrives": {
+   "category": "Life360",
+   "name": "Life360 - Circle Drives"
+  },
+  "life360Circles": {
+   "category": "Life360",
+   "name": "Life360 - Circles"
+  },
+  "life360CrashDetection": {
+   "category": "Life360",
+   "name": "Life360 - Crash Detection Diagnostics"
+  },
+  "life360DeviceBattery": {
+   "category": "Life360",
+   "name": "Life360 - Device Battery"
+  },
+  "life360DeviceLocationSamples": {
+   "category": "Life360",
+   "name": "Life360 - Device Location Samples"
+  },
+  "life360DriverReports": {
+   "category": "Life360",
+   "name": "Life360 - Driver Reports"
+  },
+  "life360DrivingIncidents": {
+   "category": "Life360",
+   "name": "Life360 - Driving Incidents"
+  },
+  "life360DwellEvents": {
+   "category": "Life360",
+   "name": "Life360 - Dwell Events"
+  },
+  "life360FailedLocations": {
+   "category": "Life360",
+   "name": "Life360 - Failed Location Reports"
+  },
+  "life360GeofenceBreaches": {
+   "category": "Life360",
+   "name": "Life360 - Geofence Breaches"
+  },
+  "life360GeofenceStates": {
+   "category": "Life360",
+   "name": "Life360 - Geofence State Cache"
+  },
+  "life360LocationSamples": {
+   "category": "Life360",
+   "name": "Life360 - Location Samples"
+  },
+  "life360LocationState": {
+   "category": "Life360",
+   "name": "Life360 - Location State Samples"
+  },
+  "life360Locations": {
+   "category": "Life360",
+   "name": "Life360 - Locations"
+  },
+  "life360MemberSettings": {
+   "category": "Life360",
+   "name": "Life360 - Member and Circle Settings"
+  },
+  "life360Members": {
+   "category": "Life360",
+   "name": "Life360 - Members"
+  },
+  "life360MotionActivity": {
+   "category": "Life360",
+   "name": "Life360 - Motion Activity"
+  },
+  "life360MovementEvents": {
+   "category": "Life360",
+   "name": "Life360 - Movement Events"
+  },
+  "life360MovementWaypoints": {
+   "category": "Life360",
+   "name": "Life360 - Movement Waypoints"
+  },
+  "life360PlaceAlerts": {
+   "category": "Life360",
+   "name": "Life360 - Place Alerts"
+  },
+  "life360Places": {
+   "category": "Life360",
+   "name": "Life360 - Places"
+  },
+  "life360PopDwells": {
+   "category": "Life360",
+   "name": "Life360 - Pop Dwells Seen"
+  },
+  "life360RecoveredBreaches": {
+   "category": "Life360",
+   "name": "Life360 - Recovered Geofence Breaches"
+  },
+  "life360RecoveredDrives": {
+   "category": "Life360",
+   "name": "Life360 - Recovered Drives"
+  },
+  "life360RecoveredDwells": {
+   "category": "Life360",
+   "name": "Life360 - Recovered Dwell Events"
+  },
+  "life360RecoveredIncidents": {
+   "category": "Life360",
+   "name": "Life360 - Recovered Driving Incidents"
+  },
+  "life360RecoveredLocations": {
+   "category": "Life360",
+   "name": "Life360 - Recovered Location Samples"
+  },
+  "life360RecoveredMovement": {
+   "category": "Life360",
+   "name": "Life360 - Recovered Movement Events"
+  },
+  "life360RecoveredTopics": {
+   "category": "Life360",
+   "name": "Life360 - Recovered Topic Records"
+  },
+  "life360RecoveredWaypoints": {
+   "category": "Life360",
+   "name": "Life360 - Recovered Movement Waypoints"
+  },
+  "line": {
+   "category": "Line",
+   "name": "Line - Messages"
+  },
+  "lineCalls": {
+   "category": "Line",
+   "name": "Line - Calls"
+  },
+  "line_browser_history": {
+   "category": "Line",
+   "name": "Line - In-App Browser History"
+  },
+  "line_encrypted_chats": {
+   "category": "Line",
+   "name": "Line - Encrypted Chats"
+  },
+  "line_message_attachments": {
+   "category": "Line",
+   "name": "Line - Message Attachments"
+  },
+  "line_synced_contacts": {
+   "category": "Line",
+   "name": "Line - Synced Contacts"
+  },
+  "linkedin_account": {
+   "category": "LinkedIn",
+   "name": "LinkedIn - Account"
+  },
+  "linkedin_conversations": {
+   "category": "LinkedIn",
+   "name": "LinkedIn - Conversations"
+  },
+  "linkedin_messages": {
+   "category": "LinkedIn",
+   "name": "LinkedIn - Messages"
+  },
+  "locServicesConfigClients": {
+   "category": "Location",
+   "name": "LSC - clients.plist"
+  },
+  "locServicesConfigLocationd": {
+   "category": "Location",
+   "name": "LSC - com.apple.locationd.plist"
+  },
+  "locServicesConfigRoutined": {
+   "category": "Location",
+   "name": "LSC - com.apple.routined.plist"
+  },
+  "locationdCellLocations": {
+   "category": "Locations",
+   "name": "Locationd Cache - Cell Locations"
+  },
+  "locationdMotionStateHistory": {
+   "category": "Locations",
+   "name": "Locationd Cache - Motion State History"
+  },
+  "locationdWifiHarvest": {
+   "category": "Locations",
+   "name": "Locationd Cache - Associated Wi-Fi Harvest"
+  },
+  "locationdWifiLocations": {
+   "category": "Locations",
+   "name": "Locationd Cache - Wi-Fi Locations"
+  },
+  "locationdWifiTiles": {
+   "category": "Locations",
+   "name": "Locationd Cache - Wi-Fi Tiles"
+  },
+  "lockdownEvents": {
+   "category": "System Activity",
+   "name": "Lockdownd Events"
+  },
+  "lockdownPairRecords": {
+   "category": "Identifiers",
+   "name": "Lockdown Pair Records"
+  },
+  "locketAccount": {
+   "category": "Locket",
+   "name": "Locket - Account"
+  },
+  "locketFriendRequests": {
+   "category": "Locket",
+   "name": "Locket - Friend Requests"
+  },
+  "locketFriends": {
+   "category": "Locket",
+   "name": "Locket - Friends"
+  },
+  "locketMessages": {
+   "category": "Locket",
+   "name": "Locket - Messages"
+  },
+  "locketMoments": {
+   "category": "Locket",
+   "name": "Locket - Moments"
+  },
+  "logarchive": {
+   "category": "Unified Logs",
+   "name": "logarchive"
+  },
+  "mailHeaders": {
+   "category": "Apple Mail",
+   "name": "Apple Email - Message Headers"
+  },
+  "mailIntelligenceEvents": {
+   "category": "Apple Mail",
+   "name": "Apple Mail - mailIntelligence Stream Events"
+  },
+  "mailprotect": {
+   "category": "Apple Mail",
+   "name": "Apple Email"
+  },
+  "managedSettings": {
+   "category": "Screen Time",
+   "name": "ManagedSettings - Settings"
+  },
+  "managedSettingsStores": {
+   "category": "Screen Time",
+   "name": "ManagedSettings - Store Directory"
+  },
+  "mapsCollectionItems": {
+   "category": "Location",
+   "name": "Maps Collection Items"
+  },
+  "mapsFavorites": {
+   "category": "Location",
+   "name": "Maps Favorites"
+  },
+  "mapsSync": {
+   "category": "Location",
+   "name": "Maps Sync"
+  },
+  "mastodonAccount": {
+   "category": "Mastodon",
+   "name": "Mastodon - Account Information"
+  },
+  "mastodonDirectMessages": {
+   "category": "Mastodon",
+   "name": "Mastodon - Direct Messages"
+  },
+  "mastodonNotifications": {
+   "category": "Mastodon",
+   "name": "Mastodon - Notifications"
+  },
+  "mastodonStatuses": {
+   "category": "Mastodon",
+   "name": "Mastodon - Statuses"
+  },
+  "mastodonUsers": {
+   "category": "Mastodon",
+   "name": "Mastodon - Users"
+  },
+  "mc_profile_events": {
+   "category": "Sysdiagnose - Settings & Preferences",
+   "name": "Sysdiagnose - Managed Configuration Profile Events"
+  },
+  "mc_settings_events": {
+   "category": "Sysdiagnose - Settings & Preferences",
+   "name": "Sysdiagnose - Managed Configuration Settings Events"
+  },
+  "meWeAccount": {
+   "category": "MeWe",
+   "name": "MeWe - Account Information"
+  },
+  "meWeContacts": {
+   "category": "MeWe",
+   "name": "MeWe - Contacts"
+  },
+  "meWeGroups": {
+   "category": "MeWe",
+   "name": "MeWe - Groups"
+  },
+  "meWeMessages": {
+   "category": "MeWe",
+   "name": "MeWe - Chats"
+  },
+  "meWePolls": {
+   "category": "MeWe",
+   "name": "MeWe - Polls"
+  },
+  "meWePosts": {
+   "category": "MeWe",
+   "name": "MeWe - Posts"
+  },
+  "mediaExperienceEndpoints": {
+   "category": "Media Experience",
+   "name": "Media Experience Endpoints"
+  },
+  "mediaExperienceState": {
+   "category": "Media Experience",
+   "name": "Media Experience State"
+  },
+  "mediaLibrary": {
+   "category": "Media Library",
+   "name": "Media Library"
+  },
+  "mediaLibraryInfo": {
+   "category": "Media Library",
+   "name": "Media Library - Database Properties"
+  },
+  "mediaRemoteDates": {
+   "category": "Media Remote",
+   "name": "Media Remote Stored Dates"
+  },
+  "mediaRemoteSystemEndpoint": {
+   "category": "Media Remote",
+   "name": "Media Remote System Endpoint"
+  },
+  "medicalID": {
+   "category": "Health",
+   "name": "Medical ID"
+  },
+  "mega_app_users": {
+   "category": "MEGA",
+   "name": "MEGA - App Users"
+  },
+  "mega_cached_media": {
+   "category": "MEGA",
+   "name": "MEGA - Cached Media"
+  },
+  "mega_chat_messages": {
+   "category": "MEGA",
+   "name": "MEGA - Chat Messages"
+  },
+  "mega_chats": {
+   "category": "MEGA",
+   "name": "MEGA - Chats"
+  },
+  "mega_cloud_files": {
+   "category": "MEGA",
+   "name": "MEGA - Cloud Files"
+  },
+  "mega_contacts": {
+   "category": "MEGA",
+   "name": "MEGA - Contacts"
+  },
+  "mega_offline_files": {
+   "category": "MEGA",
+   "name": "MEGA - Offline Files"
+  },
+  "mega_recent_items": {
+   "category": "MEGA",
+   "name": "MEGA - Recent and Favourite Items"
+  },
+  "messageRetention": {
+   "category": "Identifiers",
+   "name": "iOS Message Retention"
+  },
+  "metaTimeInApp": {
+   "category": "Social Media",
+   "name": "Meta Apps - Time In App"
+  },
+  "metamaskBrowser": {
+   "category": "Metamask",
+   "name": "MetaMask - Browser"
+  },
+  "metamaskContacts": {
+   "category": "Metamask",
+   "name": "MetaMask - Contacts"
+  },
+  "metamaskTransactions": {
+   "category": "Metamask",
+   "name": "MetaMask - Transactions"
+  },
+  "metamaskWallets": {
+   "category": "Metamask",
+   "name": "MetaMask - Wallets"
+  },
+  "mixpanel_events": {
+   "category": "Mixpanel",
+   "name": "Mixpanel - Events"
+  },
+  "mmkv_carved_records": {
+   "category": "MMKV",
+   "name": "MMKV - Recovered Records"
+  },
+  "mobileActivationLogs": {
+   "category": "Mobile Activation Logs",
+   "name": "Mobile Activation Logs"
+  },
+  "mobileContainerManager": {
+   "category": "Mobile Container Manager",
+   "name": "Mobile Container Manager"
+  },
+  "mobileInstall_container_only": {
+   "category": "Mobile Installation Logs",
+   "name": "Apps - Container Activity Only"
+  },
+  "mobileInstall_historical": {
+   "category": "Mobile Installation Logs",
+   "name": "Apps - Historical Combined"
+  },
+  "mobileInstall_installed": {
+   "category": "Mobile Installation Logs",
+   "name": "Apps - Installed"
+  },
+  "mobileInstall_reboots": {
+   "category": "Mobile Installation Logs",
+   "name": "State - Reboots"
+  },
+  "mobileInstall_uninstalled": {
+   "category": "Mobile Installation Logs",
+   "name": "Apps - Uninstalled"
+  },
+  "mobileInstallb": {
+   "category": "Mobile Installation Logs",
+   "name": "Mobile Installation Logs History"
+  },
+  "mobileInstallb_reboots": {
+   "category": "Mobile Installation Logs",
+   "name": "Reboots - Mobile Installation Logs"
+  },
+  "mobilebackupplist": {
+   "category": "Mobile Backup Plist",
+   "name": "Mobile Backup Plist Settings com-apple-MobileBackup-plist"
+  },
+  "mtLastLaunch": {
+   "category": "App Usage",
+   "name": "mt.lastLaunch App Dates"
+  },
+  "myqAccountUsers": {
+   "category": "myQ",
+   "name": "myQ - Account Users"
+  },
+  "myqDeviceHistory": {
+   "category": "myQ",
+   "name": "myQ - Device History"
+  },
+  "myqDevices": {
+   "category": "myQ",
+   "name": "myQ - Devices"
+  },
+  "myqProfile": {
+   "category": "myQ",
+   "name": "myQ - Account Profile"
+  },
+  "ne_configurations": {
+   "category": "Sysdiagnose - Settings & Preferences",
+   "name": "Sysdiagnose - Network Extension Configurations"
+  },
+  "ne_path_rules": {
+   "category": "Sysdiagnose - Settings & Preferences",
+   "name": "Sysdiagnose - Network Extension Path Rule Groups"
+  },
+  "nestAccount": {
+   "category": "Nest",
+   "name": "Nest - User Object Entries"
+  },
+  "nestCameras": {
+   "category": "Nest",
+   "name": "Nest - Cameras"
+  },
+  "nestDropcamCameras": {
+   "category": "Nest",
+   "name": "Nest - Dropcam Cameras"
+  },
+  "nestGeofence": {
+   "category": "Nest",
+   "name": "Nest - Geofence and Presence"
+  },
+  "nestLockUserCredentials": {
+   "category": "Nest",
+   "name": "Nest - Lock User Credentials"
+  },
+  "nestProtect": {
+   "category": "Nest",
+   "name": "Nest - Protect Devices"
+  },
+  "nestStructure": {
+   "category": "Nest",
+   "name": "Nest - Structure"
+  },
+  "netflix_account": {
+   "category": "Netflix",
+   "name": "Netflix - Account"
+  },
+  "netflix_bookmarks": {
+   "category": "Netflix",
+   "name": "Netflix - Playback Bookmarks"
+  },
+  "netflix_continue_watching": {
+   "category": "Netflix",
+   "name": "Netflix - Continue Watching"
+  },
+  "netflix_log_events": {
+   "category": "Netflix",
+   "name": "Netflix - Log Events"
+  },
+  "netflix_network_observations": {
+   "category": "Netflix",
+   "name": "Netflix - Network Observations Summary"
+  },
+  "netflix_preferences": {
+   "category": "Netflix",
+   "name": "Netflix - Preferences"
+  },
+  "netflix_profiles": {
+   "category": "Netflix",
+   "name": "Netflix - Profiles"
+  },
+  "netflix_secure_store": {
+   "category": "Netflix",
+   "name": "Netflix - Secure Store"
+  },
+  "netflix_stream_segments": {
+   "category": "Netflix",
+   "name": "Netflix - Cached Stream Data"
+  },
+  "netflix_subtitle_tracks": {
+   "category": "Netflix",
+   "name": "Netflix - Cached Subtitle Tracks"
+  },
+  "netflix_titles": {
+   "category": "Netflix",
+   "name": "Netflix - Titles With An Interaction Signal"
+  },
+  "netusage_appdata": {
+   "category": "Network Usage",
+   "name": "App Data"
+  },
+  "netusage_connections": {
+   "category": "Network Usage",
+   "name": "Connections"
+  },
+  "notes": {
+   "category": "Notes",
+   "name": "Notes"
+  },
+  "notesEncryptionKeys": {
+   "category": "Notes",
+   "name": "Notes - Encryption Key Hashes"
+  },
+  "notesParticipants": {
+   "category": "Notes",
+   "name": "Notes - Shared Note Participants"
+  },
+  "notesPasswordProtected": {
+   "category": "Notes",
+   "name": "Notes - Password Protected"
+  },
+  "notificationsPending": {
+   "category": "Notifications",
+   "name": "Pending Notifications"
+  },
+  "notificationsXI": {
+   "category": "Notifications",
+   "name": "Notifications (iOS 11 PushStore)"
+  },
+  "notificationsXII": {
+   "category": "Notifications",
+   "name": "Notifications"
+  },
+  "notion_ios_blocks": {
+   "category": "Notion",
+   "name": "Notion - Blocks"
+  },
+  "notion_ios_collections": {
+   "category": "Notion",
+   "name": "Notion - Collections"
+  },
+  "notion_ios_page_activity": {
+   "category": "Notion",
+   "name": "Notion - Page Activity"
+  },
+  "notion_ios_users": {
+   "category": "Notion",
+   "name": "Notion - Users"
+  },
+  "nsurlsessiondTasks": {
+   "category": "Network Usage",
+   "name": "Background URL Session Tasks"
+  },
+  "nytimes_recently_viewed": {
+   "category": "New York Times",
+   "name": "New York Times - Recently Viewed Articles"
+  },
+  "odnoklassniki_chats": {
+   "category": "Odnoklassniki",
+   "name": "Odnoklassniki - Chats"
+  },
+  "odnoklassniki_contacts": {
+   "category": "Odnoklassniki",
+   "name": "Odnoklassniki - Contacts"
+  },
+  "odnoklassniki_messages": {
+   "category": "Odnoklassniki",
+   "name": "Odnoklassniki - Messages"
+  },
+  "offerup_activity": {
+   "category": "OfferUp",
+   "name": "OfferUp - Activity and Timing"
+  },
+  "offerup_app_state": {
+   "category": "OfferUp",
+   "name": "OfferUp - Account and App State"
+  },
+  "offerup_chat_drafts": {
+   "category": "OfferUp",
+   "name": "OfferUp - Chat Drafts"
+  },
+  "offerup_listing_affinity": {
+   "category": "OfferUp",
+   "name": "OfferUp - Listing Affinity"
+  },
+  "offerup_locations": {
+   "category": "OfferUp",
+   "name": "OfferUp - Search and Posting Locations"
+  },
+  "offerup_network_cache": {
+   "category": "OfferUp",
+   "name": "OfferUp - Cached Network Responses"
+  },
+  "offerup_recent_searches": {
+   "category": "OfferUp",
+   "name": "OfferUp - Recent Searches"
+  },
+  "offlinePages": {
+   "category": "Offline Pages",
+   "name": "Offline Pages (MHTML)"
+  },
+  "one_drive_accounts": {
+   "category": "OneDrive",
+   "name": "OneDrive - Accounts and Drives"
+  },
+  "one_drive_files": {
+   "category": "OneDrive",
+   "name": "OneDrive - Files"
+  },
+  "one_drive_offline_items": {
+   "category": "OneDrive",
+   "name": "OneDrive - Offline Selections"
+  },
+  "one_drive_sharing_permissions": {
+   "category": "OneDrive",
+   "name": "OneDrive - Sharing Permissions"
+  },
+  "one_drive_stream_cache": {
+   "category": "OneDrive",
+   "name": "OneDrive - Stream Cache"
+  },
+  "onion_browser_bookmarks": {
+   "category": "Onion Browser",
+   "name": "Onion Browser - Bookmarks"
+  },
+  "onion_browser_hsts": {
+   "category": "Onion Browser",
+   "name": "Onion Browser - HSTS Cache"
+  },
+  "ooklaSpeedtestData": {
+   "category": "Applications",
+   "name": "Ookla Speedtest"
+  },
+  "ornet_browser_bookmarks": {
+   "category": "OrNET Browser",
+   "name": "OrNET Browser - Bookmarks"
+  },
+  "ornet_browser_favourites": {
+   "category": "OrNET Browser",
+   "name": "OrNET Browser - Favourites"
+  },
+  "ornet_browser_history": {
+   "category": "OrNET Browser",
+   "name": "OrNET Browser - Browsing History"
+  },
+  "ornet_browser_settings": {
+   "category": "OrNET Browser",
+   "name": "OrNET Browser - Settings"
+  },
+  "ornet_browser_tabs": {
+   "category": "OrNET Browser",
+   "name": "OrNET Browser - Open Tabs"
+  },
+  "osanalytics_addaily_net_usage": {
+   "category": "Network Usage",
+   "name": "OS Analytics - Network Usage Baseline"
+  },
+  "oura_account_identifiers": {
+   "category": "Oura Ring",
+   "name": "Oura - Account & Identifiers"
+  },
+  "oura_analytics_event_plan": {
+   "category": "Oura Ring",
+   "name": "Oura - Analytics Event Plan"
+  },
+  "oura_analytics_integrations": {
+   "category": "Oura Ring",
+   "name": "Oura - Analytics Integrations"
+  },
+  "oura_app_activity": {
+   "category": "Oura Ring",
+   "name": "Oura - App Activity Timeline"
+  },
+  "oura_app_environment": {
+   "category": "Oura Ring",
+   "name": "Oura - App Environment & Versions"
+  },
+  "oura_connected_services": {
+   "category": "Oura Ring",
+   "name": "Oura - Connected Services & Permissions"
+  },
+  "oura_content_campaigns": {
+   "category": "Oura Ring",
+   "name": "Oura - Content Caches & Campaigns"
+  },
+  "oura_feature_flags": {
+   "category": "Oura Ring",
+   "name": "Oura - Feature Flags & Labs"
+  },
+  "oura_find_my_ring_location": {
+   "category": "Oura Ring",
+   "name": "Oura - Find My Ring Last Known Location"
+  },
+  "oura_health_profile": {
+   "category": "Oura Ring",
+   "name": "Oura - Health Profile & Disclosures"
+  },
+  "oura_health_snapshot": {
+   "category": "Oura Ring",
+   "name": "Oura - Health Data Snapshot (Widget Cache)"
+  },
+  "oura_preferences_residue": {
+   "category": "Oura Ring",
+   "name": "Oura - Preferences Residue (Unmapped Keys)"
+  },
+  "oura_ring_hardware": {
+   "category": "Oura Ring",
+   "name": "Oura - Ring Hardware & Status"
+  },
+  "parse_cd_cache": {
+   "category": "Spotlight Searches",
+   "name": "ParseCD Cache"
+  },
+  "paypalAccountKeys": {
+   "category": "PayPal",
+   "name": "PayPal - Per-Account Preference Keys"
+  },
+  "paypalAnalyticsEvents": {
+   "category": "PayPal",
+   "name": "PayPal - Queued Analytics Events"
+  },
+  "paypalAppSettings": {
+   "category": "PayPal",
+   "name": "PayPal - App Settings and Version Markers"
+  },
+  "paypalCachedRequests": {
+   "category": "PayPal",
+   "name": "PayPal - Cached Network Requests"
+  },
+  "paypalDatedKeys": {
+   "category": "PayPal",
+   "name": "PayPal - Dated Preference Keys"
+  },
+  "paypalMparticleSessions": {
+   "category": "PayPal",
+   "name": "PayPal - Analytics SDK Sessions (mParticle)"
+  },
+  "paypalRememberedAccount": {
+   "category": "PayPal",
+   "name": "PayPal - Remembered Account"
+  },
+  "paypalSecuritySdkStarts": {
+   "category": "PayPal",
+   "name": "PayPal - Security SDK Log Records (SDKV)"
+  },
+  "personalizationPortraitLocations": {
+   "category": "Locations",
+   "name": "Personalization Portrait - Locations"
+  },
+  "photo_vault_ios_albums": {
+   "category": "Private Photo Vault",
+   "name": "Private Photo Vault - Albums"
+  },
+  "photo_vault_ios_break_in_attempts": {
+   "category": "Private Photo Vault",
+   "name": "Private Photo Vault - Trespass Records"
+  },
+  "photo_vault_ios_media": {
+   "category": "Private Photo Vault",
+   "name": "Private Photo Vault - Stored Media"
+  },
+  "photosDbexif": {
+   "category": "Photos",
+   "name": "Photos.sqlite EXIF Analysis"
+  },
+  "photosGraphMoments": {
+   "category": "Photos",
+   "name": "Photos Graph Moment Locations (photosgraph.kgdb)"
+  },
+  "photosMetadata": {
+   "category": "Photos",
+   "name": "Photos.sqlite Metadata"
+  },
+  "photosPickerLog": {
+   "category": "Photos",
+   "name": "Photos Picker Log"
+  },
+  "photosRecentSearches": {
+   "category": "Photos",
+   "name": "Photos Recent Searches"
+  },
+  "photos_migration": {
+   "category": "OS Updates",
+   "name": "Migrations"
+  },
+  "pingertextfree": {
+   "category": "Pinger",
+   "name": "Text Free - Pinger"
+  },
+  "pinterestAccount": {
+   "category": "Pinterest",
+   "name": "Pinterest - Account"
+  },
+  "pinterestAppState": {
+   "category": "Pinterest",
+   "name": "Pinterest - App State"
+  },
+  "pinterestCachedImages": {
+   "category": "Pinterest",
+   "name": "Pinterest - Cached Images"
+  },
+  "pinterestCachedModelRequests": {
+   "category": "Pinterest",
+   "name": "Pinterest - Cached Model Requests"
+  },
+  "pinterestMessages": {
+   "category": "Pinterest",
+   "name": "Pinterest - Messages"
+  },
+  "pinterestSearchAutocompleteCache": {
+   "category": "Pinterest",
+   "name": "Pinterest - Search Autocomplete Cache"
+  },
+  "playbackEventStreams": {
+   "category": "Media Playback",
+   "name": "Media Playback Event Streams"
+  },
+  "playbackSessions": {
+   "category": "Media Playback",
+   "name": "Playback Session Archives"
+  },
+  "plz_interaction": {
+   "category": "Meteo",
+   "name": "Swissmeteo - Interaction with places"
+  },
+  "posterboard_wallpaper": {
+   "category": "iOS Screens",
+   "name": "PosterBoard Wallpaper"
+  },
+  "potatochat_chats": {
+   "category": "Potato Chat",
+   "name": "Potato Chat - Chats"
+  },
+  "potatochat_group_chats": {
+   "category": "Potato Chat",
+   "name": "Potato Chat - Group Chats"
+  },
+  "potatochat_users": {
+   "category": "Potato Chat",
+   "name": "Potato Chat - Known Users"
+  },
+  "powerTelemetryBackgroundTaskInstances": {
+   "category": "Power Telemetry",
+   "name": "Power Telemetry - Background Task Instances"
+  },
+  "powerTelemetryBackgroundTaskMetadata": {
+   "category": "Power Telemetry",
+   "name": "Power Telemetry - Background Task Metadata"
+  },
+  "powerTelemetryBatteryDataDaily": {
+   "category": "Power Telemetry",
+   "name": "Power Telemetry - Battery Data Daily"
+  },
+  "powerTelemetryBatteryHardware": {
+   "category": "Power Telemetry",
+   "name": "Power Telemetry - Battery Hardware Data"
+  },
+  "powerTelemetryBatteryTrustedDaily": {
+   "category": "Power Telemetry",
+   "name": "Power Telemetry - Battery Trusted Data Daily"
+  },
+  "powerTelemetrySmartCharging": {
+   "category": "Power Telemetry",
+   "name": "Power Telemetry - Smart Charging"
+  },
+  "powerlogAdapter": {
+   "category": "PowerLog",
+   "name": "PowerLog - Power Adapter"
+  },
+  "powerlogAppState": {
+   "category": "PowerLog",
+   "name": "PowerLog - Application State"
+  },
+  "powerlogApplicationRuntime": {
+   "category": "PowerLog",
+   "name": "PowerLog - Application Runtime"
+  },
+  "powerlogAudioRouting": {
+   "category": "PowerLog",
+   "name": "PowerLog - Audio Routing"
+  },
+  "powerlogAutolock": {
+   "category": "PowerLog",
+   "name": "PowerLog - Autolock Events"
+  },
+  "powerlogBatteryLevel": {
+   "category": "PowerLog",
+   "name": "PowerLog - Battery Level"
+  },
+  "powerlogCameraState": {
+   "category": "PowerLog",
+   "name": "PowerLog - Camera State"
+  },
+  "powerlogDeviceLock": {
+   "category": "PowerLog",
+   "name": "PowerLog - Device Lock State"
+  },
+  "powerlogDevicePowerState": {
+   "category": "PowerLog",
+   "name": "PowerLog - Device Power State"
+  },
+  "powerlogDisplayState": {
+   "category": "PowerLog",
+   "name": "PowerLog - Display State"
+  },
+  "powerlogGenerativeAssetLoad": {
+   "category": "PowerLog",
+   "name": "PowerLog - Generative Function Asset Loads"
+  },
+  "powerlogGenerativeInferenceRequests": {
+   "category": "PowerLog",
+   "name": "PowerLog - Generative Function Inference Requests"
+  },
+  "powerlogGenerativeOptIn": {
+   "category": "PowerLog",
+   "name": "PowerLog - Generative Function Opt-In"
+  },
+  "powerlogGenerativeSummarization": {
+   "category": "PowerLog",
+   "name": "PowerLog - Generative Function Summarization"
+  },
+  "powerlogGenerativeTextRequests": {
+   "category": "PowerLog",
+   "name": "PowerLog - Generative Function Text Generation"
+  },
+  "powerlogInCallService": {
+   "category": "PowerLog",
+   "name": "PowerLog - In Call Service"
+  },
+  "powerlogLightningConnector": {
+   "category": "PowerLog",
+   "name": "PowerLog - Lightning Connector Status"
+  },
+  "powerlogNetworkUsage": {
+   "category": "PowerLog",
+   "name": "PowerLog - Network Usage"
+  },
+  "powerlogNeuralEngineModelLoad": {
+   "category": "PowerLog",
+   "name": "PowerLog - Neural Engine Model Load"
+  },
+  "powerlogNeuralEngineModelUnload": {
+   "category": "PowerLog",
+   "name": "PowerLog - Neural Engine Model Unload"
+  },
+  "powerlogTimeZone": {
+   "category": "PowerLog",
+   "name": "PowerLog - Time Zone"
+  },
+  "powerlogTorch": {
+   "category": "PowerLog",
+   "name": "PowerLog - Torch"
+  },
+  "pref_devinfo": {
+   "category": "Sysdiagnose - Settings & Preferences",
+   "name": "Sysdiagnose - Device Info"
+  },
+  "pref_netserv": {
+   "category": "Sysdiagnose - Settings & Preferences",
+   "name": "Sysdiagnose - Network Services"
+  },
+  "preferencesPlist": {
+   "category": "Identifiers",
+   "name": "Preferences PList"
+  },
+  "privacyAccountingAccess": {
+   "category": "App Permissions",
+   "name": "Privacy Accounting - Resource Accesses"
+  },
+  "privacyAccountingTombstones": {
+   "category": "App Permissions",
+   "name": "Privacy Accounting - Stream Tombstones"
+  },
+  "protonMail": {
+   "category": "Proton Mail",
+   "name": "Proton Mail - Decrypted Emails"
+  },
+  "protonMailInboxAccount": {
+   "category": "Proton Mail",
+   "name": "Proton Mail - Inbox Account"
+  },
+  "protonMailInboxAttachments": {
+   "category": "Proton Mail",
+   "name": "Proton Mail - Inbox Attachments"
+  },
+  "protonMailInboxContacts": {
+   "category": "Proton Mail",
+   "name": "Proton Mail - Inbox Contacts"
+  },
+  "protonMailInboxMessages": {
+   "category": "Proton Mail",
+   "name": "Proton Mail - Inbox Messages"
+  },
+  "queryPredictions": {
+   "category": "SMS & iMessage",
+   "name": "Query Predictions"
+  },
+  "quickLook": {
+   "category": "iCloud Quick Look",
+   "name": "iCloud Quick Look"
+  },
+  "quickLookThumbnails": {
+   "category": "iCloud Quick Look",
+   "name": "Quick Look Thumbnails"
+  },
+  "realmUndecodedStores": {
+   "category": "Realm",
+   "name": "Realm - Undecoded Stores"
+  },
+  "recentApphistory": {
+   "category": "CarPlay",
+   "name": "CarPlay Recent App History"
+  },
+  "reddit_chat_contacts": {
+   "category": "Reddit",
+   "name": "Reddit Chat Contacts"
+  },
+  "reddit_chat_messages": {
+   "category": "Reddit",
+   "name": "Reddit Chat Messages"
+  },
+  "reddit_chat_users": {
+   "category": "Reddit",
+   "name": "Reddit Chat Users"
+  },
+  "reddit_chats": {
+   "category": "Reddit",
+   "name": "Reddit Chats"
+  },
+  "reddit_post_history": {
+   "category": "Reddit",
+   "name": "Reddit Post History"
+  },
+  "reddit_recent_post_cache": {
+   "category": "Reddit",
+   "name": "Reddit Recent Post Cache"
+  },
+  "reddit_subreddit_history": {
+   "category": "Reddit",
+   "name": "Reddit Subreddit History"
+  },
+  "reddit_subreddit_subscriptions": {
+   "category": "Reddit",
+   "name": "Reddit Subreddit Subscriptions"
+  },
+  "reddit_users": {
+   "category": "Reddit",
+   "name": "Reddit Users"
+  },
+  "reminders": {
+   "category": "Reminders",
+   "name": "Reminders"
+  },
+  "remotectl_dump": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - Dump State"
+  },
+  "restore_log": {
+   "category": "OS Updates",
+   "name": "Mobile Software Update"
+  },
+  "robloxAccount": {
+   "category": "Roblox",
+   "name": "Roblox - Account"
+  },
+  "robloxAppLaunches": {
+   "category": "Roblox",
+   "name": "Roblox - App Launches"
+  },
+  "robloxCachedAssets": {
+   "category": "Roblox",
+   "name": "Roblox - Cached Assets"
+  },
+  "robloxGameActivity": {
+   "category": "Roblox",
+   "name": "Roblox - Game Activity"
+  },
+  "routinedCacheVisits": {
+   "category": "Locations",
+   "name": "Routined Visits (Cache.sqlite)"
+  },
+  "routinedCloudVisits": {
+   "category": "Locations",
+   "name": "Routined Learned Visits (Cloud-V2.sqlite)"
+  },
+  "routinedParkedCar": {
+   "category": "Locations",
+   "name": "Routined Vehicle Events (Local.sqlite)"
+  },
+  "routinedVehicles": {
+   "category": "Locations",
+   "name": "Routined Vehicles (Local.sqlite)"
+  },
+  "safariBookmarks": {
+   "category": "Safari Browser",
+   "name": "Safari Browser - Bookmarks"
+  },
+  "safariCache": {
+   "category": "Safari Browser",
+   "name": "Safari Browser - Cache Records"
+  },
+  "safariDownloads": {
+   "category": "Safari Browser",
+   "name": "Safari - Downloads"
+  },
+  "safariFavicons": {
+   "category": "Safari Browser",
+   "name": "Safari Browser - Favicons"
+  },
+  "safariHistory": {
+   "category": "Safari Browser",
+   "name": "Safari Browser - History"
+  },
+  "safariHistoryTags": {
+   "category": "Safari Browser",
+   "name": "Safari Browser - History Tags"
+  },
+  "safariRecentWebSearches": {
+   "category": "Safari Browser",
+   "name": "Safari Browser - Recent Web Searches"
+  },
+  "safariTabsBrowserState": {
+   "category": "Safari Browser",
+   "name": "Safari Browser - Tabs (BrowserState)"
+  },
+  "safariTabsDatabase": {
+   "category": "Safari Browser",
+   "name": "Safari Browser - Tabs (SafariTabs)"
+  },
+  "safariTabsiCloud": {
+   "category": "Safari Browser",
+   "name": "Safari Browser - iCloud Tabs"
+  },
+  "safariWebsearch": {
+   "category": "Safari Browser",
+   "name": "Safari Browser - Search Terms"
+  },
+  "sbb_easyride_trips": {
+   "category": "Travel",
+   "name": "SBB Mobile - EasyRide Trips"
+  },
+  "sbb_purchased_tickets": {
+   "category": "Travel",
+   "name": "SBB Mobile - Purchased Tickets"
+  },
+  "sbb_searchhistory": {
+   "category": "Travel",
+   "name": "SBB Mobile - Search History"
+  },
+  "screenTimeStoreBlueprints": {
+   "category": "Screen Time",
+   "name": "Screen Time Store - Blueprints and Configurations"
+  },
+  "screenTimeStoreChanges": {
+   "category": "Screen Time",
+   "name": "Screen Time Store - Change History"
+  },
+  "screenTimeStoreDeletedRows": {
+   "category": "Screen Time",
+   "name": "Screen Time Store - Deleted Rows"
+  },
+  "screenTimeStoreInstalledApps": {
+   "category": "Screen Time",
+   "name": "Screen Time Store - Installed Apps"
+  },
+  "screenTimeStoreOrgSettings": {
+   "category": "Screen Time",
+   "name": "Screen Time Store - Organization Settings"
+  },
+  "screenTimeStoreSettings": {
+   "category": "Screen Time",
+   "name": "Screen Time Store - Settings"
+  },
+  "screenTimeStoreUsage": {
+   "category": "Screen Time",
+   "name": "Screen Time Store - Usage"
+  },
+  "screenTimeStoreUsers": {
+   "category": "Screen Time",
+   "name": "Screen Time Store - Users and Devices"
+  },
+  "sdl_account_devices": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - Account Devices"
+  },
+  "sdl_disks": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - Disks"
+  },
+  "secretCalculatorPhotoAlbum": {
+   "category": "Secret Calculator Photo Album",
+   "name": "Secret Calculator Photo Album"
+  },
+  "serialNumber": {
+   "category": "Identifiers",
+   "name": "Serial Number"
+  },
+  "sessionPayByPhone": {
+   "category": "Parking",
+   "name": "PayByPhone - Parking Sessions"
+  },
+  "session_contacts": {
+   "category": "Session",
+   "name": "Session - Contacts"
+  },
+  "session_messages": {
+   "category": "Session",
+   "name": "Session - Messages"
+  },
+  "shortcuts_actions": {
+   "category": "Shortcuts",
+   "name": "Shortcuts - Actions"
+  },
+  "shortcuts_automations": {
+   "category": "Shortcuts",
+   "name": "Shortcuts - Automations"
+  },
+  "shortcuts_library": {
+   "category": "Shortcuts",
+   "name": "Shortcuts - Library"
+  },
+  "shortcuts_run_history": {
+   "category": "Shortcuts",
+   "name": "Shortcuts - Run History"
+  },
+  "signalLogCallEvents": {
+   "category": "Signal",
+   "name": "Signal - Call Events (logs)"
+  },
+  "signalLogLaunches": {
+   "category": "Signal",
+   "name": "Signal - App Launches (logs)"
+  },
+  "simInfoLabelStore": {
+   "category": "SIM Info",
+   "name": "SIM - Unique Label Store"
+  },
+  "simInfoUUID": {
+   "category": "SIM Info",
+   "name": "SIM - UUID"
+  },
+  "simplexContacts": {
+   "category": "SimpleX",
+   "name": "SimpleX - Contacts"
+  },
+  "simplexGroups": {
+   "category": "SimpleX",
+   "name": "SimpleX - Group Members"
+  },
+  "simplexMessages": {
+   "category": "SimpleX",
+   "name": "SimpleX - Messages"
+  },
+  "siriRemembersCalls": {
+   "category": "Siri Remembers",
+   "name": "Siri Remembers - Calls"
+  },
+  "siriRemembersMedia": {
+   "category": "Siri Remembers",
+   "name": "Siri Remembers - Media"
+  },
+  "siriRemembersMessages": {
+   "category": "Siri Remembers",
+   "name": "Siri Remembers - Messages"
+  },
+  "skg_archive": {
+   "category": "Spotlight",
+   "name": "SKG Archive"
+  },
+  "skout_ios_cached_users": {
+   "category": "Skout",
+   "name": "Skout - Cached Users"
+  },
+  "skout_ios_chat_messages": {
+   "category": "Skout",
+   "name": "Skout - Chat Messages"
+  },
+  "slackAttachments": {
+   "category": "Slack",
+   "name": "Slack - Attachments"
+  },
+  "slackChannels": {
+   "category": "Slack",
+   "name": "Slack - Channel Data"
+  },
+  "slackMessages": {
+   "category": "Slack",
+   "name": "Slack - Messages"
+  },
+  "slackModelChannels": {
+   "category": "Slack",
+   "name": "Slack - Channel Data (ModelDatabase)"
+  },
+  "slackModelMessages": {
+   "category": "Slack",
+   "name": "Slack - Messages (ModelDatabase)"
+  },
+  "slackModelUsers": {
+   "category": "Slack",
+   "name": "Slack - User Data (ModelDatabase)"
+  },
+  "slackTeams": {
+   "category": "Slack",
+   "name": "Slack - Team Data"
+  },
+  "slackUsers": {
+   "category": "Slack",
+   "name": "Slack - User Data"
+  },
+  "sms": {
+   "category": "SMS & iMessage",
+   "name": "SMS"
+  },
+  "smsAppMessages": {
+   "category": "SMS & iMessage",
+   "name": "SMS & iMessage - iMessage App Messages"
+  },
+  "smsEditHistory": {
+   "category": "SMS & iMessage",
+   "name": "SMS & iMessage - Edit History"
+  },
+  "smsLinkPreviews": {
+   "category": "SMS & iMessage",
+   "name": "SMS & iMessage - Link Previews"
+  },
+  "smsReactions": {
+   "category": "SMS & iMessage",
+   "name": "SMS & iMessage - Reactions"
+  },
+  "smsRecentlyDeleted": {
+   "category": "SMS & iMessage",
+   "name": "SMS & iMessage - Recently Deleted Messages"
+  },
+  "smsRecentlyDeletedParts": {
+   "category": "SMS & iMessage",
+   "name": "SMS & iMessage - Recently Deleted Message Parts"
+  },
+  "smsReplies": {
+   "category": "SMS & iMessage",
+   "name": "SMS & iMessage - Inline Replies"
+  },
+  "smsUnsentMessages": {
+   "category": "SMS & iMessage",
+   "name": "SMS & iMessage - Unsent Message Parts"
+  },
+  "snapchatAccount": {
+   "category": "Snapchat",
+   "name": "Snapchat - Account"
+  },
+  "snapchatChatMedia": {
+   "category": "Snapchat",
+   "name": "Snapchat - Chat Media"
+  },
+  "snapchatConversations": {
+   "category": "Snapchat",
+   "name": "Snapchat - Conversations (arroyo.db)"
+  },
+  "snapchatFriends": {
+   "category": "Snapchat",
+   "name": "Snapchat - Snapchatter Records"
+  },
+  "snapchatGallerySearch": {
+   "category": "Snapchat",
+   "name": "Snapchat - Memories Search Index"
+  },
+  "snapchatMemories": {
+   "category": "Snapchat",
+   "name": "Snapchat - Memories"
+  },
+  "snapchatMemoriesMedia": {
+   "category": "Snapchat",
+   "name": "Snapchat - Memories Media"
+  },
+  "snapchatMessages": {
+   "category": "Snapchat",
+   "name": "Snapchat - Messages (arroyo.db)"
+  },
+  "spindump": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - Spin Dump Info"
+  },
+  "spindump_process": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - Spin Dump Processes"
+  },
+  "splitwiseExpenseBalances": {
+   "category": "Finance",
+   "name": "Splitwise - Expense Balances"
+  },
+  "splitwiseExpenses": {
+   "category": "Finance",
+   "name": "Splitwise - Expenses"
+  },
+  "splitwiseGroups": {
+   "category": "Finance",
+   "name": "Splitwise - Groups"
+  },
+  "splitwiseNotifications": {
+   "category": "Finance",
+   "name": "Splitwise - Notifications"
+  },
+  "splitwiseTotalBalances": {
+   "category": "Finance",
+   "name": "Splitwise - Total Balances"
+  },
+  "splitwiseUsers": {
+   "category": "Finance",
+   "name": "Splitwise - Users"
+  },
+  "spotify_ios_account": {
+   "category": "Spotify",
+   "name": "Spotify - Account"
+  },
+  "spotify_ios_followed_artists": {
+   "category": "Spotify",
+   "name": "Spotify - Followed Artists"
+  },
+  "spotify_ios_lyrics_cache": {
+   "category": "Spotify",
+   "name": "Spotify - Lyrics Cache"
+  },
+  "spotify_ios_play_history": {
+   "category": "Spotify",
+   "name": "Spotify - Play History"
+  },
+  "spotify_ios_player_state": {
+   "category": "Spotify",
+   "name": "Spotify - Player State"
+  },
+  "spotify_ios_podcast_playback": {
+   "category": "Spotify",
+   "name": "Spotify - Podcast Playback"
+  },
+  "spotify_ios_recently_played": {
+   "category": "Spotify",
+   "name": "Spotify - Recently Played"
+  },
+  "spotify_ios_saved_items": {
+   "category": "Spotify",
+   "name": "Spotify - Saved and Offline Items"
+  },
+  "springboard_wallpaper": {
+   "category": "iOS Screens",
+   "name": "SpringBoard Wallpaper"
+  },
+  "stopwatch": {
+   "category": "Clock",
+   "name": "Stopwatch"
+  },
+  "storeSystemAppInstalls": {
+   "category": "Installed Apps",
+   "name": "Installed Apps - App Store Install Records"
+  },
+  "storeSystemAppPackages": {
+   "category": "Installed Apps",
+   "name": "Installed Apps - App Store Download Packages"
+  },
+  "storeSystemAppUpdates": {
+   "category": "Installed Apps",
+   "name": "Installed Apps - App Store Update Records"
+  },
+  "storeUser_ca": {
+   "category": "Installed Apps",
+   "name": "Installed Apps (storeUser)"
+  },
+  "storeUser_pha": {
+   "category": "Installed Apps",
+   "name": "Purchased Apps History (storeUser)"
+  },
+  "subscriberInfo": {
+   "category": "Identifiers",
+   "name": "Subscriber Info"
+  },
+  "suggestionsContactDetails": {
+   "category": "Suggestions",
+   "name": "Suggestions Store - Contact Details"
+  },
+  "suggestionsUrls": {
+   "category": "Suggestions",
+   "name": "Suggestions Store - URLs"
+  },
+  "swcutil_associated_domains": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - Associated Domains (swcutil)"
+  },
+  "swcutil_settings": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - Associated Domains Settings (swcutil)"
+  },
+  "swissmeteo_plz": {
+   "category": "Meteo",
+   "name": "Swissmeteo - App opening with geolocation"
+  },
+  "sysShutdownProcesses": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - Shutdown Log Processes"
+  },
+  "sysShutdownReboots": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - Shutdown Log Reboots"
+  },
+  "sysdiagnoseProcess": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose Process"
+  },
+  "sysdiagnoseProcessTree": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose Process - Tree"
+  },
+  "system_version_plist": {
+   "category": "IOS Build",
+   "name": "System Version plist"
+  },
+  "taskinfo_processes": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - Process Task Info"
+  },
+  "tcc": {
+   "category": "App Permissions",
+   "name": "Application Permissions"
+  },
+  "teamsCalls": {
+   "category": "Microsoft Teams",
+   "name": "Teams Call Logs"
+  },
+  "teamsContacts": {
+   "category": "Microsoft Teams",
+   "name": "Teams Contacts"
+  },
+  "teamsLocations": {
+   "category": "Microsoft Teams",
+   "name": "Teams Shared Locations"
+  },
+  "teamsMessages": {
+   "category": "Microsoft Teams",
+   "name": "Teams Messages"
+  },
+  "teamsSegmentLocations": {
+   "category": "Microsoft Teams",
+   "name": "Microsoft Teams - Locations"
+  },
+  "teamsSegmentMotion": {
+   "category": "Microsoft Teams",
+   "name": "Microsoft Teams - Motion"
+  },
+  "teamsSegmentPower": {
+   "category": "Microsoft Teams",
+   "name": "Microsoft Teams - Power Log"
+  },
+  "teamsSegmentStateChange": {
+   "category": "Microsoft Teams",
+   "name": "Microsoft Teams - State Change"
+  },
+  "teamsSegmentTimezone": {
+   "category": "Microsoft Teams",
+   "name": "Microsoft Teams - Timezone"
+  },
+  "teamsUser": {
+   "category": "Microsoft Teams",
+   "name": "Teams User Information"
+  },
+  "telegramAccounts": {
+   "category": "Telegram",
+   "name": "Telegram Accounts"
+  },
+  "telegramCachedPeerData": {
+   "category": "Telegram",
+   "name": "Telegram Cached Peer Details"
+  },
+  "telegramChats": {
+   "category": "Telegram",
+   "name": "Telegram Chats"
+  },
+  "telegramContacts": {
+   "category": "Telegram",
+   "name": "Telegram Contacts & Peers"
+  },
+  "telegramDeviceContacts": {
+   "category": "Telegram",
+   "name": "Telegram Device Contacts"
+  },
+  "telegramMessageTags": {
+   "category": "Telegram",
+   "name": "Telegram Message Tags"
+  },
+  "telegramMessages": {
+   "category": "Telegram",
+   "name": "Telegram Messages"
+  },
+  "telegramPeerPresence": {
+   "category": "Telegram",
+   "name": "Telegram Peer Presence"
+  },
+  "telegramSettings": {
+   "category": "Telegram",
+   "name": "Telegram Settings"
+  },
+  "teleguardAccount": {
+   "category": "Teleguard",
+   "name": "Teleguard Account"
+  },
+  "teleguardAppSettings": {
+   "category": "Teleguard",
+   "name": "Teleguard App Settings"
+  },
+  "teleguardCalls": {
+   "category": "Teleguard",
+   "name": "Teleguard Calls"
+  },
+  "teleguardChannels": {
+   "category": "Teleguard",
+   "name": "Teleguard Channels"
+  },
+  "teleguardChatEvents": {
+   "category": "Teleguard",
+   "name": "Teleguard Chat Events"
+  },
+  "teleguardContacts": {
+   "category": "Teleguard",
+   "name": "Teleguard Contacts"
+  },
+  "teleguardDrafts": {
+   "category": "Teleguard",
+   "name": "Teleguard Drafts"
+  },
+  "teleguardMessages": {
+   "category": "Teleguard",
+   "name": "Teleguard Messages"
+  },
+  "teleguardPosts": {
+   "category": "Teleguard",
+   "name": "Teleguard Posts"
+  },
+  "telekomMailAttachments": {
+   "category": "Telekom Mail",
+   "name": "Telekom Mail - Attachments"
+  },
+  "telekomMailMessages": {
+   "category": "Telekom Mail",
+   "name": "Telekom Mail - Messages"
+  },
+  "textReplacements": {
+   "category": "Keyboard",
+   "name": "Keyboard Text Replacements"
+  },
+  "textinputTyping": {
+   "category": "Text Input Messages",
+   "name": "Text Input Messages"
+  },
+  "textnow_ios_account": {
+   "category": "TextNow",
+   "name": "TextNow - Account"
+  },
+  "textnow_ios_calls": {
+   "category": "TextNow",
+   "name": "TextNow - Calls"
+  },
+  "textnow_ios_contacts": {
+   "category": "TextNow",
+   "name": "TextNow - Contacts"
+  },
+  "textnow_ios_messages": {
+   "category": "TextNow",
+   "name": "TextNow - Messages"
+  },
+  "threeBarsAccessPoints": {
+   "category": "Locations",
+   "name": "Wi-Fi ThreeBars - Access Points"
+  },
+  "threeBarsNetworks": {
+   "category": "Locations",
+   "name": "Wi-Fi ThreeBars - Networks"
+  },
+  "threeBarsTiles": {
+   "category": "Locations",
+   "name": "Wi-Fi ThreeBars - Downloaded Tiles"
+  },
+  "threema_chats": {
+   "category": "Threema",
+   "name": "Threema - Chats"
+  },
+  "threema_users": {
+   "category": "Threema",
+   "name": "Threema - Known Users"
+  },
+  "tiktok_account": {
+   "category": "TikTok",
+   "name": "TikTok - Account"
+  },
+  "tiktok_app_sessions": {
+   "category": "TikTok",
+   "name": "TikTok - App Sessions"
+  },
+  "tiktok_contacts": {
+   "category": "TikTok",
+   "name": "TikTok - Contacts"
+  },
+  "tiktok_messages": {
+   "category": "TikTok",
+   "name": "TikTok - Messages"
+  },
+  "tiktok_published_videos": {
+   "category": "TikTok",
+   "name": "TikTok - Published Videos"
+  },
+  "tiktok_replied": {
+   "category": "TikTok",
+   "name": "TikTok - Replied Messages"
+  },
+  "tiktok_watch_history": {
+   "category": "TikTok",
+   "name": "TikTok - Watch History"
+  },
+  "tileApp": {
+   "category": "Locations",
+   "name": "Tile App Geolocation Logs"
+  },
+  "tileAppDb": {
+   "category": "Locations",
+   "name": "Tile App DB Info & Geolocation"
+  },
+  "tileAppDisc": {
+   "category": "Tile App",
+   "name": "Tile App Discovered Tiles"
+  },
+  "tileAppNetDb": {
+   "category": "Tile App",
+   "name": "Tile App Account Information"
+  },
+  "timer": {
+   "category": "Clock",
+   "name": "Timers"
+  },
+  "timezone_info": {
+   "category": "Identifiers",
+   "name": "App Store Preferences"
+  },
+  "timezone_set": {
+   "category": "Identifiers",
+   "name": "Timezone Set"
+  },
+  "tinderAccount": {
+   "category": "Tinder",
+   "name": "Tinder - Account"
+  },
+  "tinderCachedPhotos": {
+   "category": "Tinder",
+   "name": "Tinder - Cached Photos"
+  },
+  "tinderMatches": {
+   "category": "Tinder",
+   "name": "Tinder - Matches"
+  },
+  "tinderMessages": {
+   "category": "Tinder",
+   "name": "Tinder - Messages"
+  },
+  "tinderRecommendations": {
+   "category": "Tinder",
+   "name": "Tinder - Recommendations"
+  },
+  "torrent_data": {
+   "category": "Downloads",
+   "name": "BitTorrent Data"
+  },
+  "torrent_info": {
+   "category": "Downloads",
+   "name": "BitTorrent Info"
+  },
+  "torrent_resume_info": {
+   "category": "Downloads",
+   "name": "BitTorrent Resume Info"
+  },
+  "transparency_cloud": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - Transparency Log Cloud Records"
+  },
+  "transparency_devices": {
+   "category": "Sysdiagnose",
+   "name": "Sysdiagnose - Transparency Log"
+  },
+  "trusted_peers": {
+   "category": "Trusted Peers",
+   "name": "Trusted Peers"
+  },
+  "truthSocialAccounts": {
+   "category": "Truth Social",
+   "name": "Truth Social - Accounts"
+  },
+  "truthSocialChats": {
+   "category": "Truth Social",
+   "name": "Truth Social - Chats List"
+  },
+  "truthSocialMessages": {
+   "category": "Truth Social",
+   "name": "Truth Social - Chats"
+  },
+  "tutanota_ios_accounts": {
+   "category": "Email",
+   "name": "Tutanota - Accounts"
+  },
+  "tutanota_ios_offline_stores": {
+   "category": "Email",
+   "name": "Tutanota - Offline Stores"
+  },
+  "tutanota_ios_push_registration": {
+   "category": "Email",
+   "name": "Tutanota - Push Registration"
+  },
+  "twint_transactions": {
+   "category": "Finance",
+   "name": "Twint - Transactions"
+  },
+  "twitterCachedUsers": {
+   "category": "Twitter X",
+   "name": "Twitter X - Cached Users"
+  },
+  "twitterDMUsers": {
+   "category": "Twitter X",
+   "name": "Twitter X - Direct Message Users"
+  },
+  "twitterDirectMessages": {
+   "category": "Twitter X",
+   "name": "Twitter X - Direct Messages"
+  },
+  "twitterNotifications": {
+   "category": "Twitter X",
+   "name": "Twitter X - Notifications"
+  },
+  "twitterTweets": {
+   "category": "Twitter X",
+   "name": "Twitter X - Cached Posts"
+  },
+  "uber_account": {
+   "category": "Uber",
+   "name": "Uber - Account"
+  },
+  "uber_cached_locations": {
+   "category": "Uber",
+   "name": "Uber - Cached Locations"
+  },
+  "uber_locations": {
+   "category": "Uber",
+   "name": "Uber - Locations (LevelDB)"
+  },
+  "uber_metadata_leveldb": {
+   "category": "Uber",
+   "name": "Uber - Metadata LevelDB"
+  },
+  "uber_payment_profiles": {
+   "category": "Uber",
+   "name": "Uber - Payment Profiles"
+  },
+  "uber_places": {
+   "category": "Uber",
+   "name": "Uber - Places"
+  },
+  "uber_searched_rides": {
+   "category": "Uber",
+   "name": "Uber - Place Search Hits"
+  },
+  "uber_ur_locations": {
+   "category": "Uber",
+   "name": "Uber - UR Message Locations (ur_message.db)"
+  },
+  "uber_user_address": {
+   "category": "Uber",
+   "name": "Uber - Reverse Geocode Address"
+  },
+  "uber_vehicles": {
+   "category": "Uber",
+   "name": "Uber - Nearby Vehicles"
+  },
+  "uninstalled_applications_plist": {
+   "category": "Mobile Installation Logs",
+   "name": "Apps - Uninstalled Applications Plist"
+  },
+  "united_account": {
+   "category": "United Airlines",
+   "name": "United - Account"
+  },
+  "united_boarding_passes": {
+   "category": "United Airlines",
+   "name": "United - Boarding Passes"
+  },
+  "united_boarding_status_log": {
+   "category": "United Airlines",
+   "name": "United - Boarding Status Log"
+  },
+  "united_booking_searches": {
+   "category": "United Airlines",
+   "name": "United - Booking Searches"
+  },
+  "united_flight_status_searches": {
+   "category": "United Airlines",
+   "name": "United - Flight Status Searches"
+  },
+  "united_ife_watch_history": {
+   "category": "United Airlines",
+   "name": "United - IFE Playback Resume Positions"
+  },
+  "united_imessage_recipients": {
+   "category": "United Airlines",
+   "name": "United - iMessage Recipients"
+  },
+  "united_pnr_documents": {
+   "category": "United Airlines",
+   "name": "United - PNR Documents"
+  },
+  "united_saved_travelers": {
+   "category": "United Airlines",
+   "name": "United - Saved Travelers"
+  },
+  "united_trip_passengers": {
+   "category": "United Airlines",
+   "name": "United - Trip Passengers"
+  },
+  "united_trips": {
+   "category": "United Airlines",
+   "name": "United - Trips"
+  },
+  "united_watch_complications": {
+   "category": "United Airlines",
+   "name": "United - Watch Complications"
+  },
+  "userPayByPhone": {
+   "category": "Parking",
+   "name": "PayByPhone - Users and Vehicules Info"
+  },
+  "user_defaults": {
+   "category": "Installed Apps",
+   "name": "Application User Defaults"
+  },
+  "user_settings": {
+   "category": "Sysdiagnose - Settings & Preferences",
+   "name": "User Settings"
+  },
+  "user_settings_values": {
+   "category": "Sysdiagnose - Settings & Preferences",
+   "name": "User Settings Values"
+  },
+  "venmo_transactions": {
+   "category": "Venmo",
+   "name": "Venmo - Transactions"
+  },
+  "venmo_users": {
+   "category": "Venmo",
+   "name": "Venmo - Users"
+  },
+  "viber_call_remnants": {
+   "category": "Viber",
+   "name": "Viber - Call Remnants"
+  },
+  "viber_chats": {
+   "category": "Viber",
+   "name": "Viber - Chats"
+  },
+  "viber_contacts": {
+   "category": "Viber",
+   "name": "Viber - Contacts"
+  },
+  "viber_settings": {
+   "category": "Viber",
+   "name": "Viber - Settings"
+  },
+  "vipps": {
+   "category": "Vipps",
+   "name": "Vipps - Messages"
+  },
+  "vippsContacts": {
+   "category": "Vipps",
+   "name": "Vipps - Contacts"
+  },
+  "vkMessages": {
+   "category": "VK",
+   "name": "VK - Messages"
+  },
+  "vkUsers": {
+   "category": "VK",
+   "name": "VK - Users"
+  },
+  "voiceTriggers": {
+   "category": "Audio",
+   "name": "Voice-Triggers"
+  },
+  "voice_memos": {
+   "category": "Audio",
+   "name": "Voice Memos"
+  },
+  "voicemail": {
+   "category": "Call History",
+   "name": "Voicemail"
+  },
+  "waze_account": {
+   "category": "Waze",
+   "name": "Waze - Account"
+  },
+  "waze_favorite_locations": {
+   "category": "Waze",
+   "name": "Waze - Favorite Locations"
+  },
+  "waze_planned_events": {
+   "category": "Waze",
+   "name": "Waze - Planned Events"
+  },
+  "waze_recent_locations": {
+   "category": "Waze",
+   "name": "Waze - Recent Locations"
+  },
+  "waze_search_history": {
+   "category": "Waze",
+   "name": "Waze - PLACES Table Entries"
+  },
+  "waze_session_info": {
+   "category": "Waze",
+   "name": "Waze - Session Info"
+  },
+  "waze_shared_locations": {
+   "category": "Waze",
+   "name": "Waze - Shared Locations"
+  },
+  "waze_track_gps_quality": {
+   "category": "Waze",
+   "name": "Waze - Track GPS Quality"
+  },
+  "waze_tts": {
+   "category": "Waze",
+   "name": "Waze - Text-To-Speech Navigation"
+  },
+  "weChatContacts": {
+   "category": "WeChat",
+   "name": "WeChat - Contacts"
+  },
+  "weChatMessages": {
+   "category": "WeChat",
+   "name": "WeChat - Messages"
+  },
+  "weatherCurrentLocation": {
+   "category": "Weather",
+   "name": "Weather - Current Location"
+  },
+  "weatherFetchHistory": {
+   "category": "Weather",
+   "name": "Weather - Last Fetch by Coordinate"
+  },
+  "weatherReverseGeocodes": {
+   "category": "Weather",
+   "name": "Weather - Reverse Geocode Results"
+  },
+  "weather_app_locations": {
+   "category": "Location",
+   "name": "Weather App - Locations"
+  },
+  "web_clips": {
+   "category": "Home Screen",
+   "name": "iOS Screens"
+  },
+  "webkit_additional_cache_records": {
+   "category": "Browser",
+   "name": "WebKit - Additional Cache Records"
+  },
+  "webkit_cache_records": {
+   "category": "Browser",
+   "name": "WebKit Cache Records"
+  },
+  "webkit_domain_relationships": {
+   "category": "Browser",
+   "name": "WebKit - Domain Relationships"
+  },
+  "webkit_media_cache": {
+   "category": "Media Cache",
+   "name": "Media Cache - CachedMedia"
+  },
+  "webkit_observed_domains": {
+   "category": "Browser",
+   "name": "WebKit - Observed Domains"
+  },
+  "webkit_operating_dates": {
+   "category": "Browser",
+   "name": "WebKit - Operating Dates"
+  },
+  "webkit_website_data_origins": {
+   "category": "Browser",
+   "name": "WebKit - Website Data Origins"
+  },
+  "what3words_account": {
+   "category": "what3words",
+   "name": "what3words - Account"
+  },
+  "what3words_saved_places": {
+   "category": "what3words",
+   "name": "what3words - Saved Places"
+  },
+  "what3words_search_history": {
+   "category": "what3words",
+   "name": "what3words - Search History"
+  },
+  "whatsAppCallHistory": {
+   "category": "WhatsApp",
+   "name": "WhatsApp - Call History"
+  },
+  "whatsAppChannelReactionTallies": {
+   "category": "WhatsApp",
+   "name": "WhatsApp - Channel Reaction Tallies"
+  },
+  "whatsAppContacts": {
+   "category": "WhatsApp",
+   "name": "WhatsApp - Contacts"
+  },
+  "whatsAppGroupEvents": {
+   "category": "WhatsApp",
+   "name": "WhatsApp - Group Events"
+  },
+  "whatsAppGroupMembershipChanges": {
+   "category": "WhatsApp",
+   "name": "WhatsApp - Group Membership Changes"
+  },
+  "whatsAppLogSessions": {
+   "category": "WhatsApp",
+   "name": "WhatsApp - Log Sessions"
+  },
+  "whatsAppMessageReceipts": {
+   "category": "WhatsApp",
+   "name": "WhatsApp - Message Receipts"
+  },
+  "whatsAppMessages": {
+   "category": "WhatsApp",
+   "name": "WhatsApp - Messages"
+  },
+  "whatsAppReactions": {
+   "category": "WhatsApp",
+   "name": "WhatsApp - Message Reactions"
+  },
+  "whatsapp_group_members": {
+   "category": "WhatsApp",
+   "name": "WhatsApp - Group Members"
+  },
+  "whatsapp_lid_phone_numbers": {
+   "category": "WhatsApp",
+   "name": "WhatsApp - LID Phone Numbers"
+  },
+  "wickr_account": {
+   "category": "Wickr",
+   "name": "Wickr - Account Settings"
+  },
+  "wickr_app_log": {
+   "category": "Wickr",
+   "name": "Wickr - App Log Message Events"
+  },
+  "wickr_conversations": {
+   "category": "Wickr",
+   "name": "Wickr - Conversations (No Names)"
+  },
+  "wickr_devices": {
+   "category": "Wickr",
+   "name": "Wickr - Secex_App Records"
+  },
+  "wickr_files": {
+   "category": "Wickr",
+   "name": "Wickr - Files (Metadata Only)"
+  },
+  "wickr_keychain_account": {
+   "category": "Wickr",
+   "name": "Wickr - Account Identity (Keychain)"
+  },
+  "wickr_messages": {
+   "category": "Wickr",
+   "name": "Wickr - Messages (Metadata Only)"
+  },
+  "wickr_recent_searches": {
+   "category": "Wickr",
+   "name": "Wickr - Recent Searches"
+  },
+  "wickr_users": {
+   "category": "Wickr",
+   "name": "Wickr - Users (Hashes Only)"
+  },
+  "widgetEngagements": {
+   "category": "iOS Screens",
+   "name": "Widget Engagements"
+  },
+  "widgets": {
+   "category": "Installed Apps",
+   "name": "Widgets"
+  },
+  "wifiAnalyticsGeotags": {
+   "category": "Wi-Fi",
+   "name": "Wi-Fi Analytics - Geotags"
+  },
+  "wifiIdentifiers": {
+   "category": "Identifiers",
+   "name": "Network Interface Identifiers"
+  },
+  "wifiNetworkStoreModelGeotags": {
+   "category": "Network",
+   "name": "WiFi Network Store - Geotags"
+  },
+  "wifi_status": {
+   "category": "Sysdiagnose - Network",
+   "name": "Sysdiagnose - Wifi Status"
+  },
+  "wipe_indicators": {
+   "category": "Identifiers",
+   "name": "Wipe Indicators"
+  },
+  "wireAccount": {
+   "category": "Wire Messenger",
+   "name": "Wire Secure Messenger Users and Clients"
+  },
+  "wireAccountFiles": {
+   "category": "Wire Messenger",
+   "name": "Wire Secure Messenger Accounts"
+  },
+  "wireContacts": {
+   "category": "Wire Messenger",
+   "name": "Wire Secure Messenger Contacts"
+  },
+  "wireMedia": {
+   "category": "Wire Messenger",
+   "name": "Wire Secure Messenger Media"
+  },
+  "wireMessages": {
+   "category": "Wire Messenger",
+   "name": "Wire Secure Messenger Messages"
+  },
+  "worldclock": {
+   "category": "Clock",
+   "name": "WorldClock"
+  },
+  "zalo_messages": {
+   "category": "Zalo",
+   "name": "Zalo - Chats"
+  },
+  "zalo_users": {
+   "category": "Zalo",
+   "name": "Zalo - Stored Profile Entries"
+  },
+  "zangi_accounts": {
+   "category": "Accounts",
+   "name": "Zangi Messenger - Accounts"
+  },
+  "zangi_contacts": {
+   "category": "Contacts",
+   "name": "Zangi Messenger - Contacts"
+  },
+  "zangi_messages": {
+   "category": "Chats",
+   "name": "Zangi Messenger - Messages"
+  },
+  "zelle_device_integrity": {
+   "category": "Zelle",
+   "name": "Zelle - Device Integrity Checks"
+  },
+  "zelle_mixpanel_timed_events": {
+   "category": "Zelle",
+   "name": "Zelle - Mixpanel Timed Events"
+  },
+  "zelle_preferences": {
+   "category": "Zelle",
+   "name": "Zelle - Preferences and Identifiers"
+  },
+  "zelle_risk_sdk_events": {
+   "category": "Zelle",
+   "name": "Zelle - Risk SDK Events"
+  },
+  "zelle_risk_sdk_log_summary": {
+   "category": "Zelle",
+   "name": "Zelle - Risk SDK Log Summary"
+  },
+  "zillowRecentSearches": {
+   "category": "Zillow",
+   "name": "Zillow - Recent Searches"
+  },
+  "zoom_ios_call_history": {
+   "category": "Zoom",
+   "name": "Zoom - Call History"
+  },
+  "zoom_ios_chat_messages": {
+   "category": "Zoom",
+   "name": "Zoom - Chat Messages"
+  },
+  "zoom_ios_giphy": {
+   "category": "Zoom",
+   "name": "Zoom - Giphy Images"
+  },
+  "zoom_ios_shared_files": {
+   "category": "Zoom",
+   "name": "Zoom - Shared Files"
+  }
+ },
+ "profiles": {
+  "CallHistory": [
+   "callHistory"
+  ],
+  "Example": [
+   "addressBook",
+   "blockedContacts",
+   "calendarBirthdays",
+   "calendarEvents",
+   "calendarList",
+   "voicemail"
+  ],
+  "IOSArtifactGapReview": [
+   "appleRecents",
+   "keyboardVulgarWordUsage",
+   "personalizationPortraitLocations",
+   "powerlogApplicationRuntime",
+   "safariTabsDatabase",
+   "wifiAnalyticsGeotags"
+  ],
+  "IOSSystemHistory": [
+   "diagnosticLogdEvents",
+   "iosFileSystemEvents",
+   "iosFileSystemEventsAppContainers",
+   "iosFileSystemEventsCommunications",
+   "iosFileSystemEventsLocation",
+   "iosFileSystemEventsPackageManagement",
+   "iosFileSystemEventsRemoved",
+   "iosFileSystemEventsRestoreBackup",
+   "iosFileSystemEventsSecurity",
+   "iosFileSystemEventsUpdates",
+   "iosFileSystemEventsWeb",
+   "iosInstallHistory",
+   "lockdownEvents"
+  ]
+ }
+}

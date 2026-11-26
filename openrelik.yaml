@@ -1,0 +1,12 @@
+# Showcase this worker on https://openrelik.org/marketplace
+publish: true
+
+# Worker Metadata. This section is required.
+display_name: iLEAPP
+description: Run iLEAPP on iOS full file system extractions and iTunes backups; HTML report, TSV per artifact, and a timeline for Timesketch or Elasticsearch.
+
+# Optional: Third-Party Tools Used by the Worker.
+tools:
+  - display_name: iLEAPP
+    description: iOS Logs, Events, And Plists Parser.
+    url: https://github.com/abrignoni/iLEAPP
